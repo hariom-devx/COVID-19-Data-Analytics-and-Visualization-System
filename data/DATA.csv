@@ -1,0 +1,5695 @@
+Date,State,Confirmed,Deceased,Recovered,State_Name
+01-Apr-20,AN,0,0,0,Andaman and Nicobar Islands
+01-Apr-20,AP,67,0,1,Andhra Pradesh
+01-Apr-20,AR,0,0,0,Arunachal Pradesh
+01-Apr-20,AS,15,0,0,Assam
+01-Apr-20,BR,3,0,0,Bihar
+01-Apr-20,CH,2,0,0,Chandigarh
+01-Apr-20,CT,0,0,0,Chhattisgarh
+01-Apr-20,DD,0,0,0,Daman and Diu
+01-Apr-20,DL,32,0,0,Delhi
+01-Apr-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+01-Apr-20,GA,0,0,0,Goa
+01-Apr-20,GJ,13,0,0,Gujarat
+01-Apr-20,HP,0,0,0,Himachal Pradesh
+01-Apr-20,HR,0,0,10,Haryana
+01-Apr-20,JH,0,0,0,Jharkhand
+01-Apr-20,JK,7,0,1,Jammu and Kashmir
+01-Apr-20,KA,9,0,1,Karnataka
+01-Apr-20,KL,24,0,2,Kerala
+01-Apr-20,LA,0,0,0,Ladakh
+01-Apr-20,LD,0,0,0,Lakshadweep
+01-Apr-20,MH,33,3,0,Maharashtra
+01-Apr-20,ML,0,0,0,Meghalaya
+01-Apr-20,MN,0,0,0,Manipur
+01-Apr-20,MP,32,1,0,Madhya Pradesh
+01-Apr-20,MZ,0,0,0,Mizoram
+01-Apr-20,NL,0,0,0,Nagaland
+01-Apr-20,OR,1,0,1,Odisha
+01-Apr-20,PB,4,0,0,Punjab
+01-Apr-20,PY,2,0,0,Puducherry
+01-Apr-20,RJ,27,0,0,Rajasthan
+01-Apr-20,SK,0,0,0,Sikkim
+01-Apr-20,TG,30,3,0,Telangana
+01-Apr-20,TN,110,0,0,Tamil Nadu
+01-Apr-20,TR,0,0,0,Tripura
+01-Apr-20,TT,424,9,16,Total
+01-Apr-20,UN,0,0,0,State Unassigned
+01-Apr-20,UP,13,2,0,Uttar Pradesh
+01-Apr-20,UT,0,0,0,Uttarakhand
+01-Apr-20,WB,0,0,0,West Bengal
+01-Aug-20,AN,88,2,12,Andaman and Nicobar Islands
+01-Aug-20,AP,9276,58,12750,Andhra Pradesh
+01-Aug-20,AR,83,0,51,Arunachal Pradesh
+01-Aug-20,AS,1457,3,1085,Assam
+01-Aug-20,BR,3521,14,1823,Bihar
+01-Aug-20,CH,28,3,16,Chandigarh
+01-Aug-20,CT,235,1,380,Chhattisgarh
+01-Aug-20,DD,0,0,0,Daman and Diu
+01-Aug-20,DL,1118,26,1201,Delhi
+01-Aug-20,DN,45,0,30,Dadra and Nagar Haveli and Daman and Diu
+01-Aug-20,GA,280,3,227,Goa
+01-Aug-20,GJ,1136,24,875,Gujarat
+01-Aug-20,HP,70,0,43,Himachal Pradesh
+01-Aug-20,HR,793,7,853,Haryana
+01-Aug-20,JH,790,8,170,Jharkhand
+01-Aug-20,JK,613,11,654,Jammu and Kashmir
+01-Aug-20,KA,5172,98,3860,Karnataka
+01-Aug-20,KL,1129,8,752,Kerala
+01-Aug-20,LA,58,0,13,Ladakh
+01-Aug-20,LD,0,0,0,Lakshadweep
+01-Aug-20,MH,9601,322,10725,Maharashtra
+01-Aug-20,ML,33,0,37,Meghalaya
+01-Aug-20,MN,135,1,10,Manipur
+01-Aug-20,MP,808,9,698,Madhya Pradesh
+01-Aug-20,MZ,5,0,6,Mizoram
+01-Aug-20,NL,138,0,5,Nagaland
+01-Aug-20,OR,1602,11,756,Odisha
+01-Aug-20,PB,944,19,341,Punjab
+01-Aug-20,PY,134,2,98,Puducherry
+01-Aug-20,RJ,1160,14,823,Rajasthan
+01-Aug-20,SK,11,0,38,Sikkim
+01-Aug-20,TG,2083,11,1114,Telangana
+01-Aug-20,TN,5879,99,7010,Tamil Nadu
+01-Aug-20,TR,252,2,136,Tripura
+01-Aug-20,TT,55117,854,51368,Total
+01-Aug-20,UN,0,0,0,State Unassigned
+01-Aug-20,UP,3587,47,2471,Uttar Pradesh
+01-Aug-20,UT,264,3,162,Uttarakhand
+01-Aug-20,WB,2589,48,2143,West Bengal
+01-Jul-20,AN,3,0,5,Andaman and Nicobar Islands
+01-Jul-20,AP,657,6,477,Andhra Pradesh
+01-Jul-20,AR,4,0,4,Arunachal Pradesh
+01-Jul-20,AS,548,0,184,Assam
+01-Jul-20,BR,216,5,267,Bihar
+01-Jul-20,CH,6,0,3,Chandigarh
+01-Jul-20,CT,82,1,53,Chhattisgarh
+01-Jul-20,DD,0,0,0,Daman and Diu
+01-Jul-20,DL,2442,61,1644,Delhi
+01-Jul-20,DN,16,0,27,Dadra and Nagar Haveli and Daman and Diu
+01-Jul-20,GA,72,1,74,Goa
+01-Jul-20,GJ,675,21,368,Gujarat
+01-Jul-20,HP,26,0,42,Himachal Pradesh
+01-Jul-20,HR,393,4,527,Haryana
+01-Jul-20,JH,35,0,47,Jharkhand
+01-Jul-20,JK,198,4,134,Jammu and Kashmir
+01-Jul-20,KA,1272,7,145,Karnataka
+01-Jul-20,KL,151,1,132,Kerala
+01-Jul-20,LA,17,0,46,Ladakh
+01-Jul-20,LD,0,0,0,Lakshadweep
+01-Jul-20,MH,5537,198,2243,Maharashtra
+01-Jul-20,ML,2,0,0,Meghalaya
+01-Jul-20,MN,26,0,26,Manipur
+01-Jul-20,MP,268,9,260,Madhya Pradesh
+01-Jul-20,MZ,0,0,1,Mizoram
+01-Jul-20,NL,42,0,14,Nagaland
+01-Jul-20,OR,251,1,164,Odisha
+01-Jul-20,PB,100,5,122,Punjab
+01-Jul-20,PY,25,0,29,Puducherry
+01-Jul-20,RJ,304,8,354,Rajasthan
+01-Jul-20,SK,1,0,2,Sikkim
+01-Jul-20,TG,1018,7,788,Telangana
+01-Jul-20,TN,3882,63,2852,Tamil Nadu
+01-Jul-20,TR,8,0,1,Tripura
+01-Jul-20,TT,19429,438,12064,Total
+01-Jul-20,UN,-89,0,0,State Unassigned
+01-Jul-20,UP,564,21,545,Uttar Pradesh
+01-Jul-20,UT,66,0,86,Uttarakhand
+01-Jul-20,WB,611,15,398,West Bengal
+01-Jun-20,AN,0,0,0,Andaman and Nicobar Islands
+01-Jun-20,AP,105,2,34,Andhra Pradesh
+01-Jun-20,AR,18,0,0,Arunachal Pradesh
+01-Jun-20,AS,146,0,99,Assam
+01-Jun-20,BR,138,0,221,Bihar
+01-Jun-20,CH,4,0,15,Chandigarh
+01-Jun-20,CT,49,0,7,Chhattisgarh
+01-Jun-20,DD,0,0,0,Daman and Diu
+01-Jun-20,DL,990,50,268,Delhi
+01-Jun-20,DN,1,0,0,Dadra and Nagar Haveli and Daman and Diu
+01-Jun-20,GA,2,0,6,Goa
+01-Jun-20,GJ,423,25,861,Gujarat
+01-Jun-20,HP,9,0,2,Himachal Pradesh
+01-Jun-20,HR,265,1,7,Haryana
+01-Jun-20,JH,26,0,40,Jharkhand
+01-Jun-20,JK,155,3,19,Jammu and Kashmir
+01-Jun-20,KA,187,1,100,Karnataka
+01-Jun-20,KL,57,1,18,Kerala
+01-Jun-20,LA,0,0,0,Ladakh
+01-Jun-20,LD,0,0,0,Lakshadweep
+01-Jun-20,MH,2358,76,779,Maharashtra
+01-Jun-20,ML,1,0,0,Meghalaya
+01-Jun-20,MN,12,0,0,Manipur
+01-Jun-20,MP,194,8,161,Madhya Pradesh
+01-Jun-20,MZ,0,0,0,Mizoram
+01-Jun-20,NL,0,0,0,Nagaland
+01-Jun-20,OR,156,0,119,Odisha
+01-Jun-20,PB,38,-1,13,Punjab
+01-Jun-20,PY,9,0,0,Puducherry
+01-Jun-20,RJ,269,5,181,Rajasthan
+01-Jun-20,SK,0,0,0,Sikkim
+01-Jun-20,TG,94,6,63,Telangana
+01-Jun-20,TN,1162,11,413,Tamil Nadu
+01-Jun-20,TR,107,0,0,Tripura
+01-Jun-20,TT,7723,201,3882,Total
+01-Jun-20,UN,139,0,0,State Unassigned
+01-Jun-20,UP,286,5,187,Uttar Pradesh
+01-Jun-20,UT,52,0,120,Uttarakhand
+01-Jun-20,WB,271,8,149,West Bengal
+01-May-20,AN,0,0,0,Andaman and Nicobar Islands
+01-May-20,AP,60,2,82,Andhra Pradesh
+01-May-20,AR,0,0,0,Arunachal Pradesh
+01-May-20,AS,0,0,4,Assam
+01-May-20,BR,41,1,14,Bihar
+01-May-20,CH,14,0,0,Chandigarh
+01-May-20,CT,3,0,0,Chhattisgarh
+01-May-20,DD,0,0,0,Daman and Diu
+01-May-20,DL,223,2,73,Delhi
+01-May-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+01-May-20,GA,0,0,0,Goa
+01-May-20,GJ,326,22,123,Gujarat
+01-May-20,HP,0,0,2,Himachal Pradesh
+01-May-20,HR,18,0,6,Haryana
+01-May-20,JH,3,0,2,Jharkhand
+01-May-20,JK,25,0,31,Jammu and Kashmir
+01-May-20,KA,24,0,22,Karnataka
+01-May-20,KL,0,0,9,Kerala
+01-May-20,LA,0,0,0,Ladakh
+01-May-20,LD,0,0,0,Lakshadweep
+01-May-20,MH,1008,26,106,Maharashtra
+01-May-20,ML,0,0,10,Meghalaya
+01-May-20,MN,0,0,0,Manipur
+01-May-20,MP,90,8,42,Madhya Pradesh
+01-May-20,MZ,0,0,0,Mizoram
+01-May-20,NL,0,0,0,Nagaland
+01-May-20,OR,11,0,14,Odisha
+01-May-20,PB,105,0,4,Punjab
+01-May-20,PY,0,0,0,Puducherry
+01-May-20,RJ,82,4,223,Rajasthan
+01-May-20,SK,0,0,0,Sikkim
+01-May-20,TG,6,0,22,Telangana
+01-May-20,TN,203,1,54,Tamil Nadu
+01-May-20,TR,0,0,0,Tripura
+01-May-20,TT,2396,77,962,Total
+01-May-20,UN,0,0,0,State Unassigned
+01-May-20,UP,117,2,103,Uttar Pradesh
+01-May-20,UT,0,1,1,Uttarakhand
+01-May-20,WB,37,8,15,West Bengal
+02-Apr-20,AN,0,0,0,Andaman and Nicobar Islands
+02-Apr-20,AP,38,0,0,Andhra Pradesh
+02-Apr-20,AR,1,0,0,Arunachal Pradesh
+02-Apr-20,AS,0,0,0,Assam
+02-Apr-20,BR,5,0,3,Bihar
+02-Apr-20,CH,1,0,0,Chandigarh
+02-Apr-20,CT,0,0,1,Chhattisgarh
+02-Apr-20,DD,0,0,0,Daman and Diu
+02-Apr-20,DL,141,2,2,Delhi
+02-Apr-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+02-Apr-20,GA,0,0,0,Goa
+02-Apr-20,GJ,1,1,5,Gujarat
+02-Apr-20,HP,3,0,0,Himachal Pradesh
+02-Apr-20,HR,6,0,0,Haryana
+02-Apr-20,JH,1,0,0,Jharkhand
+02-Apr-20,JK,8,0,1,Jammu and Kashmir
+02-Apr-20,KA,14,0,2,Karnataka
+02-Apr-20,KL,21,0,2,Kerala
+02-Apr-20,LA,0,0,0,Ladakh
+02-Apr-20,LD,0,0,0,Lakshadweep
+02-Apr-20,MH,88,8,3,Maharashtra
+02-Apr-20,ML,0,0,0,Meghalaya
+02-Apr-20,MN,1,0,0,Manipur
+02-Apr-20,MP,9,2,0,Madhya Pradesh
+02-Apr-20,MZ,0,0,0,Mizoram
+02-Apr-20,NL,0,0,0,Nagaland
+02-Apr-20,OR,0,0,0,Odisha
+02-Apr-20,PB,1,1,0,Punjab
+02-Apr-20,PY,2,0,0,Puducherry
+02-Apr-20,RJ,13,0,0,Rajasthan
+02-Apr-20,SK,0,0,0,Sikkim
+02-Apr-20,TG,27,0,3,Telangana
+02-Apr-20,TN,75,0,0,Tamil Nadu
+02-Apr-20,TR,0,0,0,Tripura
+02-Apr-20,TT,486,14,22,Total
+02-Apr-20,UN,0,0,0,State Unassigned
+02-Apr-20,UP,11,0,0,Uttar Pradesh
+02-Apr-20,UT,3,0,0,Uttarakhand
+02-Apr-20,WB,16,0,0,West Bengal
+02-Aug-20,AN,98,1,16,Andaman and Nicobar Islands
+02-Aug-20,AP,8555,67,6272,Andhra Pradesh
+02-Aug-20,AR,24,0,27,Arunachal Pradesh
+02-Aug-20,AS,1178,4,942,Assam
+02-Aug-20,BR,2762,10,1164,Bihar
+02-Aug-20,CH,38,1,15,Chandigarh
+02-Aug-20,CT,181,3,381,Chhattisgarh
+02-Aug-20,DD,0,0,0,Daman and Diu
+02-Aug-20,DL,961,15,1186,Delhi
+02-Aug-20,DN,55,0,49,Dadra and Nagar Haveli and Daman and Diu
+02-Aug-20,GA,337,5,230,Goa
+02-Aug-20,GJ,1101,22,805,Gujarat
+02-Aug-20,HP,69,0,57,Himachal Pradesh
+02-Aug-20,HR,761,5,610,Haryana
+02-Aug-20,JH,455,4,169,Jharkhand
+02-Aug-20,JK,444,8,256,Jammu and Kashmir
+02-Aug-20,KA,5532,84,4077,Karnataka
+02-Aug-20,KL,1169,1,688,Kerala
+02-Aug-20,LA,4,0,0,Ladakh
+02-Aug-20,LD,0,0,0,Lakshadweep
+02-Aug-20,MH,9509,260,9926,Maharashtra
+02-Aug-20,ML,18,0,12,Meghalaya
+02-Aug-20,MN,75,1,38,Manipur
+02-Aug-20,MP,921,10,581,Madhya Pradesh
+02-Aug-20,MZ,57,0,5,Mizoram
+02-Aug-20,NL,104,0,8,Nagaland
+02-Aug-20,OR,1434,11,681,Odisha
+02-Aug-20,PB,790,18,391,Punjab
+02-Aug-20,PY,200,1,111,Puducherry
+02-Aug-20,RJ,1167,12,548,Rajasthan
+02-Aug-20,SK,8,0,20,Sikkim
+02-Aug-20,TG,1891,10,1088,Telangana
+02-Aug-20,TN,5875,98,5517,Tamil Nadu
+02-Aug-20,TR,141,4,142,Tripura
+02-Aug-20,TT,52672,760,40355,Total
+02-Aug-20,UN,0,0,0,State Unassigned
+02-Aug-20,UP,3873,53,2023,Uttar Pradesh
+02-Aug-20,UT,146,3,107,Uttarakhand
+02-Aug-20,WB,2739,49,2213,West Bengal
+02-Jul-20,AN,9,0,1,Andaman and Nicobar Islands
+02-Jul-20,AP,845,5,325,Andhra Pradesh
+02-Jul-20,AR,37,0,5,Arunachal Pradesh
+02-Jul-20,AS,479,2,275,Assam
+02-Jul-20,BR,478,5,183,Bihar
+02-Jul-20,CH,4,0,22,Chandigarh
+02-Jul-20,CT,73,0,59,Chhattisgarh
+02-Jul-20,DD,0,0,0,Daman and Diu
+02-Jul-20,DL,2373,61,3015,Delhi
+02-Jul-20,DN,25,0,3,Dadra and Nagar Haveli and Daman and Diu
+02-Jul-20,GA,95,0,64,Goa
+02-Jul-20,GJ,681,19,563,Gujarat
+02-Jul-20,HP,35,0,15,Himachal Pradesh
+02-Jul-20,HR,568,11,520,Haryana
+02-Jul-20,JH,60,0,57,Jharkhand
+02-Jul-20,JK,154,10,118,Jammu and Kashmir
+02-Jul-20,KA,1502,19,271,Karnataka
+02-Jul-20,KL,160,0,202,Kerala
+02-Jul-20,LA,1,0,35,Ladakh
+02-Jul-20,LD,0,0,0,Lakshadweep
+02-Jul-20,MH,6328,125,8018,Maharashtra
+02-Jul-20,ML,3,0,1,Meghalaya
+02-Jul-20,MN,19,0,37,Manipur
+02-Jul-20,MP,245,8,160,Madhya Pradesh
+02-Jul-20,MZ,2,0,3,Mizoram
+02-Jul-20,NL,34,0,15,Nagaland
+02-Jul-20,OR,229,2,149,Odisha
+02-Jul-20,PB,116,3,155,Punjab
+02-Jul-20,PY,63,0,30,Puducherry
+02-Jul-20,RJ,350,9,374,Rajasthan
+02-Jul-20,SK,12,0,0,Sikkim
+02-Jul-20,TG,1213,8,987,Telangana
+02-Jul-20,TN,4343,57,3095,Tamil Nadu
+02-Jul-20,TR,39,0,53,Tripura
+02-Jul-20,TT,21947,378,19999,Total
+02-Jul-20,UN,-83,0,0,State Unassigned
+02-Jul-20,UP,769,17,592,Uttar Pradesh
+02-Jul-20,UT,37,1,88,Uttarakhand
+02-Jul-20,WB,649,16,509,West Bengal
+02-Jun-20,AN,0,0,0,Andaman and Nicobar Islands
+02-Jun-20,AP,115,0,40,Andhra Pradesh
+02-Jun-20,AR,2,0,0,Arunachal Pradesh
+02-Jun-20,AS,74,0,53,Assam
+02-Jun-20,BR,151,1,62,Bihar
+02-Jun-20,CH,4,1,0,Chandigarh
+02-Jun-20,CT,15,1,9,Chhattisgarh
+02-Jun-20,DD,0,0,0,Daman and Diu
+02-Jun-20,DL,1298,33,497,Delhi
+02-Jun-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+02-Jun-20,GA,6,0,7,Goa
+02-Jun-20,GJ,415,29,1114,Gujarat
+02-Jun-20,HP,5,0,18,Himachal Pradesh
+02-Jun-20,HR,296,2,14,Haryana
+02-Jun-20,JH,61,0,0,Jharkhand
+02-Jun-20,JK,117,2,7,Jammu and Kashmir
+02-Jun-20,KA,388,0,75,Karnataka
+02-Jun-20,KL,86,1,19,Kerala
+02-Jun-20,LA,4,1,0,Ladakh
+02-Jun-20,LD,0,0,0,Lakshadweep
+02-Jun-20,MH,2287,103,1225,Maharashtra
+02-Jun-20,ML,2,0,0,Meghalaya
+02-Jun-20,MN,6,0,3,Manipur
+02-Jun-20,MP,137,6,218,Madhya Pradesh
+02-Jun-20,MZ,12,0,0,Mizoram
+02-Jun-20,NL,6,0,0,Nagaland
+02-Jun-20,OR,141,0,80,Odisha
+02-Jun-20,PB,41,2,17,Punjab
+02-Jun-20,PY,0,0,0,Puducherry
+02-Jun-20,RJ,273,4,222,Rajasthan
+02-Jun-20,SK,0,0,0,Sikkim
+02-Jun-20,TG,99,4,35,Telangana
+02-Jun-20,TN,1091,13,536,Tamil Nadu
+02-Jun-20,TR,48,0,0,Tripura
+02-Jun-20,TT,8812,222,4531,Total
+02-Jun-20,UN,784,0,0,State Unassigned
+02-Jun-20,UP,368,7,146,Uttar Pradesh
+02-Jun-20,UT,84,2,30,Uttarakhand
+02-Jun-20,WB,396,10,104,West Bengal
+02-May-20,AN,0,0,10,Andaman and Nicobar Islands
+02-May-20,AP,62,0,38,Andhra Pradesh
+02-May-20,AR,0,0,0,Arunachal Pradesh
+02-May-20,AS,0,0,0,Assam
+02-May-20,BR,15,1,19,Bihar
+02-May-20,CH,6,0,1,Chandigarh
+02-May-20,CT,0,0,0,Chhattisgarh
+02-May-20,DD,0,0,0,Daman and Diu
+02-May-20,DL,384,3,89,Delhi
+02-May-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+02-May-20,GA,0,0,0,Goa
+02-May-20,GJ,333,26,160,Gujarat
+02-May-20,HP,0,0,3,Himachal Pradesh
+02-May-20,HR,19,1,1,Haryana
+02-May-20,JH,2,0,1,Jharkhand
+02-May-20,JK,27,0,7,Jammu and Kashmir
+02-May-20,KA,12,3,20,Karnataka
+02-May-20,KL,2,0,8,Kerala
+02-May-20,LA,1,0,0,Ladakh
+02-May-20,LD,0,0,0,Lakshadweep
+02-May-20,MH,790,36,121,Maharashtra
+02-May-20,ML,0,0,0,Meghalaya
+02-May-20,MN,0,0,0,Manipur
+02-May-20,MP,73,6,100,Madhya Pradesh
+02-May-20,MZ,0,0,0,Mizoram
+02-May-20,NL,0,0,0,Nagaland
+02-May-20,OR,6,0,1,Odisha
+02-May-20,PB,187,0,4,Punjab
+02-May-20,PY,1,0,0,Puducherry
+02-May-20,RJ,106,6,126,Rajasthan
+02-May-20,SK,0,0,0,Sikkim
+02-May-20,TG,17,1,35,Telangana
+02-May-20,TN,231,1,29,Tamil Nadu
+02-May-20,TR,2,0,0,Tripura
+02-May-20,TT,2564,92,831,Total
+02-May-20,UN,0,0,0,State Unassigned
+02-May-20,UP,159,1,44,Uttar Pradesh
+02-May-20,UT,2,0,2,Uttarakhand
+02-May-20,WB,127,7,12,West Bengal
+03-Apr-20,AN,0,0,0,Andaman and Nicobar Islands
+03-Apr-20,AP,15,1,0,Andhra Pradesh
+03-Apr-20,AR,0,0,0,Arunachal Pradesh
+03-Apr-20,AS,7,0,0,Assam
+03-Apr-20,BR,2,0,0,Bihar
+03-Apr-20,CH,0,0,0,Chandigarh
+03-Apr-20,CT,0,0,0,Chhattisgarh
+03-Apr-20,DD,0,0,0,Daman and Diu
+03-Apr-20,DL,93,2,0,Delhi
+03-Apr-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+03-Apr-20,GA,1,0,0,Goa
+03-Apr-20,GJ,7,2,0,Gujarat
+03-Apr-20,HP,0,1,0,Himachal Pradesh
+03-Apr-20,HR,9,0,0,Haryana
+03-Apr-20,JH,0,0,0,Jharkhand
+03-Apr-20,JK,5,0,0,Jammu and Kashmir
+03-Apr-20,KA,4,1,0,Karnataka
+03-Apr-20,KL,9,0,14,Kerala
+03-Apr-20,LA,1,0,0,Ladakh
+03-Apr-20,LD,0,0,0,Lakshadweep
+03-Apr-20,MH,64,5,8,Maharashtra
+03-Apr-20,ML,0,0,0,Meghalaya
+03-Apr-20,MN,0,0,0,Manipur
+03-Apr-20,MP,47,0,0,Madhya Pradesh
+03-Apr-20,MZ,0,0,0,Mizoram
+03-Apr-20,NL,0,0,0,Nagaland
+03-Apr-20,OR,15,0,1,Odisha
+03-Apr-20,PB,6,0,0,Punjab
+03-Apr-20,PY,0,0,0,Puducherry
+03-Apr-20,RJ,46,0,0,Rajasthan
+03-Apr-20,SK,0,0,0,Sikkim
+03-Apr-20,TG,75,2,15,Telangana
+03-Apr-20,TN,102,0,0,Tamil Nadu
+03-Apr-20,TR,0,0,0,Tripura
+03-Apr-20,TT,560,14,38,Total
+03-Apr-20,UN,0,0,0,State Unassigned
+03-Apr-20,UP,46,0,0,Uttar Pradesh
+03-Apr-20,UT,6,0,0,Uttarakhand
+03-Apr-20,WB,0,0,0,West Bengal
+03-Aug-20,AN,96,2,21,Andaman and Nicobar Islands
+03-Aug-20,AP,7822,63,5786,Andhra Pradesh
+03-Aug-20,AR,60,0,67,Arunachal Pradesh
+03-Aug-20,AS,2371,4,1044,Assam
+03-Aug-20,BR,2297,14,1871,Bihar
+03-Aug-20,CH,43,0,8,Chandigarh
+03-Aug-20,CT,212,3,265,Chhattisgarh
+03-Aug-20,DD,0,0,0,Daman and Diu
+03-Aug-20,DL,805,17,937,Delhi
+03-Aug-20,DN,35,0,62,Dadra and Nagar Haveli and Daman and Diu
+03-Aug-20,GA,286,3,208,Goa
+03-Aug-20,GJ,1009,22,974,Gujarat
+03-Aug-20,HP,115,0,99,Himachal Pradesh
+03-Aug-20,HR,654,7,780,Haryana
+03-Aug-20,JH,941,7,112,Jharkhand
+03-Aug-20,JK,590,11,905,Jammu and Kashmir
+03-Aug-20,KA,4752,98,4775,Karnataka
+03-Aug-20,KL,961,2,815,Kerala
+03-Aug-20,LA,19,0,1,Ladakh
+03-Aug-20,LD,0,0,0,Lakshadweep
+03-Aug-20,MH,8968,266,10221,Maharashtra
+03-Aug-20,ML,28,0,0,Meghalaya
+03-Aug-20,MN,89,0,29,Manipur
+03-Aug-20,MP,750,14,549,Madhya Pradesh
+03-Aug-20,MZ,26,0,8,Mizoram
+03-Aug-20,NL,194,0,9,Nagaland
+03-Aug-20,OR,1384,12,1119,Odisha
+03-Aug-20,PB,674,19,416,Punjab
+03-Aug-20,PY,176,4,102,Puducherry
+03-Aug-20,RJ,1145,13,835,Rajasthan
+03-Aug-20,SK,30,0,8,Sikkim
+03-Aug-20,TG,983,11,1019,Telangana
+03-Aug-20,TN,5609,109,5800,Tamil Nadu
+03-Aug-20,TR,0,0,0,Tripura
+03-Aug-20,TT,50488,806,43070,Total
+03-Aug-20,UN,0,0,0,State Unassigned
+03-Aug-20,UP,4441,48,2036,Uttar Pradesh
+03-Aug-20,UT,207,4,101,Uttarakhand
+03-Aug-20,WB,2716,53,2088,West Bengal
+03-Jul-20,AN,7,0,3,Andaman and Nicobar Islands
+03-Jul-20,AP,837,8,319,Andhra Pradesh
+03-Jul-20,AR,20,0,4,Arunachal Pradesh
+03-Jul-20,AS,365,0,221,Assam
+03-Jul-20,BR,426,6,217,Bihar
+03-Jul-20,CH,4,0,4,Chandigarh
+03-Jul-20,CT,52,0,52,Chhattisgarh
+03-Jul-20,DD,0,0,0,Daman and Diu
+03-Jul-20,DL,2520,59,2617,Delhi
+03-Jul-20,DN,50,0,21,Dadra and Nagar Haveli and Daman and Diu
+03-Jul-20,GA,94,0,38,Goa
+03-Jul-20,GJ,687,18,340,Gujarat
+03-Jul-20,HP,19,0,39,Himachal Pradesh
+03-Jul-20,HR,494,4,672,Haryana
+03-Jul-20,JH,112,0,13,Jharkhand
+03-Jul-20,JK,170,4,101,Jammu and Kashmir
+03-Jul-20,KA,1694,21,471,Karnataka
+03-Jul-20,KL,211,0,201,Kerala
+03-Jul-20,LA,11,0,47,Ladakh
+03-Jul-20,LD,0,0,0,Lakshadweep
+03-Jul-20,MH,6364,198,3515,Maharashtra
+03-Jul-20,ML,4,0,0,Meghalaya
+03-Jul-20,MN,37,0,23,Manipur
+03-Jul-20,MP,191,4,234,Madhya Pradesh
+03-Jul-20,MZ,0,0,1,Mizoram
+03-Jul-20,NL,4,0,31,Nagaland
+03-Jul-20,OR,561,2,203,Odisha
+03-Jul-20,PB,153,5,122,Punjab
+03-Jul-20,PY,22,1,53,Puducherry
+03-Jul-20,RJ,390,10,333,Rajasthan
+03-Jul-20,SK,1,0,0,Sikkim
+03-Jul-20,TG,1892,8,1126,Telangana
+03-Jul-20,TN,4329,64,2357,Tamil Nadu
+03-Jul-20,TR,93,0,53,Tripura
+03-Jul-20,TT,22718,444,14417,Total
+03-Jul-20,UN,-801,0,0,State Unassigned
+03-Jul-20,UP,972,14,376,Uttar Pradesh
+03-Jul-20,UT,64,0,76,Uttarakhand
+03-Jul-20,WB,669,18,534,West Bengal
+03-Jun-20,AN,0,0,0,Andaman and Nicobar Islands
+03-Jun-20,AP,180,4,50,Andhra Pradesh
+03-Jun-20,AR,10,0,0,Arunachal Pradesh
+03-Jun-20,AS,271,0,76,Assam
+03-Jun-20,BR,230,1,222,Bihar
+03-Jun-20,CH,0,0,0,Chandigarh
+03-Jun-20,CT,64,0,40,Chhattisgarh
+03-Jun-20,DD,0,0,0,Daman and Diu
+03-Jun-20,DL,1513,59,299,Delhi
+03-Jun-20,DN,8,0,0,Dadra and Nagar Haveli and Daman and Diu
+03-Jun-20,GA,47,0,0,Goa
+03-Jun-20,GJ,485,30,318,Gujarat
+03-Jun-20,HP,14,0,10,Himachal Pradesh
+03-Jun-20,HR,302,0,20,Haryana
+03-Jun-20,JH,42,0,1,Jharkhand
+03-Jun-20,JK,139,1,54,Jammu and Kashmir
+03-Jun-20,KA,267,1,111,Karnataka
+03-Jun-20,KL,82,0,24,Kerala
+03-Jun-20,LA,9,0,1,Ladakh
+03-Jun-20,LD,0,0,0,Lakshadweep
+03-Jun-20,MH,2560,122,996,Maharashtra
+03-Jun-20,ML,3,0,1,Meghalaya
+03-Jun-20,MN,19,0,24,Manipur
+03-Jun-20,MP,168,7,224,Madhya Pradesh
+03-Jun-20,MZ,1,0,0,Mizoram
+03-Jun-20,NL,9,0,0,Nagaland
+03-Jun-20,OR,143,0,91,Odisha
+03-Jun-20,PB,34,1,12,Punjab
+03-Jun-20,PY,11,0,8,Puducherry
+03-Jun-20,RJ,279,6,309,Rajasthan
+03-Jun-20,SK,1,0,0,Sikkim
+03-Jun-20,TG,129,7,30,Telangana
+03-Jun-20,TN,1286,8,610,Tamil Nadu
+03-Jun-20,TR,151,0,0,Tripura
+03-Jun-20,TT,9689,259,3789,Total
+03-Jun-20,UN,709,0,0,State Unassigned
+03-Jun-20,UP,141,1,81,Uttar Pradesh
+03-Jun-20,UT,42,1,7,Uttarakhand
+03-Jun-20,WB,340,10,170,West Bengal
+03-May-20,AN,0,0,6,Andaman and Nicobar Islands
+03-May-20,AP,58,0,47,Andhra Pradesh
+03-May-20,AR,0,0,0,Arunachal Pradesh
+03-May-20,AS,0,0,0,Assam
+03-May-20,BR,36,0,7,Bihar
+03-May-20,CH,3,1,0,Chandigarh
+03-May-20,CT,14,0,0,Chhattisgarh
+03-May-20,DD,0,0,0,Daman and Diu
+03-May-20,DL,427,0,106,Delhi
+03-May-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+03-May-20,GA,0,0,0,Goa
+03-May-20,GJ,374,28,146,Gujarat
+03-May-20,HP,0,0,1,Himachal Pradesh
+03-May-20,HR,66,0,3,Haryana
+03-May-20,JH,0,0,5,Jharkhand
+03-May-20,JK,35,0,33,Jammu and Kashmir
+03-May-20,KA,13,0,22,Karnataka
+03-May-20,KL,0,0,1,Kerala
+03-May-20,LA,19,0,0,Ladakh
+03-May-20,LD,0,0,0,Lakshadweep
+03-May-20,MH,678,27,115,Maharashtra
+03-May-20,ML,0,0,0,Meghalaya
+03-May-20,MN,0,0,0,Manipur
+03-May-20,MP,49,5,174,Madhya Pradesh
+03-May-20,MZ,0,0,0,Mizoram
+03-May-20,NL,0,0,0,Nagaland
+03-May-20,OR,2,0,4,Odisha
+03-May-20,PB,330,1,5,Punjab
+03-May-20,PY,0,0,1,Puducherry
+03-May-20,RJ,114,3,114,Rajasthan
+03-May-20,SK,0,0,0,Sikkim
+03-May-20,TG,21,0,46,Telangana
+03-May-20,TN,266,1,38,Tamil Nadu
+03-May-20,TR,12,0,0,Tripura
+03-May-20,TT,2952,140,911,Total
+03-May-20,UN,0,0,0,State Unassigned
+03-May-20,UP,158,0,56,Uttar Pradesh
+03-May-20,UT,1,0,0,Uttarakhand
+03-May-20,WB,276,74,-19,West Bengal
+04-Apr-20,AN,0,0,0,Andaman and Nicobar Islands
+04-Apr-20,AP,28,0,0,Andhra Pradesh
+04-Apr-20,AR,0,0,0,Arunachal Pradesh
+04-Apr-20,AS,3,0,0,Assam
+04-Apr-20,BR,1,0,0,Bihar
+04-Apr-20,CH,0,0,3,Chandigarh
+04-Apr-20,CT,1,0,0,Chhattisgarh
+04-Apr-20,DD,0,0,0,Daman and Diu
+04-Apr-20,DL,59,0,8,Delhi
+04-Apr-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+04-Apr-20,GA,1,0,0,Goa
+04-Apr-20,GJ,13,1,3,Gujarat
+04-Apr-20,HP,7,0,0,Himachal Pradesh
+04-Apr-20,HR,26,0,1,Haryana
+04-Apr-20,JH,0,0,0,Jharkhand
+04-Apr-20,JK,17,0,0,Jammu and Kashmir
+04-Apr-20,KA,16,0,0,Karnataka
+04-Apr-20,KL,11,0,8,Kerala
+04-Apr-20,LA,0,0,0,Ladakh
+04-Apr-20,LD,0,0,0,Lakshadweep
+04-Apr-20,MH,148,6,2,Maharashtra
+04-Apr-20,ML,0,0,0,Meghalaya
+04-Apr-20,MN,0,0,0,Manipur
+04-Apr-20,MP,25,3,0,Madhya Pradesh
+04-Apr-20,MZ,0,0,0,Mizoram
+04-Apr-20,NL,0,0,0,Nagaland
+04-Apr-20,OR,1,0,0,Odisha
+04-Apr-20,PB,12,0,2,Punjab
+04-Apr-20,PY,0,0,0,Puducherry
+04-Apr-20,RJ,27,1,22,Rajasthan
+04-Apr-20,SK,0,0,0,Sikkim
+04-Apr-20,TG,43,0,1,Telangana
+04-Apr-20,TN,74,2,2,Tamil Nadu
+04-Apr-20,TR,0,0,0,Tripura
+04-Apr-20,TT,579,13,56,Total
+04-Apr-20,UN,0,0,0,State Unassigned
+04-Apr-20,UP,60,0,4,Uttar Pradesh
+04-Apr-20,UT,6,0,0,Uttarakhand
+04-Apr-20,WB,0,0,0,West Bengal
+04-Aug-20,AN,98,2,14,Andaman and Nicobar Islands
+04-Aug-20,AP,9747,67,6953,Andhra Pradesh
+04-Aug-20,AR,32,0,42,Arunachal Pradesh
+04-Aug-20,AS,2886,6,993,Assam
+04-Aug-20,BR,2464,13,2252,Bihar
+04-Aug-20,CH,46,1,9,Chandigarh
+04-Aug-20,CT,382,8,357,Chhattisgarh
+04-Aug-20,DD,0,0,0,Daman and Diu
+04-Aug-20,DL,674,12,972,Delhi
+04-Aug-20,DN,43,0,54,Dadra and Nagar Haveli and Daman and Diu
+04-Aug-20,GA,259,4,238,Goa
+04-Aug-20,GJ,1020,25,898,Gujarat
+04-Aug-20,HP,61,0,52,Himachal Pradesh
+04-Aug-20,HR,623,8,756,Haryana
+04-Aug-20,JH,570,4,405,Jharkhand
+04-Aug-20,JK,390,10,824,Jammu and Kashmir
+04-Aug-20,KA,6259,110,6772,Karnataka
+04-Aug-20,KL,1083,3,1021,Kerala
+04-Aug-20,LA,49,0,18,Ladakh
+04-Aug-20,LD,0,0,0,Lakshadweep
+04-Aug-20,MH,7760,300,12326,Maharashtra
+04-Aug-20,ML,15,0,66,Meghalaya
+04-Aug-20,MN,98,0,48,Manipur
+04-Aug-20,MP,797,12,1315,Madhya Pradesh
+04-Aug-20,MZ,6,0,16,Mizoram
+04-Aug-20,NL,276,0,2,Nagaland
+04-Aug-20,OR,1384,10,1409,Odisha
+04-Aug-20,PB,488,20,609,Punjab
+04-Aug-20,PY,165,2,126,Puducherry
+04-Aug-20,RJ,1124,13,781,Rajasthan
+04-Aug-20,SK,95,0,2,Sikkim
+04-Aug-20,TG,1286,12,1066,Telangana
+04-Aug-20,TN,5063,108,6501,Tamil Nadu
+04-Aug-20,TR,131,1,70,Tripura
+04-Aug-20,TT,51282,849,51220,Total
+04-Aug-20,UN,0,0,0,State Unassigned
+04-Aug-20,UP,2948,39,1878,Uttar Pradesh
+04-Aug-20,UT,208,5,309,Uttarakhand
+04-Aug-20,WB,2752,54,2066,West Bengal
+04-Jul-20,AN,3,0,12,Andaman and Nicobar Islands
+04-Jul-20,AP,765,12,376,Andhra Pradesh
+04-Jul-20,AR,7,0,1,Arunachal Pradesh
+04-Jul-20,AS,1202,0,416,Assam
+04-Jul-20,BR,349,4,277,Bihar
+04-Jul-20,CH,5,0,2,Chandigarh
+04-Jul-20,CT,96,0,112,Chhattisgarh
+04-Jul-20,DD,0,0,0,Daman and Diu
+04-Jul-20,DL,2505,81,2632,Delhi
+04-Jul-20,DN,37,0,9,Dadra and Nagar Haveli and Daman and Diu
+04-Jul-20,GA,108,2,53,Goa
+04-Jul-20,GJ,712,21,473,Gujarat
+04-Jul-20,HP,13,1,25,Himachal Pradesh
+04-Jul-20,HR,545,5,566,Haryana
+04-Jul-20,JH,42,3,34,Jharkhand
+04-Jul-20,JK,227,8,68,Jammu and Kashmir
+04-Jul-20,KA,1839,42,439,Karnataka
+04-Jul-20,KL,240,0,209,Kerala
+04-Jul-20,LA,3,0,50,Ladakh
+04-Jul-20,LD,0,0,0,Lakshadweep
+04-Jul-20,MH,7074,295,3395,Maharashtra
+04-Jul-20,ML,8,0,0,Meghalaya
+04-Jul-20,MN,9,0,28,Manipur
+04-Jul-20,MP,307,5,185,Madhya Pradesh
+04-Jul-20,MZ,2,0,3,Mizoram
+04-Jul-20,NL,24,0,0,Nagaland
+04-Jul-20,OR,495,6,229,Odisha
+04-Jul-20,PB,172,5,40,Punjab
+04-Jul-20,PY,80,1,21,Puducherry
+04-Jul-20,RJ,480,7,359,Rajasthan
+04-Jul-20,SK,1,0,0,Sikkim
+04-Jul-20,TG,1850,5,1342,Telangana
+04-Jul-20,TN,4280,65,2214,Tamil Nadu
+04-Jul-20,TR,25,0,3,Tripura
+04-Jul-20,TT,24018,611,14746,Total
+04-Jul-20,UN,-1032,0,0,State Unassigned
+04-Jul-20,UP,757,24,557,Uttar Pradesh
+04-Jul-20,UT,45,0,21,Uttarakhand
+04-Jul-20,WB,743,19,595,West Bengal
+04-Jun-20,AN,0,0,0,Andaman and Nicobar Islands
+04-Jun-20,AP,141,3,65,Andhra Pradesh
+04-Jun-20,AR,5,0,0,Arunachal Pradesh
+04-Jun-20,AS,285,0,46,Assam
+04-Jun-20,BR,126,3,95,Bihar
+04-Jun-20,CH,1,0,8,Chandigarh
+04-Jun-20,CT,147,0,36,Chhattisgarh
+04-Jun-20,DD,0,0,0,Daman and Diu
+04-Jun-20,DL,1359,44,356,Delhi
+04-Jun-20,DN,3,0,0,Dadra and Nagar Haveli and Daman and Diu
+04-Jun-20,GA,40,0,0,Goa
+04-Jun-20,GJ,492,33,455,Gujarat
+04-Jun-20,HP,24,0,29,Himachal Pradesh
+04-Jun-20,HR,327,1,34,Haryana
+04-Jun-20,JH,63,1,69,Jharkhand
+04-Jun-20,JK,285,1,41,Jammu and Kashmir
+04-Jun-20,KA,257,4,106,Karnataka
+04-Jun-20,KL,94,3,39,Kerala
+04-Jun-20,LA,4,0,0,Ladakh
+04-Jun-20,LD,0,0,0,Lakshadweep
+04-Jun-20,MH,2933,123,1352,Maharashtra
+04-Jun-20,ML,0,0,0,Meghalaya
+04-Jun-20,MN,16,0,0,Manipur
+04-Jun-20,MP,174,6,192,Madhya Pradesh
+04-Jun-20,MZ,3,0,0,Mizoram
+04-Jun-20,NL,22,0,0,Nagaland
+04-Jun-20,OR,90,0,65,Odisha
+04-Jun-20,PB,39,0,14,Punjab
+04-Jun-20,PY,9,0,4,Puducherry
+04-Jun-20,RJ,210,4,360,Rajasthan
+04-Jun-20,SK,0,0,0,Sikkim
+04-Jun-20,TG,127,6,31,Telangana
+04-Jun-20,TN,1384,15,585,Tamil Nadu
+04-Jun-20,TR,24,0,0,Tripura
+04-Jun-20,TT,9847,274,4390,Total
+04-Jun-20,UN,360,0,0,State Unassigned
+04-Jun-20,UP,367,15,182,Uttar Pradesh
+04-Jun-20,UT,68,2,38,Uttarakhand
+04-Jun-20,WB,368,10,188,West Bengal
+04-May-20,AN,0,0,0,Andaman and Nicobar Islands
+04-May-20,AP,67,0,36,Andhra Pradesh
+04-May-20,AR,0,0,0,Arunachal Pradesh
+04-May-20,AS,0,0,0,Assam
+04-May-20,BR,11,0,3,Bihar
+04-May-20,CH,5,0,2,Chandigarh
+04-May-20,CT,1,0,0,Chhattisgarh
+04-May-20,DD,0,0,0,Daman and Diu
+04-May-20,DL,349,0,69,Delhi
+04-May-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+04-May-20,GA,0,0,0,Goa
+04-May-20,GJ,376,29,153,Gujarat
+04-May-20,HP,1,0,0,Himachal Pradesh
+04-May-20,HR,75,1,9,Haryana
+04-May-20,JH,0,0,0,Jharkhand
+04-May-20,JK,25,0,16,Jammu and Kashmir
+04-May-20,KA,37,2,28,Karnataka
+04-May-20,KL,0,0,61,Kerala
+04-May-20,LA,0,0,0,Ladakh
+04-May-20,LD,0,0,0,Lakshadweep
+04-May-20,MH,1567,35,350,Maharashtra
+04-May-20,ML,0,0,0,Meghalaya
+04-May-20,MN,0,0,0,Manipur
+04-May-20,MP,105,9,58,Madhya Pradesh
+04-May-20,MZ,0,0,0,Mizoram
+04-May-20,NL,0,0,0,Nagaland
+04-May-20,OR,7,0,0,Odisha
+04-May-20,PB,130,2,11,Punjab
+04-May-20,PY,0,0,0,Puducherry
+04-May-20,RJ,175,6,82,Rajasthan
+04-May-20,SK,0,0,0,Sikkim
+04-May-20,TG,3,0,40,Telangana
+04-May-20,TN,527,1,30,Tamil Nadu
+04-May-20,TR,13,0,0,Tripura
+04-May-20,TT,3656,103,1082,Total
+04-May-20,UN,0,0,0,State Unassigned
+04-May-20,UP,121,7,48,Uttar Pradesh
+04-May-20,UT,0,0,0,Uttarakhand
+04-May-20,WB,61,11,86,West Bengal
+05-Apr-20,AN,0,0,0,Andaman and Nicobar Islands
+05-Apr-20,AP,64,0,3,Andhra Pradesh
+05-Apr-20,AR,0,0,0,Arunachal Pradesh
+05-Apr-20,AS,0,0,0,Assam
+05-Apr-20,BR,0,0,0,Bihar
+05-Apr-20,CH,0,0,2,Chandigarh
+05-Apr-20,CT,0,0,5,Chhattisgarh
+05-Apr-20,DD,0,0,0,Daman and Diu
+05-Apr-20,DL,58,1,0,Delhi
+05-Apr-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+05-Apr-20,GA,0,0,0,Goa
+05-Apr-20,GJ,20,1,8,Gujarat
+05-Apr-20,HP,1,0,0,Himachal Pradesh
+05-Apr-20,HR,6,0,0,Haryana
+05-Apr-20,JH,1,0,0,Jharkhand
+05-Apr-20,JK,14,0,1,Jammu and Kashmir
+05-Apr-20,KA,7,0,1,Karnataka
+05-Apr-20,KL,8,0,6,Kerala
+05-Apr-20,LA,0,0,0,Ladakh
+05-Apr-20,LD,0,0,0,Lakshadweep
+05-Apr-20,MH,112,13,4,Maharashtra
+05-Apr-20,ML,0,0,0,Meghalaya
+05-Apr-20,MN,0,0,0,Manipur
+05-Apr-20,MP,14,2,3,Madhya Pradesh
+05-Apr-20,MZ,0,0,0,Mizoram
+05-Apr-20,NL,0,0,0,Nagaland
+05-Apr-20,OR,18,0,0,Odisha
+05-Apr-20,PB,3,2,1,Punjab
+05-Apr-20,PY,0,0,0,Puducherry
+05-Apr-20,RJ,60,0,0,Rajasthan
+05-Apr-20,SK,0,0,0,Sikkim
+05-Apr-20,TG,62,0,0,Telangana
+05-Apr-20,TN,86,2,0,Tamil Nadu
+05-Apr-20,TR,0,0,0,Tripura
+05-Apr-20,TT,609,22,43,Total
+05-Apr-20,UN,0,0,0,State Unassigned
+05-Apr-20,UP,44,1,0,Uttar Pradesh
+05-Apr-20,UT,4,0,2,Uttarakhand
+05-Apr-20,WB,27,0,7,West Bengal
+05-Aug-20,AN,99,2,49,Andaman and Nicobar Islands
+05-Aug-20,AP,10128,77,8729,Andhra Pradesh
+05-Aug-20,AR,65,0,105,Arunachal Pradesh
+05-Aug-20,AS,2284,6,1471,Assam
+05-Aug-20,BR,2701,20,1610,Bihar
+05-Aug-20,CH,64,0,0,Chandigarh
+05-Aug-20,CT,295,2,258,Chhattisgarh
+05-Aug-20,DD,0,0,0,Daman and Diu
+05-Aug-20,DL,1076,11,890,Delhi
+05-Aug-20,DN,45,0,41,Dadra and Nagar Haveli and Daman and Diu
+05-Aug-20,GA,348,4,173,Goa
+05-Aug-20,GJ,1073,23,1046,Gujarat
+05-Aug-20,HP,37,0,52,Himachal Pradesh
+05-Aug-20,HR,688,7,734,Haryana
+05-Aug-20,JH,978,7,627,Jharkhand
+05-Aug-20,JK,559,9,388,Jammu and Kashmir
+05-Aug-20,KA,5619,100,5407,Karnataka
+05-Aug-20,KL,1195,7,1234,Kerala
+05-Aug-20,LA,58,0,37,Ladakh
+05-Aug-20,LD,0,0,0,Lakshadweep
+05-Aug-20,MH,10309,334,6165,Maharashtra
+05-Aug-20,ML,22,0,9,Meghalaya
+05-Aug-20,MN,75,0,48,Manipur
+05-Aug-20,MP,652,17,650,Madhya Pradesh
+05-Aug-20,MZ,3,0,4,Mizoram
+05-Aug-20,NL,93,2,26,Nagaland
+05-Aug-20,OR,1337,11,1255,Odisha
+05-Aug-20,PB,841,29,452,Punjab
+05-Aug-20,PY,286,7,131,Puducherry
+05-Aug-20,RJ,1166,13,1017,Rajasthan
+05-Aug-20,SK,17,0,4,Sikkim
+05-Aug-20,TG,2012,13,1139,Telangana
+05-Aug-20,TN,0,-3,0,Tamil Nadu
+05-Aug-20,TR,122,2,50,Tripura
+05-Aug-20,TT,51387,804,39552,Total
+05-Aug-20,UN,0,0,0,State Unassigned
+05-Aug-20,UP,4078,40,3287,Uttar Pradesh
+05-Aug-20,UT,246,3,386,Uttarakhand
+05-Aug-20,WB,2816,61,2078,West Bengal
+05-Jul-20,AN,6,0,6,Andaman and Nicobar Islands
+05-Jul-20,AP,998,14,414,Andhra Pradesh
+05-Jul-20,AR,10,0,2,Arunachal Pradesh
+05-Jul-20,AS,735,0,690,Assam
+05-Jul-20,BR,403,2,277,Bihar
+05-Jul-20,CH,7,0,0,Chandigarh
+05-Jul-20,CT,46,0,52,Chhattisgarh
+05-Jul-20,DD,0,0,0,Daman and Diu
+05-Jul-20,DL,2244,63,3083,Delhi
+05-Jul-20,DN,32,0,17,Dadra and Nagar Haveli and Daman and Diu
+05-Jul-20,GA,77,1,111,Goa
+05-Jul-20,GJ,725,18,486,Gujarat
+05-Jul-20,HP,17,0,28,Himachal Pradesh
+05-Jul-20,HR,457,5,687,Haryana
+05-Jul-20,JH,68,1,10,Jharkhand
+05-Jul-20,JK,183,5,112,Jammu and Kashmir
+05-Jul-20,KA,1925,37,603,Karnataka
+05-Jul-20,KL,225,0,126,Kerala
+05-Jul-20,LA,0,0,0,Ladakh
+05-Jul-20,LD,0,0,0,Lakshadweep
+05-Jul-20,MH,6555,151,3658,Maharashtra
+05-Jul-20,ML,2,0,0,Meghalaya
+05-Jul-20,MN,41,0,22,Manipur
+05-Jul-20,MP,326,10,177,Madhya Pradesh
+05-Jul-20,MZ,22,0,3,Mizoram
+05-Jul-20,NL,27,0,3,Nagaland
+05-Jul-20,OR,469,3,290,Odisha
+05-Jul-20,PB,174,2,102,Punjab
+05-Jul-20,PY,42,0,43,Puducherry
+05-Jul-20,RJ,632,9,288,Rajasthan
+05-Jul-20,SK,22,0,9,Sikkim
+05-Jul-20,TG,1590,7,1166,Telangana
+05-Jul-20,TN,4150,60,2186,Tamil Nadu
+05-Jul-20,TR,23,0,4,Tripura
+05-Jul-20,TT,23942,421,15829,Total
+05-Jul-20,UN,-370,0,0,State Unassigned
+05-Jul-20,UP,1153,12,607,Uttar Pradesh
+05-Jul-20,UT,31,0,22,Uttarakhand
+05-Jul-20,WB,895,21,545,West Bengal
+05-Jun-20,AN,0,0,0,Andaman and Nicobar Islands
+05-Jun-20,AP,138,2,36,Andhra Pradesh
+05-Jun-20,AR,4,0,0,Arunachal Pradesh
+05-Jun-20,AS,128,0,50,Assam
+05-Jun-20,BR,146,1,113,Bihar
+05-Jun-20,CH,7,0,51,Chandigarh
+05-Jun-20,CT,90,0,25,Chhattisgarh
+05-Jun-20,DD,0,0,0,Daman and Diu
+05-Jun-20,DL,1330,49,417,Delhi
+05-Jun-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+05-Jun-20,GA,30,0,8,Goa
+05-Jun-20,GJ,510,35,344,Gujarat
+05-Jun-20,HP,10,0,10,Himachal Pradesh
+05-Jun-20,HR,316,0,86,Haryana
+05-Jun-20,JH,95,1,69,Jharkhand
+05-Jun-20,JK,182,1,38,Jammu and Kashmir
+05-Jun-20,KA,515,0,83,Karnataka
+05-Jun-20,KL,111,0,22,Kerala
+05-Jun-20,LA,3,0,0,Ladakh
+05-Jun-20,LD,0,0,0,Lakshadweep
+05-Jun-20,MH,2436,139,1466,Maharashtra
+05-Jun-20,ML,0,0,0,Meghalaya
+05-Jun-20,MN,8,0,0,Manipur
+05-Jun-20,MP,234,7,241,Madhya Pradesh
+05-Jun-20,MZ,7,0,0,Mizoram
+05-Jun-20,NL,27,0,0,Nagaland
+05-Jun-20,OR,130,1,123,Odisha
+05-Jun-20,PB,46,1,26,Punjab
+05-Jun-20,PY,5,0,6,Puducherry
+05-Jun-20,RJ,222,5,255,Rajasthan
+05-Jun-20,SK,1,0,0,Sikkim
+05-Jun-20,TG,143,8,40,Telangana
+05-Jun-20,TN,1438,12,861,Tamil Nadu
+05-Jun-20,TR,48,0,0,Tripura
+05-Jun-20,TT,9472,286,4770,Total
+05-Jun-20,UN,127,0,0,State Unassigned
+05-Jun-20,UP,496,12,209,Uttar Pradesh
+05-Jun-20,UT,62,1,47,Uttarakhand
+05-Jun-20,WB,427,11,144,West Bengal
+05-May-20,AN,0,0,0,Andaman and Nicobar Islands
+05-May-20,AP,67,1,65,Andhra Pradesh
+05-May-20,AR,0,0,0,Arunachal Pradesh
+05-May-20,AS,2,0,0,Assam
+05-May-20,BR,7,0,31,Bihar
+05-May-20,CH,17,0,0,Chandigarh
+05-May-20,CT,1,0,0,Chhattisgarh
+05-May-20,DD,0,0,0,Daman and Diu
+05-May-20,DL,206,0,37,Delhi
+05-May-20,DN,1,0,0,Dadra and Nagar Haveli and Daman and Diu
+05-May-20,GA,0,0,0,Goa
+05-May-20,GJ,441,49,186,Gujarat
+05-May-20,HP,1,1,0,Himachal Pradesh
+05-May-20,HR,31,0,2,Haryana
+05-May-20,JH,10,0,6,Jharkhand
+05-May-20,JK,15,0,17,Jammu and Kashmir
+05-May-20,KA,22,2,10,Karnataka
+05-May-20,KL,3,0,0,Kerala
+05-May-20,LA,0,0,0,Ladakh
+05-May-20,LD,0,0,0,Lakshadweep
+05-May-20,MH,984,34,354,Maharashtra
+05-May-20,ML,0,0,0,Meghalaya
+05-May-20,MN,0,0,0,Manipur
+05-May-20,MP,107,11,144,Madhya Pradesh
+05-May-20,MZ,0,0,1,Mizoram
+05-May-20,NL,0,0,0,Nagaland
+05-May-20,OR,8,1,0,Odisha
+05-May-20,PB,219,2,5,Punjab
+05-May-20,PY,0,0,0,Puducherry
+05-May-20,RJ,97,12,87,Rajasthan
+05-May-20,SK,0,0,0,Sikkim
+05-May-20,TG,11,0,43,Telangana
+05-May-20,TN,508,2,76,Tamil Nadu
+05-May-20,TR,13,0,0,Tripura
+05-May-20,TT,2971,128,1295,Total
+05-May-20,UN,0,0,0,State Unassigned
+05-May-20,UP,114,6,185,Uttar Pradesh
+05-May-20,UT,1,0,0,Uttarakhand
+05-May-20,WB,85,7,46,West Bengal
+06-Apr-20,AN,0,0,0,Andaman and Nicobar Islands
+06-Apr-20,AP,47,2,0,Andhra Pradesh
+06-Apr-20,AR,0,0,0,Arunachal Pradesh
+06-Apr-20,AS,0,0,0,Assam
+06-Apr-20,BR,0,0,6,Bihar
+06-Apr-20,CH,0,0,0,Chandigarh
+06-Apr-20,CT,0,0,0,Chhattisgarh
+06-Apr-20,DD,0,0,0,Daman and Diu
+06-Apr-20,DL,22,0,0,Delhi
+06-Apr-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+06-Apr-20,GA,0,0,0,Goa
+06-Apr-20,GJ,18,1,1,Gujarat
+06-Apr-20,HP,4,0,0,Himachal Pradesh
+06-Apr-20,HR,20,2,0,Haryana
+06-Apr-20,JH,1,0,0,Jharkhand
+06-Apr-20,JK,3,0,0,Jammu and Kashmir
+06-Apr-20,KA,12,0,8,Karnataka
+06-Apr-20,KL,13,0,3,Kerala
+06-Apr-20,LA,0,0,7,Ladakh
+06-Apr-20,LD,0,0,0,Lakshadweep
+06-Apr-20,MH,121,7,14,Maharashtra
+06-Apr-20,ML,0,0,0,Meghalaya
+06-Apr-20,MN,0,0,1,Manipur
+06-Apr-20,MP,63,2,8,Madhya Pradesh
+06-Apr-20,MZ,0,0,0,Mizoram
+06-Apr-20,NL,0,0,0,Nagaland
+06-Apr-20,OR,1,0,0,Odisha
+06-Apr-20,PB,11,0,0,Punjab
+06-Apr-20,PY,0,0,0,Puducherry
+06-Apr-20,RJ,35,1,0,Rajasthan
+06-Apr-20,SK,0,0,0,Sikkim
+06-Apr-20,TG,30,0,12,Telangana
+06-Apr-20,TN,50,1,5,Tamil Nadu
+06-Apr-20,TR,1,0,0,Tripura
+06-Apr-20,TT,484,16,65,Total
+06-Apr-20,UN,0,0,0,State Unassigned
+06-Apr-20,UP,27,0,0,Uttar Pradesh
+06-Apr-20,UT,5,0,0,Uttarakhand
+06-Apr-20,WB,0,0,0,West Bengal
+06-Aug-20,AN,96,2,29,Andaman and Nicobar Islands
+06-Aug-20,AP,10328,72,8516,Andhra Pradesh
+06-Aug-20,AR,93,0,35,Arunachal Pradesh
+06-Aug-20,AS,2372,5,1332,Assam
+06-Aug-20,BR,3416,19,1450,Bihar
+06-Aug-20,CH,57,0,62,Chandigarh
+06-Aug-20,CT,523,6,217,Chhattisgarh
+06-Aug-20,DD,0,0,0,Daman and Diu
+06-Aug-20,DL,1299,15,1008,Delhi
+06-Aug-20,DN,43,0,36,Dadra and Nagar Haveli and Daman and Diu
+06-Aug-20,GA,191,2,166,Goa
+06-Aug-20,GJ,1034,27,917,Gujarat
+06-Aug-20,HP,131,0,103,Himachal Pradesh
+06-Aug-20,HR,755,3,680,Haryana
+06-Aug-20,JH,708,9,768,Jharkhand
+06-Aug-20,JK,499,10,464,Jammu and Kashmir
+06-Aug-20,KA,6805,93,5602,Karnataka
+06-Aug-20,KL,1298,3,800,Kerala
+06-Aug-20,LA,3,0,13,Ladakh
+06-Aug-20,LD,0,0,0,Lakshadweep
+06-Aug-20,MH,11514,316,10854,Maharashtra
+06-Aug-20,ML,51,0,6,Meghalaya
+06-Aug-20,MN,124,1,43,Manipur
+06-Aug-20,MP,830,17,838,Madhya Pradesh
+06-Aug-20,MZ,33,0,2,Mizoram
+06-Aug-20,NL,82,0,134,Nagaland
+06-Aug-20,OR,1699,11,1150,Odisha
+06-Aug-20,PB,1035,26,716,Punjab
+06-Aug-20,PY,188,5,140,Puducherry
+06-Aug-20,RJ,1151,12,1282,Rajasthan
+06-Aug-20,SK,29,0,50,Sikkim
+06-Aug-20,TG,2092,13,1289,Telangana
+06-Aug-20,TN,5684,110,6272,Tamil Nadu
+06-Aug-20,TR,98,1,68,Tripura
+06-Aug-20,TT,62170,899,50141,Total
+06-Aug-20,UN,0,0,0,State Unassigned
+06-Aug-20,UP,4586,61,2844,Uttar Pradesh
+06-Aug-20,UT,369,4,194,Uttarakhand
+06-Aug-20,WB,2954,56,2061,West Bengal
+06-Jul-20,AN,16,0,2,Andaman and Nicobar Islands
+06-Jul-20,AP,1322,7,498,Andhra Pradesh
+06-Jul-20,AR,1,1,14,Arunachal Pradesh
+06-Jul-20,AS,786,0,508,Assam
+06-Jul-20,BR,280,7,249,Bihar
+06-Jul-20,CH,21,0,6,Chandigarh
+06-Jul-20,CT,98,0,66,Chhattisgarh
+06-Jul-20,DD,0,0,0,Daman and Diu
+06-Jul-20,DL,1379,48,749,Delhi
+06-Jul-20,DN,27,0,16,Dadra and Nagar Haveli and Daman and Diu
+06-Jul-20,GA,52,0,125,Goa
+06-Jul-20,GJ,735,17,423,Gujarat
+06-Jul-20,HP,14,0,26,Himachal Pradesh
+06-Jul-20,HR,499,11,391,Haryana
+06-Jul-20,JH,47,1,23,Jharkhand
+06-Jul-20,JK,246,6,63,Jammu and Kashmir
+06-Jul-20,KA,1843,30,680,Karnataka
+06-Jul-20,KL,193,2,167,Kerala
+06-Jul-20,LA,0,0,10,Ladakh
+06-Jul-20,LD,0,0,0,Lakshadweep
+06-Jul-20,MH,5368,204,3522,Maharashtra
+06-Jul-20,ML,16,0,0,Meghalaya
+06-Jul-20,MN,24,0,45,Manipur
+06-Jul-20,MP,354,9,168,Madhya Pradesh
+06-Jul-20,MZ,11,0,0,Mizoram
+06-Jul-20,NL,35,0,12,Nagaland
+06-Jul-20,OR,456,2,262,Odisha
+06-Jul-20,PB,208,5,86,Punjab
+06-Jul-20,PY,65,0,32,Puducherry
+06-Jul-20,RJ,524,5,350,Rajasthan
+06-Jul-20,SK,0,0,4,Sikkim
+06-Jul-20,TG,1831,11,2078,Telangana
+06-Jul-20,TN,3827,61,3793,Tamil Nadu
+06-Jul-20,TR,111,0,13,Tripura
+06-Jul-20,TT,22500,473,15315,Total
+06-Jul-20,UN,284,0,0,State Unassigned
+06-Jul-20,UP,929,24,348,Uttar Pradesh
+06-Jul-20,UT,37,0,62,Uttarakhand
+06-Jul-20,WB,861,22,524,West Bengal
+06-Jun-20,AN,0,0,0,Andaman and Nicobar Islands
+06-Jun-20,AP,210,0,75,Andhra Pradesh
+06-Jun-20,AR,2,0,0,Arunachal Pradesh
+06-Jun-20,AS,230,0,79,Assam
+06-Jun-20,BR,233,0,65,Bihar
+06-Jun-20,CH,3,0,0,Chandigarh
+06-Jun-20,CT,60,2,28,Chhattisgarh
+06-Jun-20,DD,0,0,0,Daman and Diu
+06-Jun-20,DL,1320,53,349,Delhi
+06-Jun-20,DN,5,0,0,Dadra and Nagar Haveli and Daman and Diu
+06-Jun-20,GA,71,0,0,Goa
+06-Jun-20,GJ,498,29,313,Gujarat
+06-Jun-20,HP,7,0,5,Himachal Pradesh
+06-Jun-20,HR,355,0,71,Haryana
+06-Jun-20,JH,106,0,38,Jharkhand
+06-Jun-20,JK,143,3,40,Jammu and Kashmir
+06-Jun-20,KA,378,2,280,Karnataka
+06-Jun-20,KL,108,1,50,Kerala
+06-Jun-20,LA,2,0,2,Ladakh
+06-Jun-20,LD,0,0,0,Lakshadweep
+06-Jun-20,MH,2739,120,2243,Maharashtra
+06-Jun-20,ML,0,0,0,Meghalaya
+06-Jun-20,MN,25,0,14,Manipur
+06-Jun-20,MP,232,15,230,Madhya Pradesh
+06-Jun-20,MZ,0,0,0,Mizoram
+06-Jun-20,NL,0,0,8,Nagaland
+06-Jun-20,OR,173,0,112,Odisha
+06-Jun-20,PB,54,2,23,Punjab
+06-Jun-20,PY,3,0,5,Puducherry
+06-Jun-20,RJ,253,13,142,Rajasthan
+06-Jun-20,SK,4,0,0,Sikkim
+06-Jun-20,TG,206,10,83,Telangana
+06-Jun-20,TN,1458,19,633,Tamil Nadu
+06-Jun-20,TR,55,0,0,Tripura
+06-Jun-20,TT,10408,297,5433,Total
+06-Jun-20,UN,582,0,0,State Unassigned
+06-Jun-20,UP,370,11,260,Uttar Pradesh
+06-Jun-20,UT,88,0,78,Uttarakhand
+06-Jun-20,WB,435,17,207,West Bengal
+06-May-20,AN,0,0,0,Andaman and Nicobar Islands
+06-May-20,AP,60,2,140,Andhra Pradesh
+06-May-20,AR,0,0,0,Arunachal Pradesh
+06-May-20,AS,1,0,2,Assam
+06-May-20,BR,7,0,0,Bihar
+06-May-20,CH,5,0,0,Chandigarh
+06-May-20,CT,0,0,0,Chhattisgarh
+06-May-20,DD,0,0,0,Daman and Diu
+06-May-20,DL,428,1,74,Delhi
+06-May-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+06-May-20,GA,0,0,0,Goa
+06-May-20,GJ,380,28,119,Gujarat
+06-May-20,HP,1,0,0,Himachal Pradesh
+06-May-20,HR,46,1,4,Haryana
+06-May-20,JH,2,0,4,Jharkhand
+06-May-20,JK,34,0,2,Jammu and Kashmir
+06-May-20,KA,20,0,23,Karnataka
+06-May-20,KL,0,0,7,Kerala
+06-May-20,LA,0,0,0,Ladakh
+06-May-20,LD,0,0,0,Lakshadweep
+06-May-20,MH,1233,34,275,Maharashtra
+06-May-20,ML,0,0,0,Meghalaya
+06-May-20,MN,0,0,0,Manipur
+06-May-20,MP,89,9,99,Madhya Pradesh
+06-May-20,MZ,0,0,0,Mizoram
+06-May-20,NL,0,0,0,Nagaland
+06-May-20,OR,28,0,1,Odisha
+06-May-20,PB,75,2,2,Punjab
+06-May-20,PY,0,0,0,Puducherry
+06-May-20,RJ,159,4,214,Rajasthan
+06-May-20,SK,0,0,0,Sikkim
+06-May-20,TG,11,0,20,Telangana
+06-May-20,TN,771,2,31,Tamil Nadu
+06-May-20,TR,22,0,0,Tripura
+06-May-20,TT,3602,91,1161,Total
+06-May-20,UN,0,0,0,State Unassigned
+06-May-20,UP,118,4,143,Uttar Pradesh
+06-May-20,UT,0,0,0,Uttarakhand
+06-May-20,WB,112,4,1,West Bengal
+07-Apr-20,AN,0,0,0,Andaman and Nicobar Islands
+07-Apr-20,AP,11,1,0,Andhra Pradesh
+07-Apr-20,AR,0,0,0,Arunachal Pradesh
+07-Apr-20,AS,2,0,0,Assam
+07-Apr-20,BR,6,0,6,Bihar
+07-Apr-20,CH,0,0,2,Chandigarh
+07-Apr-20,CT,0,0,1,Chhattisgarh
+07-Apr-20,DD,0,0,0,Daman and Diu
+07-Apr-20,DL,51,2,4,Delhi
+07-Apr-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+07-Apr-20,GA,0,0,0,Goa
+07-Apr-20,GJ,29,2,3,Gujarat
+07-Apr-20,HP,9,0,1,Himachal Pradesh
+07-Apr-20,HR,33,0,2,Haryana
+07-Apr-20,JH,0,0,0,Jharkhand
+07-Apr-20,JK,16,1,0,Jammu and Kashmir
+07-Apr-20,KA,12,0,5,Karnataka
+07-Apr-20,KL,9,0,12,Kerala
+07-Apr-20,LA,0,0,0,Ladakh
+07-Apr-20,LD,0,0,0,Lakshadweep
+07-Apr-20,MH,150,12,9,Maharashtra
+07-Apr-20,ML,0,0,0,Meghalaya
+07-Apr-20,MN,0,0,0,Manipur
+07-Apr-20,MP,34,6,10,Madhya Pradesh
+07-Apr-20,MZ,0,0,0,Mizoram
+07-Apr-20,NL,0,0,0,Nagaland
+07-Apr-20,OR,2,1,0,Odisha
+07-Apr-20,PB,20,1,10,Punjab
+07-Apr-20,PY,0,0,1,Puducherry
+07-Apr-20,RJ,42,0,0,Rajasthan
+07-Apr-20,SK,0,0,0,Sikkim
+07-Apr-20,TG,40,0,0,Telangana
+07-Apr-20,TN,69,1,6,Tamil Nadu
+07-Apr-20,TR,0,0,0,Tripura
+07-Apr-20,TT,572,27,75,Total
+07-Apr-20,UN,0,0,0,State Unassigned
+07-Apr-20,UP,27,0,0,Uttar Pradesh
+07-Apr-20,UT,0,0,0,Uttarakhand
+07-Apr-20,WB,11,0,3,West Bengal
+07-Jul-20,AN,6,0,0,Andaman and Nicobar Islands
+07-Jul-20,AP,1178,13,825,Andhra Pradesh
+07-Jul-20,AR,6,0,13,Arunachal Pradesh
+07-Jul-20,AS,814,2,388,Assam
+07-Jul-20,BR,385,1,324,Bihar
+07-Jul-20,CH,5,1,0,Chandigarh
+07-Jul-20,CT,110,0,84,Chhattisgarh
+07-Jul-20,DD,0,0,0,Daman and Diu
+07-Jul-20,DL,2008,50,2129,Delhi
+07-Jul-20,DN,27,1,10,Dadra and Nagar Haveli and Daman and Diu
+07-Jul-20,GA,90,1,95,Goa
+07-Jul-20,GJ,778,17,421,Gujarat
+07-Jul-20,HP,6,0,27,Himachal Pradesh
+07-Jul-20,HR,495,3,310,Haryana
+07-Jul-20,JH,164,2,36,Jharkhand
+07-Jul-20,JK,256,5,81,Jammu and Kashmir
+07-Jul-20,KA,1498,15,571,Karnataka
+07-Jul-20,KL,272,0,111,Kerala
+07-Jul-20,LA,36,0,24,Ladakh
+07-Jul-20,LD,0,0,0,Lakshadweep
+07-Jul-20,MH,5134,224,3296,Maharashtra
+07-Jul-20,ML,6,0,0,Meghalaya
+07-Jul-20,MN,40,0,37,Manipur
+07-Jul-20,MP,343,5,189,Madhya Pradesh
+07-Jul-20,MZ,1,0,6,Mizoram
+07-Jul-20,NL,19,0,60,Nagaland
+07-Jul-20,OR,571,6,217,Odisha
+07-Jul-20,PB,258,6,60,Punjab
+07-Jul-20,PY,32,0,37,Puducherry
+07-Jul-20,RJ,716,11,297,Rajasthan
+07-Jul-20,SK,2,0,0,Sikkim
+07-Jul-20,TG,1879,7,1506,Telangana
+07-Jul-20,TN,3616,65,4545,Tamil Nadu
+07-Jul-20,TR,24,0,29,Tripura
+07-Jul-20,TT,23147,479,16836,Total
+07-Jul-20,UN,121,0,0,State Unassigned
+07-Jul-20,UP,1332,18,518,Uttar Pradesh
+07-Jul-20,UT,69,1,35,Uttarakhand
+07-Jul-20,WB,850,25,555,West Bengal
+07-Jun-20,AN,0,0,0,Andaman and Nicobar Islands
+07-Jun-20,AP,199,2,29,Andhra Pradesh
+07-Jun-20,AR,3,0,0,Arunachal Pradesh
+07-Jun-20,AS,208,0,48,Assam
+07-Jun-20,BR,239,1,107,Bihar
+07-Jun-20,CH,2,0,1,Chandigarh
+07-Jun-20,CT,150,0,7,Chhattisgarh
+07-Jun-20,DD,0,0,0,Daman and Diu
+07-Jun-20,DL,1282,51,335,Delhi
+07-Jun-20,DN,1,0,1,Dadra and Nagar Haveli and Daman and Diu
+07-Jun-20,GA,33,0,0,Goa
+07-Jun-20,GJ,480,30,319,Gujarat
+07-Jun-20,HP,11,0,28,Himachal Pradesh
+07-Jun-20,HR,496,4,194,Haryana
+07-Jun-20,JH,75,0,17,Jharkhand
+07-Jun-20,JK,620,2,90,Jammu and Kashmir
+07-Jun-20,KA,239,2,159,Karnataka
+07-Jun-20,KL,107,0,41,Kerala
+07-Jun-20,LA,4,0,0,Ladakh
+07-Jun-20,LD,0,0,0,Lakshadweep
+07-Jun-20,MH,3007,91,1924,Maharashtra
+07-Jun-20,ML,3,0,0,Meghalaya
+07-Jun-20,MN,15,0,0,Manipur
+07-Jun-20,MP,173,13,223,Madhya Pradesh
+07-Jun-20,MZ,10,0,0,Mizoram
+07-Jun-20,NL,9,0,0,Nagaland
+07-Jun-20,OR,75,1,178,Odisha
+07-Jun-20,PB,93,1,14,Punjab
+07-Jun-20,PY,12,0,1,Puducherry
+07-Jun-20,RJ,262,9,253,Rajasthan
+07-Jun-20,SK,0,0,0,Sikkim
+07-Jun-20,TG,154,14,32,Telangana
+07-Jun-20,TN,1515,18,604,Tamil Nadu
+07-Jun-20,TR,53,0,19,Tripura
+07-Jun-20,TT,10882,261,5191,Total
+07-Jun-20,UN,418,0,0,State Unassigned
+07-Jun-20,UP,433,7,277,Uttar Pradesh
+07-Jun-20,UT,52,2,106,Uttarakhand
+07-Jun-20,WB,449,13,184,West Bengal
+07-May-20,AN,0,0,1,Andaman and Nicobar Islands
+07-May-20,AP,56,2,51,Andhra Pradesh
+07-May-20,AR,0,0,0,Arunachal Pradesh
+07-May-20,AS,8,0,0,Assam
+07-May-20,BR,8,1,60,Bihar
+07-May-20,CH,11,0,0,Chandigarh
+07-May-20,CT,0,0,0,Chhattisgarh
+07-May-20,DD,0,0,0,Daman and Diu
+07-May-20,DL,448,1,389,Delhi
+07-May-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+07-May-20,GA,0,0,0,Goa
+07-May-20,GJ,388,29,209,Gujarat
+07-May-20,HP,3,0,0,Himachal Pradesh
+07-May-20,HR,31,0,0,Haryana
+07-May-20,JH,5,0,4,Jharkhand
+07-May-20,JK,18,1,13,Jammu and Kashmir
+07-May-20,KA,12,1,12,Karnataka
+07-May-20,KL,0,0,5,Kerala
+07-May-20,LA,0,0,0,Ladakh
+07-May-20,LD,0,0,0,Lakshadweep
+07-May-20,MH,1216,43,207,Maharashtra
+07-May-20,ML,0,0,0,Meghalaya
+07-May-20,MN,0,0,0,Manipur
+07-May-20,MP,114,8,132,Madhya Pradesh
+07-May-20,MZ,0,0,0,Mizoram
+07-May-20,NL,0,0,0,Nagaland
+07-May-20,OR,14,0,1,Odisha
+07-May-20,PB,118,1,14,Punjab
+07-May-20,PY,0,0,0,Puducherry
+07-May-20,RJ,110,6,150,Rajasthan
+07-May-20,SK,0,0,0,Sikkim
+07-May-20,TG,15,0,45,Telangana
+07-May-20,TN,580,2,31,Tamil Nadu
+07-May-20,TR,24,0,0,Tripura
+07-May-20,TT,3344,104,1475,Total
+07-May-20,UN,0,0,0,State Unassigned
+07-May-20,UP,73,2,120,Uttar Pradesh
+07-May-20,UT,0,0,0,Uttarakhand
+07-May-20,WB,92,7,31,West Bengal
+08-Apr-20,AN,1,0,0,Andaman and Nicobar Islands
+08-Apr-20,AP,34,0,1,Andhra Pradesh
+08-Apr-20,AR,0,0,0,Arunachal Pradesh
+08-Apr-20,AS,0,0,0,Assam
+08-Apr-20,BR,1,0,0,Bihar
+08-Apr-20,CH,0,0,0,Chandigarh
+08-Apr-20,CT,0,0,0,Chhattisgarh
+08-Apr-20,DD,0,0,0,Daman and Diu
+08-Apr-20,DL,93,0,1,Delhi
+08-Apr-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+08-Apr-20,GA,0,0,0,Goa
+08-Apr-20,GJ,11,2,0,Gujarat
+08-Apr-20,HP,0,0,0,Himachal Pradesh
+08-Apr-20,HR,24,0,1,Haryana
+08-Apr-20,JH,0,0,0,Jharkhand
+08-Apr-20,JK,33,0,2,Jammu and Kashmir
+08-Apr-20,KA,6,1,3,Karnataka
+08-Apr-20,KL,9,0,13,Kerala
+08-Apr-20,LA,0,0,0,Ladakh
+08-Apr-20,LD,0,0,0,Lakshadweep
+08-Apr-20,MH,117,8,38,Maharashtra
+08-Apr-20,ML,0,0,0,Meghalaya
+08-Apr-20,MN,0,0,0,Manipur
+08-Apr-20,MP,51,3,4,Madhya Pradesh
+08-Apr-20,MZ,0,0,0,Mizoram
+08-Apr-20,NL,0,0,0,Nagaland
+08-Apr-20,OR,0,0,0,Odisha
+08-Apr-20,PB,7,1,0,Punjab
+08-Apr-20,PY,0,0,0,Puducherry
+08-Apr-20,RJ,40,1,20,Rajasthan
+08-Apr-20,SK,0,0,0,Sikkim
+08-Apr-20,TG,49,0,0,Telangana
+08-Apr-20,TN,48,1,2,Tamil Nadu
+08-Apr-20,TR,0,0,0,Tripura
+08-Apr-20,TT,565,20,96,Total
+08-Apr-20,UN,0,0,0,State Unassigned
+08-Apr-20,UP,29,1,10,Uttar Pradesh
+08-Apr-20,UT,4,0,1,Uttarakhand
+08-Apr-20,WB,8,2,0,West Bengal
+08-Jul-20,AN,2,0,0,Andaman and Nicobar Islands
+08-Jul-20,AP,1062,12,1356,Andhra Pradesh
+08-Jul-20,AR,11,0,4,Arunachal Pradesh
+08-Jul-20,AS,696,6,397,Assam
+08-Jul-20,BR,749,2,203,Bihar
+08-Jul-20,CH,15,0,1,Chandigarh
+08-Jul-20,CT,111,0,107,Chhattisgarh
+08-Jul-20,DD,0,0,0,Daman and Diu
+08-Jul-20,DL,2033,48,3982,Delhi
+08-Jul-20,DN,15,0,11,Dadra and Nagar Haveli and Daman and Diu
+08-Jul-20,GA,136,0,51,Goa
+08-Jul-20,GJ,783,16,569,Gujarat
+08-Jul-20,HP,18,0,43,Himachal Pradesh
+08-Jul-20,HR,691,3,461,Haryana
+08-Jul-20,JH,116,0,66,Jharkhand
+08-Jul-20,JK,330,6,168,Jammu and Kashmir
+08-Jul-20,KA,2062,54,778,Karnataka
+08-Jul-20,KL,301,0,107,Kerala
+08-Jul-20,LA,6,0,28,Ladakh
+08-Jul-20,LD,0,0,0,Lakshadweep
+08-Jul-20,MH,6603,198,4634,Maharashtra
+08-Jul-20,ML,6,1,2,Meghalaya
+08-Jul-20,MN,5,0,22,Manipur
+08-Jul-20,MP,409,7,219,Madhya Pradesh
+08-Jul-20,MZ,5,0,4,Mizoram
+08-Jul-20,NL,13,0,1,Nagaland
+08-Jul-20,OR,527,7,303,Odisha
+08-Jul-20,PB,158,3,274,Punjab
+08-Jul-20,PY,110,0,67,Puducherry
+08-Jul-20,RJ,659,10,291,Rajasthan
+08-Jul-20,SK,6,0,6,Sikkim
+08-Jul-20,TG,1924,11,992,Telangana
+08-Jul-20,TN,3756,64,3051,Tamil Nadu
+08-Jul-20,TR,57,0,76,Tripura
+08-Jul-20,TT,25561,492,19508,Total
+08-Jul-20,UN,-16,0,0,State Unassigned
+08-Jul-20,UP,1188,18,704,Uttar Pradesh
+08-Jul-20,UT,28,3,29,Uttarakhand
+08-Jul-20,WB,986,23,501,West Bengal
+08-Jun-20,AN,0,0,0,Andaman and Nicobar Islands
+08-Jun-20,AP,154,0,42,Andhra Pradesh
+08-Jun-20,AR,6,0,0,Arunachal Pradesh
+08-Jun-20,AS,154,0,148,Assam
+08-Jun-20,BR,177,1,137,Bihar
+08-Jun-20,CH,6,0,11,Chandigarh
+08-Jun-20,CT,124,0,69,Chhattisgarh
+08-Jun-20,DD,0,0,0,Daman and Diu
+08-Jun-20,DL,1007,62,358,Delhi
+08-Jun-20,DN,2,0,0,Dadra and Nagar Haveli and Daman and Diu
+08-Jun-20,GA,30,0,2,Goa
+08-Jun-20,GJ,477,31,321,Gujarat
+08-Jun-20,HP,10,0,5,Himachal Pradesh
+08-Jun-20,HR,406,11,226,Haryana
+08-Jun-20,JH,187,0,29,Jharkhand
+08-Jun-20,JK,198,4,108,Jammu and Kashmir
+08-Jun-20,KA,308,3,309,Karnataka
+08-Jun-20,KL,91,1,11,Kerala
+08-Jun-20,LA,0,0,0,Ladakh
+08-Jun-20,LD,0,0,0,Lakshadweep
+08-Jun-20,MH,2554,109,1661,Maharashtra
+08-Jun-20,ML,3,0,0,Meghalaya
+08-Jun-20,MN,100,0,6,Manipur
+08-Jun-20,MP,237,2,205,Madhya Pradesh
+08-Jun-20,MZ,8,0,0,Mizoram
+08-Jun-20,NL,6,0,0,Nagaland
+08-Jun-20,OR,138,0,99,Odisha
+08-Jun-20,PB,55,2,22,Punjab
+08-Jun-20,PY,9,0,4,Puducherry
+08-Jun-20,RJ,277,6,363,Rajasthan
+08-Jun-20,SK,0,0,0,Sikkim
+08-Jun-20,TG,92,5,0,Telangana
+08-Jun-20,TN,1562,17,528,Tamil Nadu
+08-Jun-20,TR,38,0,0,Tripura
+08-Jun-20,TT,8536,271,5171,Total
+08-Jun-20,UN,-773,0,0,State Unassigned
+08-Jun-20,UP,411,8,159,Uttar Pradesh
+08-Jun-20,UT,56,0,186,Uttarakhand
+08-Jun-20,WB,426,9,162,West Bengal
+08-May-20,AN,0,0,0,Andaman and Nicobar Islands
+08-May-20,AP,54,3,62,Andhra Pradesh
+08-May-20,AR,0,0,0,Arunachal Pradesh
+08-May-20,AS,6,1,0,Assam
+08-May-20,BR,29,0,49,Bihar
+08-May-20,CH,11,1,0,Chandigarh
+08-May-20,CT,0,0,2,Chhattisgarh
+08-May-20,DD,0,0,0,Daman and Diu
+08-May-20,DL,338,2,89,Delhi
+08-May-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+08-May-20,GA,0,0,0,Goa
+08-May-20,GJ,390,24,163,Gujarat
+08-May-20,HP,4,0,0,Himachal Pradesh
+08-May-20,HR,22,1,19,Haryana
+08-May-20,JH,22,0,0,Jharkhand
+08-May-20,JK,30,0,29,Jammu and Kashmir
+08-May-20,KA,48,0,10,Karnataka
+08-May-20,KL,1,0,10,Kerala
+08-May-20,LA,0,0,1,Ladakh
+08-May-20,LD,0,0,0,Lakshadweep
+08-May-20,MH,1089,37,169,Maharashtra
+08-May-20,ML,0,0,0,Meghalaya
+08-May-20,MN,0,0,0,Manipur
+08-May-20,MP,89,7,118,Madhya Pradesh
+08-May-20,MZ,0,0,0,Mizoram
+08-May-20,NL,0,0,0,Nagaland
+08-May-20,OR,51,0,1,Odisha
+08-May-20,PB,87,1,3,Punjab
+08-May-20,PY,1,0,2,Puducherry
+08-May-20,RJ,152,4,122,Rajasthan
+08-May-20,SK,0,0,0,Sikkim
+08-May-20,TG,10,0,34,Telangana
+08-May-20,TN,600,3,58,Tamil Nadu
+08-May-20,TR,30,0,0,Tripura
+08-May-20,TT,3339,97,1111,Total
+08-May-20,UN,0,0,0,State Unassigned
+08-May-20,UP,143,4,137,Uttar Pradesh
+08-May-20,UT,2,0,6,Uttarakhand
+08-May-20,WB,130,9,27,West Bengal
+09-Apr-20,AN,0,0,10,Andaman and Nicobar Islands
+09-Apr-20,AP,15,2,4,Andhra Pradesh
+09-Apr-20,AR,0,0,0,Arunachal Pradesh
+09-Apr-20,AS,1,0,0,Assam
+09-Apr-20,BR,19,0,0,Bihar
+09-Apr-20,CH,0,0,0,Chandigarh
+09-Apr-20,CT,8,0,0,Chhattisgarh
+09-Apr-20,DD,0,0,0,Daman and Diu
+09-Apr-20,DL,51,3,4,Delhi
+09-Apr-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+09-Apr-20,GA,0,0,0,Goa
+09-Apr-20,GJ,76,2,1,Gujarat
+09-Apr-20,HP,1,0,0,Himachal Pradesh
+09-Apr-20,HR,3,0,0,Haryana
+09-Apr-20,JH,9,1,0,Jharkhand
+09-Apr-20,JK,26,1,0,Jammu and Kashmir
+09-Apr-20,KA,16,1,2,Karnataka
+09-Apr-20,KL,12,0,13,Kerala
+09-Apr-20,LA,0,0,0,Ladakh
+09-Apr-20,LD,0,0,0,Lakshadweep
+09-Apr-20,MH,229,25,8,Maharashtra
+09-Apr-20,ML,0,0,0,Meghalaya
+09-Apr-20,MN,0,0,0,Manipur
+09-Apr-20,MP,70,9,0,Madhya Pradesh
+09-Apr-20,MZ,0,0,0,Mizoram
+09-Apr-20,NL,0,0,0,Nagaland
+09-Apr-20,OR,6,0,0,Odisha
+09-Apr-20,PB,24,1,4,Punjab
+09-Apr-20,PY,0,0,0,Puducherry
+09-Apr-20,RJ,80,0,15,Rajasthan
+09-Apr-20,SK,0,0,0,Sikkim
+09-Apr-20,TG,18,1,0,Telangana
+09-Apr-20,TN,96,0,6,Tamil Nadu
+09-Apr-20,TR,0,0,0,Tripura
+09-Apr-20,TT,813,46,70,Total
+09-Apr-20,UN,0,0,0,State Unassigned
+09-Apr-20,UP,49,0,0,Uttar Pradesh
+09-Apr-20,UT,0,0,0,Uttarakhand
+09-Apr-20,WB,4,0,3,West Bengal
+09-Jul-20,AN,7,0,9,Andaman and Nicobar Islands
+09-Jul-20,AP,1555,13,1053,Andhra Pradesh
+09-Jul-20,AR,15,0,11,Arunachal Pradesh
+09-Jul-20,AS,568,5,421,Assam
+09-Jul-20,BR,704,9,251,Bihar
+09-Jul-20,CH,16,0,1,Chandigarh
+09-Jul-20,CT,140,1,68,Chhattisgarh
+09-Jul-20,DD,0,0,0,Daman and Diu
+09-Jul-20,DL,2187,45,4027,Delhi
+09-Jul-20,DN,14,0,10,Dadra and Nagar Haveli and Daman and Diu
+09-Jul-20,GA,112,1,66,Goa
+09-Jul-20,GJ,861,15,429,Gujarat
+09-Jul-20,HP,39,0,13,Himachal Pradesh
+09-Jul-20,HR,674,5,399,Haryana
+09-Jul-20,JH,134,1,40,Jharkhand
+09-Jul-20,JK,240,5,128,Jammu and Kashmir
+09-Jul-20,KA,2228,17,957,Karnataka
+09-Jul-20,KL,339,0,149,Kerala
+09-Jul-20,LA,8,0,27,Ladakh
+09-Jul-20,LD,0,0,0,Lakshadweep
+09-Jul-20,MH,6875,219,4067,Maharashtra
+09-Jul-20,ML,13,0,0,Meghalaya
+09-Jul-20,MN,15,0,6,Manipur
+09-Jul-20,MP,305,5,245,Madhya Pradesh
+09-Jul-20,MZ,0,0,0,Mizoram
+09-Jul-20,NL,16,0,0,Nagaland
+09-Jul-20,OR,577,6,401,Odisha
+09-Jul-20,PB,233,5,117,Punjab
+09-Jul-20,PY,49,2,35,Puducherry
+09-Jul-20,RJ,500,9,204,Rajasthan
+09-Jul-20,SK,1,0,0,Sikkim
+09-Jul-20,TG,1410,7,913,Telangana
+09-Jul-20,TN,4231,65,3994,Tamil Nadu
+09-Jul-20,TR,16,0,14,Tripura
+09-Jul-20,TT,25790,479,19408,Total
+09-Jul-20,UN,-633,0,0,State Unassigned
+09-Jul-20,UP,1206,17,796,Uttar Pradesh
+09-Jul-20,UT,47,0,22,Uttarakhand
+09-Jul-20,WB,1088,27,535,West Bengal
+09-Jun-20,AN,1,0,0,Andaman and Nicobar Islands
+09-Jun-20,AP,69,2,48,Andhra Pradesh
+09-Jun-20,AR,0,0,1,Arunachal Pradesh
+09-Jun-20,AS,215,1,312,Assam
+09-Jun-20,BR,208,2,228,Bihar
+09-Jun-20,CH,6,0,0,Chandigarh
+09-Jun-20,CT,14,1,12,Chhattisgarh
+09-Jun-20,DD,0,0,0,Daman and Diu
+09-Jun-20,DL,1366,31,504,Delhi
+09-Jun-20,DN,2,0,0,Dadra and Nagar Haveli and Daman and Diu
+09-Jun-20,GA,29,0,0,Goa
+09-Jun-20,GJ,470,33,409,Gujarat
+09-Jun-20,HP,16,0,14,Himachal Pradesh
+09-Jun-20,HR,355,6,107,Haryana
+09-Jun-20,JH,126,1,40,Jharkhand
+09-Jun-20,JK,61,3,182,Jammu and Kashmir
+09-Jun-20,KA,161,2,164,Karnataka
+09-Jun-20,KL,91,0,34,Kerala
+09-Jun-20,LA,5,0,0,Ladakh
+09-Jun-20,LD,0,0,0,Lakshadweep
+09-Jun-20,MH,2258,120,1664,Maharashtra
+09-Jun-20,ML,4,0,0,Meghalaya
+09-Jun-20,MN,32,0,6,Manipur
+09-Jun-20,MP,211,6,193,Madhya Pradesh
+09-Jun-20,MZ,46,0,0,Mizoram
+09-Jun-20,NL,5,0,2,Nagaland
+09-Jun-20,OR,146,0,140,Odisha
+09-Jun-20,PB,56,2,39,Punjab
+09-Jun-20,PY,4,0,2,Puducherry
+09-Jun-20,RJ,369,9,211,Rajasthan
+09-Jun-20,SK,6,0,3,Sikkim
+09-Jun-20,TG,178,6,0,Telangana
+09-Jun-20,TN,1685,18,798,Tamil Nadu
+09-Jun-20,TR,26,1,0,Tripura
+09-Jun-20,TT,9981,272,5634,Total
+09-Jun-20,UN,874,0,0,State Unassigned
+09-Jun-20,UP,388,18,325,Uttar Pradesh
+09-Jun-20,UT,126,0,41,Uttarakhand
+09-Jun-20,WB,372,10,155,West Bengal
+09-May-20,AN,0,0,0,Andaman and Nicobar Islands
+09-May-20,AP,43,3,45,Andhra Pradesh
+09-May-20,AR,0,0,0,Arunachal Pradesh
+09-May-20,AS,2,-1,0,Assam
+09-May-20,BR,32,0,51,Bihar
+09-May-20,CH,23,0,3,Chandigarh
+09-May-20,CT,0,0,5,Chhattisgarh
+09-May-20,DD,0,0,0,Daman and Diu
+09-May-20,DL,224,0,0,Delhi
+09-May-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+09-May-20,GA,0,0,0,Goa
+09-May-20,GJ,394,23,219,Gujarat
+09-May-20,HP,2,0,1,Himachal Pradesh
+09-May-20,HR,28,1,11,Haryana
+09-May-20,JH,2,0,37,Jharkhand
+09-May-20,JK,13,0,4,Jammu and Kashmir
+09-May-20,KA,41,0,10,Karnataka
+09-May-20,KL,2,0,1,Kerala
+09-May-20,LA,0,0,0,Ladakh
+09-May-20,LD,0,0,0,Lakshadweep
+09-May-20,MH,1165,48,330,Maharashtra
+09-May-20,ML,1,0,0,Meghalaya
+09-May-20,MN,0,0,0,Manipur
+09-May-20,MP,116,11,131,Madhya Pradesh
+09-May-20,MZ,0,0,0,Mizoram
+09-May-20,NL,0,0,0,Nagaland
+09-May-20,OR,82,1,5,Odisha
+09-May-20,PB,31,2,5,Punjab
+09-May-20,PY,0,0,0,Puducherry
+09-May-20,RJ,129,3,151,Rajasthan
+09-May-20,SK,0,0,0,Sikkim
+09-May-20,TG,31,1,24,Telangana
+09-May-20,TN,526,4,219,Tamil Nadu
+09-May-20,TR,17,0,0,Tripura
+09-May-20,TT,3175,115,1414,Total
+09-May-20,UN,0,0,0,State Unassigned
+09-May-20,UP,159,8,112,Uttar Pradesh
+09-May-20,UT,4,0,1,Uttarakhand
+09-May-20,WB,108,11,49,West Bengal
+10-Apr-20,AN,0,0,0,Andaman and Nicobar Islands
+10-Apr-20,AP,18,0,0,Andhra Pradesh
+10-Apr-20,AR,0,0,0,Arunachal Pradesh
+10-Apr-20,AS,0,1,0,Assam
+10-Apr-20,BR,2,0,0,Bihar
+10-Apr-20,CH,1,0,0,Chandigarh
+10-Apr-20,CT,0,0,0,Chhattisgarh
+10-Apr-20,DD,0,0,0,Daman and Diu
+10-Apr-20,DL,183,2,2,Delhi
+10-Apr-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+10-Apr-20,GA,0,0,1,Goa
+10-Apr-20,GJ,116,1,7,Gujarat
+10-Apr-20,HP,0,0,0,Himachal Pradesh
+10-Apr-20,HR,6,0,4,Haryana
+10-Apr-20,JH,1,0,0,Jharkhand
+10-Apr-20,JK,23,0,0,Jammu and Kashmir
+10-Apr-20,KA,10,0,4,Karnataka
+10-Apr-20,KL,7,0,27,Kerala
+10-Apr-20,LA,1,0,1,Ladakh
+10-Apr-20,LD,0,0,0,Lakshadweep
+10-Apr-20,MH,210,12,63,Maharashtra
+10-Apr-20,ML,0,0,0,Meghalaya
+10-Apr-20,MN,0,0,0,Manipur
+10-Apr-20,MP,40,4,12,Madhya Pradesh
+10-Apr-20,MZ,0,0,0,Mizoram
+10-Apr-20,NL,0,0,0,Nagaland
+10-Apr-20,OR,2,0,10,Odisha
+10-Apr-20,PB,21,1,2,Punjab
+10-Apr-20,PY,2,0,0,Puducherry
+10-Apr-20,RJ,98,0,0,Rajasthan
+10-Apr-20,SK,0,0,0,Sikkim
+10-Apr-20,TG,16,0,0,Telangana
+10-Apr-20,TN,77,1,17,Tamil Nadu
+10-Apr-20,TR,1,0,0,Tripura
+10-Apr-20,TT,871,22,151,Total
+10-Apr-20,UN,0,0,0,State Unassigned
+10-Apr-20,UP,23,0,1,Uttar Pradesh
+10-Apr-20,UT,0,0,0,Uttarakhand
+10-Apr-20,WB,13,0,0,West Bengal
+10-Jul-20,AN,0,0,9,Andaman and Nicobar Islands
+10-Jul-20,AP,1608,15,1040,Andhra Pradesh
+10-Jul-20,AR,33,0,0,Arunachal Pradesh
+10-Jul-20,AS,936,8,701,Assam
+10-Jul-20,BR,352,2,459,Bihar
+10-Jul-20,CH,13,0,5,Chandigarh
+10-Jul-20,CT,166,2,125,Chhattisgarh
+10-Jul-20,DD,0,0,0,Daman and Diu
+10-Jul-20,DL,2089,42,2468,Delhi
+10-Jul-20,DN,14,0,19,Dadra and Nagar Haveli and Daman and Diu
+10-Jul-20,GA,100,0,74,Goa
+10-Jul-20,GJ,875,14,441,Gujarat
+10-Jul-20,HP,31,0,39,Himachal Pradesh
+10-Jul-20,HR,570,3,399,Haryana
+10-Jul-20,JH,250,0,14,Jharkhand
+10-Jul-20,JK,387,5,91,Jammu and Kashmir
+10-Jul-20,KA,2313,57,1003,Karnataka
+10-Jul-20,KL,416,0,112,Kerala
+10-Jul-20,LA,9,0,2,Ladakh
+10-Jul-20,LD,0,0,0,Lakshadweep
+10-Jul-20,MH,7862,226,5366,Maharashtra
+10-Jul-20,ML,73,0,0,Meghalaya
+10-Jul-20,MN,132,0,33,Manipur
+10-Jul-20,MP,316,4,249,Madhya Pradesh
+10-Jul-20,MZ,23,0,0,Mizoram
+10-Jul-20,NL,59,0,0,Nagaland
+10-Jul-20,OR,755,6,565,Odisha
+10-Jul-20,PB,217,4,72,Punjab
+10-Jul-20,PY,72,1,18,Puducherry
+10-Jul-20,RJ,611,6,550,Rajasthan
+10-Jul-20,SK,0,0,9,Sikkim
+10-Jul-20,TG,1278,8,1013,Telangana
+10-Jul-20,TN,3680,64,4163,Tamil Nadu
+10-Jul-20,TR,142,0,34,Tripura
+10-Jul-20,TT,27762,520,20289,Total
+10-Jul-20,UN,-224,0,0,State Unassigned
+10-Jul-20,UP,1338,27,660,Uttar Pradesh
+10-Jul-20,UT,68,0,34,Uttarakhand
+10-Jul-20,WB,1198,26,522,West Bengal
+10-Jun-20,AN,1,0,0,Andaman and Nicobar Islands
+10-Jun-20,AP,365,1,110,Andhra Pradesh
+10-Jun-20,AR,4,0,2,Arunachal Pradesh
+10-Jun-20,AS,235,1,152,Assam
+10-Jun-20,BR,243,1,164,Bihar
+10-Jun-20,CH,2,0,4,Chandigarh
+10-Jun-20,CT,51,1,4,Chhattisgarh
+10-Jun-20,DD,0,0,0,Daman and Diu
+10-Jun-20,DL,1501,79,384,Delhi
+10-Jun-20,DN,5,0,0,Dadra and Nagar Haveli and Daman and Diu
+10-Jun-20,GA,28,0,0,Goa
+10-Jun-20,GJ,510,34,370,Gujarat
+10-Jun-20,HP,14,1,13,Himachal Pradesh
+10-Jun-20,HR,370,7,381,Haryana
+10-Jun-20,JH,135,0,33,Jharkhand
+10-Jun-20,JK,161,3,165,Jammu and Kashmir
+10-Jun-20,KA,120,3,257,Karnataka
+10-Jun-20,KL,65,1,57,Kerala
+10-Jun-20,LA,7,0,0,Ladakh
+10-Jun-20,LD,0,0,0,Lakshadweep
+10-Jun-20,MH,3254,149,1877,Maharashtra
+10-Jun-20,ML,1,0,0,Meghalaya
+10-Jun-20,MN,7,0,0,Manipur
+10-Jun-20,MP,200,7,163,Madhya Pradesh
+10-Jun-20,MZ,5,0,0,Mizoram
+10-Jun-20,NL,1,0,12,Nagaland
+10-Jun-20,OR,110,0,149,Odisha
+10-Jun-20,PB,86,0,65,Punjab
+10-Jun-20,PY,12,0,5,Puducherry
+10-Jun-20,RJ,355,4,241,Rajasthan
+10-Jun-20,SK,0,0,0,Sikkim
+10-Jun-20,TG,191,8,75,Telangana
+10-Jun-20,TN,1927,19,1008,Tamil Nadu
+10-Jun-20,TR,31,0,47,Tripura
+10-Jun-20,TT,11156,358,6275,Total
+10-Jun-20,UN,516,0,0,State Unassigned
+10-Jun-20,UP,275,20,302,Uttar Pradesh
+10-Jun-20,UT,25,2,76,Uttarakhand
+10-Jun-20,WB,343,17,159,West Bengal
+10-May-20,AN,0,0,0,Andaman and Nicobar Islands
+10-May-20,AP,50,1,38,Andhra Pradesh
+10-May-20,AR,0,0,0,Arunachal Pradesh
+10-May-20,AS,1,0,0,Assam
+10-May-20,BR,96,1,36,Bihar
+10-May-20,CH,4,1,0,Chandigarh
+10-May-20,CT,0,0,6,Chhattisgarh
+10-May-20,DD,0,0,0,Daman and Diu
+10-May-20,DL,381,5,49,Delhi
+10-May-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+10-May-20,GA,0,0,0,Goa
+10-May-20,GJ,398,21,454,Gujarat
+10-May-20,HP,6,0,0,Himachal Pradesh
+10-May-20,HR,28,1,10,Haryana
+10-May-20,JH,1,0,0,Jharkhand
+10-May-20,JK,25,0,15,Jammu and Kashmir
+10-May-20,KA,54,1,36,Karnataka
+10-May-20,KL,7,0,4,Kerala
+10-May-20,LA,0,0,3,Ladakh
+10-May-20,LD,0,0,0,Lakshadweep
+10-May-20,MH,1943,53,399,Maharashtra
+10-May-20,ML,0,0,0,Meghalaya
+10-May-20,MN,0,0,0,Manipur
+10-May-20,MP,157,4,196,Madhya Pradesh
+10-May-20,MZ,0,0,0,Mizoram
+10-May-20,NL,0,0,0,Nagaland
+10-May-20,OR,25,0,0,Odisha
+10-May-20,PB,61,0,9,Punjab
+10-May-20,PY,2,0,1,Puducherry
+10-May-20,RJ,106,2,79,Rajasthan
+10-May-20,SK,0,0,0,Sikkim
+10-May-20,TG,33,0,0,Telangana
+10-May-20,TN,669,3,135,Tamil Nadu
+10-May-20,TR,16,0,0,Tripura
+10-May-20,TT,4311,112,1669,Total
+10-May-20,UN,0,0,0,State Unassigned
+10-May-20,UP,94,5,154,Uttar Pradesh
+10-May-20,UT,1,0,0,Uttarakhand
+10-May-20,WB,153,14,45,West Bengal
+11-Apr-20,AN,0,0,0,Andaman and Nicobar Islands
+11-Apr-20,AP,24,0,0,Andhra Pradesh
+11-Apr-20,AR,0,0,0,Arunachal Pradesh
+11-Apr-20,AS,0,0,0,Assam
+11-Apr-20,BR,4,0,0,Bihar
+11-Apr-20,CH,0,0,0,Chandigarh
+11-Apr-20,CT,7,0,0,Chhattisgarh
+11-Apr-20,DD,0,0,0,Daman and Diu
+11-Apr-20,DL,166,5,0,Delhi
+11-Apr-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+11-Apr-20,GA,0,0,4,Goa
+11-Apr-20,GJ,90,3,11,Gujarat
+11-Apr-20,HP,4,0,6,Himachal Pradesh
+11-Apr-20,HR,3,0,0,Haryana
+11-Apr-20,JH,3,0,0,Jharkhand
+11-Apr-20,JK,17,0,0,Jammu and Kashmir
+11-Apr-20,KA,8,0,5,Karnataka
+11-Apr-20,KL,10,1,19,Kerala
+11-Apr-20,LA,0,0,0,Ladakh
+11-Apr-20,LD,0,0,0,Lakshadweep
+11-Apr-20,MH,187,17,20,Maharashtra
+11-Apr-20,ML,0,0,0,Meghalaya
+11-Apr-20,MN,0,0,0,Manipur
+11-Apr-20,MP,78,4,1,Madhya Pradesh
+11-Apr-20,MZ,0,0,0,Mizoram
+11-Apr-20,NL,0,0,0,Nagaland
+11-Apr-20,OR,4,0,0,Odisha
+11-Apr-20,PB,7,1,0,Punjab
+11-Apr-20,PY,0,0,0,Puducherry
+11-Apr-20,RJ,139,6,56,Rajasthan
+11-Apr-20,SK,0,0,0,Sikkim
+11-Apr-20,TG,16,2,51,Telangana
+11-Apr-20,TN,58,1,0,Tamil Nadu
+11-Apr-20,TR,0,0,0,Tripura
+11-Apr-20,TT,854,40,186,Total
+11-Apr-20,UN,0,0,0,State Unassigned
+11-Apr-20,UP,19,1,13,Uttar Pradesh
+11-Apr-20,UT,0,0,0,Uttarakhand
+11-Apr-20,WB,10,0,0,West Bengal
+11-Jul-20,AN,0,0,0,Andaman and Nicobar Islands
+11-Jul-20,AP,1813,17,1199,Andhra Pradesh
+11-Jul-20,AR,6,0,5,Arunachal Pradesh
+11-Jul-20,AS,535,2,578,Assam
+11-Jul-20,BR,709,7,740,Bihar
+11-Jul-20,CH,13,1,5,Chandigarh
+11-Jul-20,CT,65,0,42,Chhattisgarh
+11-Jul-20,DD,0,0,0,Daman and Diu
+11-Jul-20,DL,1781,34,2998,Delhi
+11-Jul-20,DN,14,0,12,Dadra and Nagar Haveli and Daman and Diu
+11-Jul-20,GA,117,3,81,Goa
+11-Jul-20,GJ,872,10,502,Gujarat
+11-Jul-20,HP,11,0,23,Himachal Pradesh
+11-Jul-20,HR,648,7,490,Haryana
+11-Jul-20,JH,145,1,32,Jharkhand
+11-Jul-20,JK,268,10,109,Jammu and Kashmir
+11-Jul-20,KA,2798,70,880,Karnataka
+11-Jul-20,KL,488,2,143,Kerala
+11-Jul-20,LA,13,0,11,Ladakh
+11-Jul-20,LD,0,0,0,Lakshadweep
+11-Jul-20,MH,8139,223,4360,Maharashtra
+11-Jul-20,ML,76,0,0,Meghalaya
+11-Jul-20,MN,11,0,11,Manipur
+11-Jul-20,MP,544,6,198,Madhya Pradesh
+11-Jul-20,MZ,1,0,7,Mizoram
+11-Jul-20,NL,16,0,9,Nagaland
+11-Jul-20,OR,570,6,388,Odisha
+11-Jul-20,PB,230,8,23,Punjab
+11-Jul-20,PY,65,1,53,Puducherry
+11-Jul-20,RJ,574,6,249,Rajasthan
+11-Jul-20,SK,26,0,0,Sikkim
+11-Jul-20,TG,1178,9,1714,Telangana
+11-Jul-20,TN,3965,69,3591,Tamil Nadu
+11-Jul-20,TR,31,1,3,Tripura
+11-Jul-20,TT,27757,543,19981,Total
+11-Jul-20,UN,-745,0,0,State Unassigned
+11-Jul-20,UP,1392,24,902,Uttar Pradesh
+11-Jul-20,UT,44,0,12,Uttarakhand
+11-Jul-20,WB,1344,26,611,West Bengal
+11-Jun-20,AN,3,0,0,Andaman and Nicobar Islands
+11-Jun-20,AP,182,2,99,Andhra Pradesh
+11-Jun-20,AR,6,0,0,Arunachal Pradesh
+11-Jun-20,AS,145,0,184,Assam
+11-Jun-20,BR,250,0,152,Bihar
+11-Jun-20,CH,4,0,4,Chandigarh
+11-Jun-20,CT,136,0,70,Chhattisgarh
+11-Jun-20,DD,0,0,0,Daman and Diu
+11-Jun-20,DL,1877,101,486,Delhi
+11-Jun-20,DN,1,0,0,Dadra and Nagar Haveli and Daman and Diu
+11-Jun-20,GA,30,0,0,Goa
+11-Jun-20,GJ,513,38,366,Gujarat
+11-Jun-20,HP,19,0,26,Himachal Pradesh
+11-Jun-20,HR,389,12,73,Haryana
+11-Jun-20,JH,48,0,38,Jharkhand
+11-Jun-20,JK,67,1,149,Jammu and Kashmir
+11-Jun-20,KA,204,3,114,Karnataka
+11-Jun-20,KL,83,1,62,Kerala
+11-Jun-20,LA,20,0,4,Ladakh
+11-Jun-20,LD,0,0,0,Lakshadweep
+11-Jun-20,MH,3607,152,1562,Maharashtra
+11-Jun-20,ML,0,0,5,Meghalaya
+11-Jun-20,MN,55,0,9,Manipur
+11-Jun-20,MP,192,4,150,Madhya Pradesh
+11-Jun-20,MZ,9,0,0,Mizoram
+11-Jun-20,NL,2,0,7,Nagaland
+11-Jun-20,OR,136,1,72,Odisha
+11-Jun-20,PB,82,4,27,Punjab
+11-Jun-20,PY,13,2,7,Puducherry
+11-Jun-20,RJ,238,6,206,Rajasthan
+11-Jun-20,SK,0,0,0,Sikkim
+11-Jun-20,TG,209,9,176,Telangana
+11-Jun-20,TN,1875,23,1372,Tamil Nadu
+11-Jun-20,TR,25,0,39,Tripura
+11-Jun-20,TT,11135,394,6044,Total
+11-Jun-20,UN,-296,0,0,State Unassigned
+11-Jun-20,UP,478,24,321,Uttar Pradesh
+11-Jun-20,UT,93,1,55,Uttarakhand
+11-Jun-20,WB,440,10,209,West Bengal
+11-May-20,AN,0,0,0,Andaman and Nicobar Islands
+11-May-20,AP,38,0,73,Andhra Pradesh
+11-May-20,AR,0,0,0,Arunachal Pradesh
+11-May-20,AS,2,0,5,Assam
+11-May-20,BR,42,0,23,Bihar
+11-May-20,CH,8,0,4,Chandigarh
+11-May-20,CT,0,0,4,Chhattisgarh
+11-May-20,DD,0,0,0,Daman and Diu
+11-May-20,DL,310,0,60,Delhi
+11-May-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+11-May-20,GA,0,0,0,Goa
+11-May-20,GJ,347,20,235,Gujarat
+11-May-20,HP,1,0,0,Himachal Pradesh
+11-May-20,HR,27,1,37,Haryana
+11-May-20,JH,4,0,0,Jharkhand
+11-May-20,JK,18,1,44,Jammu and Kashmir
+11-May-20,KA,14,0,4,Karnataka
+11-May-20,KL,7,0,0,Kerala
+11-May-20,LA,0,0,1,Ladakh
+11-May-20,LD,0,0,0,Lakshadweep
+11-May-20,MH,1230,36,587,Maharashtra
+11-May-20,ML,0,0,0,Meghalaya
+11-May-20,MN,0,0,0,Manipur
+11-May-20,MP,171,6,71,Madhya Pradesh
+11-May-20,MZ,0,0,0,Mizoram
+11-May-20,NL,0,0,0,Nagaland
+11-May-20,OR,38,0,17,Odisha
+11-May-20,PB,54,0,2,Punjab
+11-May-20,PY,0,0,0,Puducherry
+11-May-20,RJ,174,5,83,Rajasthan
+11-May-20,SK,0,0,0,Sikkim
+11-May-20,TG,79,0,50,Telangana
+11-May-20,TN,798,6,92,Tamil Nadu
+11-May-20,TR,0,0,0,Tripura
+11-May-20,TT,3592,81,1579,Total
+11-May-20,UN,0,0,0,State Unassigned
+11-May-20,UP,106,1,105,Uttar Pradesh
+11-May-20,UT,0,0,0,Uttarakhand
+11-May-20,WB,124,5,82,West Bengal
+12-Apr-20,AN,0,0,0,Andaman and Nicobar Islands
+12-Apr-20,AP,15,1,2,Andhra Pradesh
+12-Apr-20,AR,0,0,0,Arunachal Pradesh
+12-Apr-20,AS,1,0,0,Assam
+12-Apr-20,BR,0,0,11,Bihar
+12-Apr-20,CH,2,0,0,Chandigarh
+12-Apr-20,CT,6,0,1,Chhattisgarh
+12-Apr-20,DD,0,0,0,Daman and Diu
+12-Apr-20,DL,85,5,1,Delhi
+12-Apr-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+12-Apr-20,GA,0,0,0,Goa
+12-Apr-20,GJ,48,2,0,Gujarat
+12-Apr-20,HP,0,0,4,Himachal Pradesh
+12-Apr-20,HR,16,1,8,Haryana
+12-Apr-20,JH,2,1,0,Jharkhand
+12-Apr-20,JK,21,0,0,Jammu and Kashmir
+12-Apr-20,KA,17,0,15,Karnataka
+12-Apr-20,KL,2,0,36,Kerala
+12-Apr-20,LA,0,0,0,Ladakh
+12-Apr-20,LD,0,0,0,Lakshadweep
+12-Apr-20,MH,221,22,9,Maharashtra
+12-Apr-20,ML,0,0,0,Meghalaya
+12-Apr-20,MN,0,0,0,Manipur
+12-Apr-20,MP,33,3,3,Madhya Pradesh
+12-Apr-20,MZ,0,0,0,Mizoram
+12-Apr-20,NL,0,0,0,Nagaland
+12-Apr-20,OR,0,0,0,Odisha
+12-Apr-20,PB,12,0,3,Punjab
+12-Apr-20,PY,0,0,0,Puducherry
+12-Apr-20,RJ,104,2,5,Rajasthan
+12-Apr-20,SK,0,0,0,Sikkim
+12-Apr-20,TG,28,2,7,Telangana
+12-Apr-20,TN,106,1,6,Tamil Nadu
+12-Apr-20,TR,0,0,0,Tripura
+12-Apr-20,TT,758,42,114,Total
+12-Apr-20,UN,0,0,0,State Unassigned
+12-Apr-20,UP,31,0,0,Uttar Pradesh
+12-Apr-20,UT,0,0,0,Uttarakhand
+12-Apr-20,WB,8,2,3,West Bengal
+12-Jul-20,AN,7,0,8,Andaman and Nicobar Islands
+12-Jul-20,AP,1933,19,1019,Andhra Pradesh
+12-Jul-20,AR,19,0,13,Arunachal Pradesh
+12-Jul-20,AS,735,4,468,Assam
+12-Jul-20,BR,1266,7,962,Bihar
+12-Jul-20,CH,10,0,4,Chandigarh
+12-Jul-20,CT,184,2,83,Chhattisgarh
+12-Jul-20,DD,0,0,0,Daman and Diu
+12-Jul-20,DL,1573,37,2276,Delhi
+12-Jul-20,DN,16,0,31,Dadra and Nagar Haveli and Daman and Diu
+12-Jul-20,GA,85,2,59,Goa
+12-Jul-20,GJ,879,13,513,Gujarat
+12-Jul-20,HP,31,0,21,Himachal Pradesh
+12-Jul-20,HR,658,4,589,Haryana
+12-Jul-20,JH,97,7,52,Jharkhand
+12-Jul-20,JK,357,10,84,Jammu and Kashmir
+12-Jul-20,KA,2627,71,693,Karnataka
+12-Jul-20,KL,435,2,132,Kerala
+12-Jul-20,LA,9,0,0,Ladakh
+12-Jul-20,LD,0,0,0,Lakshadweep
+12-Jul-20,MH,7827,173,3340,Maharashtra
+12-Jul-20,ML,33,0,0,Meghalaya
+12-Jul-20,MN,16,0,53,Manipur
+12-Jul-20,MP,431,9,197,Madhya Pradesh
+12-Jul-20,MZ,4,0,0,Mizoram
+12-Jul-20,NL,26,0,14,Nagaland
+12-Jul-20,OR,595,5,390,Odisha
+12-Jul-20,PB,234,4,352,Punjab
+12-Jul-20,PY,81,0,49,Puducherry
+12-Jul-20,RJ,644,7,234,Rajasthan
+12-Jul-20,SK,4,0,1,Sikkim
+12-Jul-20,TG,1269,8,1563,Telangana
+12-Jul-20,TN,4244,68,3617,Tamil Nadu
+12-Jul-20,TR,105,0,46,Tripura
+12-Jul-20,TT,29106,500,18198,Total
+12-Jul-20,UN,-392,0,0,State Unassigned
+12-Jul-20,UP,1384,21,645,Uttar Pradesh
+12-Jul-20,UT,120,1,68,Uttarakhand
+12-Jul-20,WB,1560,26,622,West Bengal
+12-Jun-20,AN,0,0,0,Andaman and Nicobar Islands
+12-Jun-20,AP,207,0,123,Andhra Pradesh
+12-Jun-20,AR,19,0,0,Arunachal Pradesh
+12-Jun-20,AS,263,2,152,Assam
+12-Jun-20,BR,148,1,230,Bihar
+12-Jun-20,CH,13,0,2,Chandigarh
+12-Jun-20,CT,47,0,123,Chhattisgarh
+12-Jun-20,DD,0,0,0,Daman and Diu
+12-Jun-20,DL,2137,129,667,Delhi
+12-Jun-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+12-Jun-20,GA,46,0,2,Goa
+12-Jun-20,GJ,495,31,392,Gujarat
+12-Jun-20,HP,16,0,17,Himachal Pradesh
+12-Jun-20,HR,366,6,214,Haryana
+12-Jun-20,JH,57,0,55,Jharkhand
+12-Jun-20,JK,156,1,266,Jammu and Kashmir
+12-Jun-20,KA,271,7,464,Karnataka
+12-Jun-20,KL,78,1,32,Kerala
+12-Jun-20,LA,104,0,4,Ladakh
+12-Jun-20,LD,0,0,0,Lakshadweep
+12-Jun-20,MH,3493,127,1718,Maharashtra
+12-Jun-20,ML,0,0,4,Meghalaya
+12-Jun-20,MN,19,0,0,Manipur
+12-Jun-20,MP,202,9,159,Madhya Pradesh
+12-Jun-20,MZ,2,0,0,Mizoram
+12-Jun-20,NL,26,0,28,Nagaland
+12-Jun-20,OR,112,1,120,Odisha
+12-Jun-20,PB,99,4,23,Punjab
+12-Jun-20,PY,6,1,9,Puducherry
+12-Jun-20,RJ,230,7,236,Rajasthan
+12-Jun-20,SK,50,0,0,Sikkim
+12-Jun-20,TG,164,9,285,Telangana
+12-Jun-20,TN,1982,18,1342,Tamil Nadu
+12-Jun-20,TR,41,0,0,Tripura
+12-Jun-20,TT,11306,388,7263,Total
+12-Jun-20,UN,-616,0,0,State Unassigned
+12-Jun-20,UP,528,20,317,Uttar Pradesh
+12-Jun-20,UT,69,5,61,Uttarakhand
+12-Jun-20,WB,476,9,218,West Bengal
+12-May-20,AN,0,0,0,Andaman and Nicobar Islands
+12-May-20,AP,71,1,58,Andhra Pradesh
+12-May-20,AR,0,0,0,Arunachal Pradesh
+12-May-20,AS,0,0,0,Assam
+12-May-20,BR,130,0,5,Bihar
+12-May-20,CH,6,0,2,Chandigarh
+12-May-20,CT,0,0,1,Chhattisgarh
+12-May-20,DD,0,0,0,Daman and Diu
+12-May-20,DL,406,13,383,Delhi
+12-May-20,DN,0,0,1,Dadra and Nagar Haveli and Daman and Diu
+12-May-20,GA,0,0,0,Goa
+12-May-20,GJ,362,24,466,Gujarat
+12-May-20,HP,8,0,0,Himachal Pradesh
+12-May-20,HR,50,0,5,Haryana
+12-May-20,JH,11,0,1,Jharkhand
+12-May-20,JK,55,0,28,Jammu and Kashmir
+12-May-20,KA,63,0,7,Karnataka
+12-May-20,KL,5,0,0,Kerala
+12-May-20,LA,0,0,0,Ladakh
+12-May-20,LD,0,0,0,Lakshadweep
+12-May-20,MH,1026,53,339,Maharashtra
+12-May-20,ML,0,0,0,Meghalaya
+12-May-20,MN,0,0,0,Manipur
+12-May-20,MP,201,4,113,Madhya Pradesh
+12-May-20,MZ,0,0,0,Mizoram
+12-May-20,NL,0,0,0,Nagaland
+12-May-20,OR,22,0,31,Odisha
+12-May-20,PB,37,1,3,Punjab
+12-May-20,PY,0,0,0,Puducherry
+12-May-20,RJ,138,4,130,Rajasthan
+12-May-20,SK,0,0,0,Sikkim
+12-May-20,TG,51,2,21,Telangana
+12-May-20,TN,716,8,83,Tamil Nadu
+12-May-20,TR,2,0,0,Tripura
+12-May-20,TT,3562,120,1905,Total
+12-May-20,UN,0,0,0,State Unassigned
+12-May-20,UP,91,2,115,Uttar Pradesh
+12-May-20,UT,1,0,0,Uttarakhand
+12-May-20,WB,110,8,113,West Bengal
+13-Apr-20,AN,0,0,0,Andaman and Nicobar Islands
+13-Apr-20,AP,19,0,0,Andhra Pradesh
+13-Apr-20,AR,0,0,0,Arunachal Pradesh
+13-Apr-20,AS,2,0,0,Assam
+13-Apr-20,BR,2,0,2,Bihar
+13-Apr-20,CH,0,0,0,Chandigarh
+13-Apr-20,CT,0,0,0,Chhattisgarh
+13-Apr-20,DD,0,0,0,Daman and Diu
+13-Apr-20,DL,356,4,3,Delhi
+13-Apr-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+13-Apr-20,GA,0,0,0,Goa
+13-Apr-20,GJ,56,2,10,Gujarat
+13-Apr-20,HP,0,0,0,Himachal Pradesh
+13-Apr-20,HR,1,0,7,Haryana
+13-Apr-20,JH,5,0,0,Jharkhand
+13-Apr-20,JK,25,0,10,Jammu and Kashmir
+13-Apr-20,KA,15,2,6,Karnataka
+13-Apr-20,KL,3,0,19,Kerala
+13-Apr-20,LA,2,0,1,Ladakh
+13-Apr-20,LD,0,0,0,Lakshadweep
+13-Apr-20,MH,352,11,12,Maharashtra
+13-Apr-20,ML,1,0,0,Meghalaya
+13-Apr-20,MN,0,0,0,Manipur
+13-Apr-20,MP,52,7,10,Madhya Pradesh
+13-Apr-20,MZ,0,0,0,Mizoram
+13-Apr-20,NL,0,0,0,Nagaland
+13-Apr-20,OR,1,0,6,Odisha
+13-Apr-20,PB,6,0,2,Punjab
+13-Apr-20,PY,0,0,0,Puducherry
+13-Apr-20,RJ,93,0,0,Rajasthan
+13-Apr-20,SK,0,0,0,Sikkim
+13-Apr-20,TG,61,1,0,Telangana
+13-Apr-20,TN,98,0,8,Tamil Nadu
+13-Apr-20,TR,0,0,0,Tripura
+13-Apr-20,TT,1243,27,112,Total
+13-Apr-20,UN,0,0,0,State Unassigned
+13-Apr-20,UP,75,0,4,Uttar Pradesh
+13-Apr-20,UT,0,0,2,Uttarakhand
+13-Apr-20,WB,18,0,10,West Bengal
+13-Jul-20,AN,3,0,9,Andaman and Nicobar Islands
+13-Jul-20,AP,1935,37,1052,Andhra Pradesh
+13-Jul-20,AR,27,1,7,Arunachal Pradesh
+13-Jul-20,AS,1001,4,522,Assam
+13-Jul-20,BR,1116,9,411,Bihar
+13-Jul-20,CH,29,0,6,Chandigarh
+13-Jul-20,CT,184,0,49,Chhattisgarh
+13-Jul-20,DD,0,0,0,Daman and Diu
+13-Jul-20,DL,1246,40,1344,Delhi
+13-Jul-20,DN,25,0,42,Dadra and Nagar Haveli and Daman and Diu
+13-Jul-20,GA,130,3,53,Goa
+13-Jul-20,GJ,902,10,608,Gujarat
+13-Jul-20,HP,30,0,11,Himachal Pradesh
+13-Jul-20,HR,689,7,654,Haryana
+13-Jul-20,JH,203,2,43,Jharkhand
+13-Jul-20,JK,314,8,116,Jammu and Kashmir
+13-Jul-20,KA,2738,73,838,Karnataka
+13-Jul-20,KL,449,2,162,Kerala
+13-Jul-20,LA,7,0,18,Ladakh
+13-Jul-20,LD,0,0,0,Lakshadweep
+13-Jul-20,MH,6497,193,4182,Maharashtra
+13-Jul-20,ML,21,0,1,Meghalaya
+13-Jul-20,MN,17,0,74,Manipur
+13-Jul-20,MP,575,10,332,Madhya Pradesh
+13-Jul-20,MZ,2,0,1,Mizoram
+13-Jul-20,NL,71,0,13,Nagaland
+13-Jul-20,OR,616,7,505,Odisha
+13-Jul-20,PB,357,5,194,Punjab
+13-Jul-20,PY,50,0,46,Puducherry
+13-Jul-20,RJ,544,8,527,Rajasthan
+13-Jul-20,SK,2,0,6,Sikkim
+13-Jul-20,TG,1550,9,1197,Telangana
+13-Jul-20,TN,4328,66,3035,Tamil Nadu
+13-Jul-20,TR,26,0,54,Tripura
+13-Jul-20,TT,28178,541,17683,Total
+13-Jul-20,UN,-666,0,0,State Unassigned
+13-Jul-20,UP,1654,21,869,Uttar Pradesh
+13-Jul-20,UT,71,2,70,Uttarakhand
+13-Jul-20,WB,1435,24,632,West Bengal
+13-Jun-20,AN,0,0,0,Andaman and Nicobar Islands
+13-Jun-20,AP,222,2,94,Andhra Pradesh
+13-Jun-20,AR,5,0,2,Arunachal Pradesh
+13-Jun-20,AS,207,0,221,Assam
+13-Jun-20,BR,193,0,370,Bihar
+13-Jun-20,CH,5,0,0,Chandigarh
+13-Jun-20,CT,105,0,87,Chhattisgarh
+13-Jun-20,DD,0,0,0,Daman and Diu
+13-Jun-20,DL,2134,57,1547,Delhi
+13-Jun-20,DN,5,0,0,Dadra and Nagar Haveli and Daman and Diu
+13-Jun-20,GA,60,0,1,Goa
+13-Jun-20,GJ,517,33,390,Gujarat
+13-Jun-20,HP,16,0,16,Himachal Pradesh
+13-Jun-20,HR,415,8,328,Haryana
+13-Jun-20,JH,55,0,131,Jharkhand
+13-Jun-20,JK,148,2,183,Jammu and Kashmir
+13-Jun-20,KA,308,3,208,Karnataka
+13-Jun-20,KL,85,0,46,Kerala
+13-Jun-20,LA,198,0,10,Ladakh
+13-Jun-20,LD,0,0,0,Lakshadweep
+13-Jun-20,MH,3427,113,1550,Maharashtra
+13-Jun-20,ML,0,0,1,Meghalaya
+13-Jun-20,MN,64,0,0,Manipur
+13-Jun-20,MP,198,7,176,Madhya Pradesh
+13-Jun-20,MZ,6,0,0,Mizoram
+13-Jun-20,NL,7,0,27,Nagaland
+13-Jun-20,OR,225,0,120,Odisha
+13-Jun-20,PB,77,2,45,Punjab
+13-Jun-20,PY,13,0,6,Puducherry
+13-Jun-20,RJ,333,10,326,Rajasthan
+13-Jun-20,SK,0,0,2,Sikkim
+13-Jun-20,TG,253,8,74,Telangana
+13-Jun-20,TN,1989,30,1362,Tamil Nadu
+13-Jun-20,TR,83,0,37,Tripura
+13-Jun-20,TT,12039,309,8092,Total
+13-Jun-20,UN,-331,0,0,State Unassigned
+13-Jun-20,UP,502,20,266,Uttar Pradesh
+13-Jun-20,UT,61,2,130,Uttarakhand
+13-Jun-20,WB,454,12,336,West Bengal
+13-May-20,AN,0,0,0,Andaman and Nicobar Islands
+13-May-20,AP,48,1,86,Andhra Pradesh
+13-May-20,AR,0,0,0,Arunachal Pradesh
+13-May-20,AS,15,0,0,Assam
+13-May-20,BR,74,1,18,Bihar
+13-May-20,CH,4,0,0,Chandigarh
+13-May-20,CT,0,0,1,Chhattisgarh
+13-May-20,DD,0,0,0,Daman and Diu
+13-May-20,DL,359,20,346,Delhi
+13-May-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+13-May-20,GA,0,0,0,Goa
+13-May-20,GJ,364,29,316,Gujarat
+13-May-20,HP,1,0,0,Himachal Pradesh
+13-May-20,HR,13,0,76,Haryana
+13-May-20,JH,5,0,8,Jharkhand
+13-May-20,JK,37,1,11,Jammu and Kashmir
+13-May-20,KA,34,2,18,Karnataka
+13-May-20,KL,10,0,1,Kerala
+13-May-20,LA,1,0,0,Ladakh
+13-May-20,LD,0,0,0,Lakshadweep
+13-May-20,MH,1495,54,422,Maharashtra
+13-May-20,ML,0,0,1,Meghalaya
+13-May-20,MN,0,0,0,Manipur
+13-May-20,MP,187,7,144,Madhya Pradesh
+13-May-20,MZ,0,0,0,Mizoram
+13-May-20,NL,0,0,0,Nagaland
+13-May-20,OR,101,0,27,Odisha
+13-May-20,PB,10,0,29,Punjab
+13-May-20,PY,1,0,0,Puducherry
+13-May-20,RJ,202,4,119,Rajasthan
+13-May-20,SK,0,0,0,Sikkim
+13-May-20,TG,41,2,117,Telangana
+13-May-20,TN,509,3,41,Tamil Nadu
+13-May-20,TR,1,0,0,Tripura
+13-May-20,TT,3726,137,1963,Total
+13-May-20,UN,0,0,0,State Unassigned
+13-May-20,UP,94,4,92,Uttar Pradesh
+13-May-20,UT,3,0,0,Uttarakhand
+13-May-20,WB,117,9,90,West Bengal
+14-Apr-20,AN,0,0,0,Andaman and Nicobar Islands
+14-Apr-20,AP,45,4,4,Andhra Pradesh
+14-Apr-20,AR,0,0,0,Arunachal Pradesh
+14-Apr-20,AS,1,0,0,Assam
+14-Apr-20,BR,0,0,1,Bihar
+14-Apr-20,CH,0,0,0,Chandigarh
+14-Apr-20,CT,2,0,3,Chhattisgarh
+14-Apr-20,DD,0,0,0,Daman and Diu
+14-Apr-20,DL,51,2,0,Delhi
+14-Apr-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+14-Apr-20,GA,0,0,0,Goa
+14-Apr-20,GJ,78,2,5,Gujarat
+14-Apr-20,HP,1,0,1,Himachal Pradesh
+14-Apr-20,HR,2,0,4,Haryana
+14-Apr-20,JH,3,0,0,Jharkhand
+14-Apr-20,JK,8,0,14,Jammu and Kashmir
+14-Apr-20,KA,13,2,11,Karnataka
+14-Apr-20,KL,8,0,13,Kerala
+14-Apr-20,LA,0,0,0,Ladakh
+14-Apr-20,LD,0,0,0,Lakshadweep
+14-Apr-20,MH,346,18,30,Maharashtra
+14-Apr-20,ML,0,0,0,Meghalaya
+14-Apr-20,MN,0,0,0,Manipur
+14-Apr-20,MP,127,3,13,Madhya Pradesh
+14-Apr-20,MZ,0,0,0,Mizoram
+14-Apr-20,NL,0,0,0,Nagaland
+14-Apr-20,OR,5,0,0,Odisha
+14-Apr-20,PB,8,1,2,Punjab
+14-Apr-20,PY,0,0,0,Puducherry
+14-Apr-20,RJ,108,0,26,Rajasthan
+14-Apr-20,SK,0,0,0,Sikkim
+14-Apr-20,TG,52,1,7,Telangana
+14-Apr-20,TN,31,1,23,Tamil Nadu
+14-Apr-20,TR,0,0,0,Tripura
+14-Apr-20,TT,1031,37,167,Total
+14-Apr-20,UN,0,0,0,State Unassigned
+14-Apr-20,UP,102,3,1,Uttar Pradesh
+14-Apr-20,UT,2,0,2,Uttarakhand
+14-Apr-20,WB,38,0,7,West Bengal
+14-Jul-20,AN,5,0,20,Andaman and Nicobar Islands
+14-Jul-20,AP,1916,43,1003,Andhra Pradesh
+14-Jul-20,AR,75,0,8,Arunachal Pradesh
+14-Jul-20,AS,859,6,757,Assam
+14-Jul-20,BR,1432,9,655,Bihar
+14-Jul-20,CH,12,2,23,Chandigarh
+14-Jul-20,CT,114,1,73,Chhattisgarh
+14-Jul-20,DD,0,0,0,Daman and Diu
+14-Jul-20,DL,1606,35,1924,Delhi
+14-Jul-20,DN,16,0,33,Dadra and Nagar Haveli and Daman and Diu
+14-Jul-20,GA,170,1,67,Goa
+14-Jul-20,GJ,915,14,749,Gujarat
+14-Jul-20,HP,66,0,11,Himachal Pradesh
+14-Jul-20,HR,699,4,453,Haryana
+14-Jul-20,JH,262,3,77,Jharkhand
+14-Jul-20,JK,346,8,128,Jammu and Kashmir
+14-Jul-20,KA,2496,87,1142,Karnataka
+14-Jul-20,KL,608,1,181,Kerala
+14-Jul-20,LA,35,0,0,Ladakh
+14-Jul-20,LD,0,0,0,Lakshadweep
+14-Jul-20,MH,6741,213,4500,Maharashtra
+14-Jul-20,ML,2,0,0,Meghalaya
+14-Jul-20,MN,46,0,50,Manipur
+14-Jul-20,MP,798,10,367,Madhya Pradesh
+14-Jul-20,MZ,5,0,8,Mizoram
+14-Jul-20,NL,51,0,6,Nagaland
+14-Jul-20,OR,543,5,609,Odisha
+14-Jul-20,PB,333,9,77,Punjab
+14-Jul-20,PY,63,0,44,Puducherry
+14-Jul-20,RJ,635,6,539,Rajasthan
+14-Jul-20,SK,45,0,-1,Sikkim
+14-Jul-20,TG,1524,10,1161,Telangana
+14-Jul-20,TN,4526,67,4743,Tamil Nadu
+14-Jul-20,TR,90,0,63,Tripura
+14-Jul-20,TT,29917,587,20977,Total
+14-Jul-20,UN,-179,0,0,State Unassigned
+14-Jul-20,UP,1594,28,778,Uttar Pradesh
+14-Jul-20,UT,78,1,11,Uttarakhand
+14-Jul-20,WB,1390,24,718,West Bengal
+14-Jun-20,AN,2,0,0,Andaman and Nicobar Islands
+14-Jun-20,AP,294,2,131,Andhra Pradesh
+14-Jun-20,AR,3,0,1,Arunachal Pradesh
+14-Jun-20,AS,218,0,155,Assam
+14-Jun-20,BR,186,1,289,Bihar
+14-Jun-20,CH,2,0,0,Chandigarh
+14-Jun-20,CT,121,3,88,Chhattisgarh
+14-Jun-20,DD,0,0,0,Daman and Diu
+14-Jun-20,DL,2224,56,878,Delhi
+14-Jun-20,DN,4,0,0,Dadra and Nagar Haveli and Daman and Diu
+14-Jun-20,GA,41,0,4,Goa
+14-Jun-20,GJ,511,29,442,Gujarat
+14-Jun-20,HP,16,0,17,Himachal Pradesh
+14-Jun-20,HR,459,10,200,Haryana
+14-Jun-20,JH,52,0,89,Jharkhand
+14-Jun-20,JK,163,4,120,Jammu and Kashmir
+14-Jun-20,KA,176,5,312,Karnataka
+14-Jun-20,KL,54,0,56,Kerala
+14-Jun-20,LA,112,0,12,Ladakh
+14-Jun-20,LD,0,0,0,Lakshadweep
+14-Jun-20,MH,3390,120,1632,Maharashtra
+14-Jun-20,ML,0,0,3,Meghalaya
+14-Jun-20,MN,9,0,18,Manipur
+14-Jun-20,MP,161,12,300,Madhya Pradesh
+14-Jun-20,MZ,2,0,0,Mizoram
+14-Jun-20,NL,10,0,4,Nagaland
+14-Jun-20,OR,186,1,114,Odisha
+14-Jun-20,PB,77,2,29,Punjab
+14-Jun-20,PY,18,1,9,Puducherry
+14-Jun-20,RJ,293,10,229,Rajasthan
+14-Jun-20,SK,5,0,0,Sikkim
+14-Jun-20,TG,237,3,25,Telangana
+14-Jun-20,TN,1974,38,1138,Tamil Nadu
+14-Jun-20,TR,33,0,118,Tripura
+14-Jun-20,TT,11405,324,7358,Total
+14-Jun-20,UN,-548,0,0,State Unassigned
+14-Jun-20,UP,497,14,393,Uttar Pradesh
+14-Jun-20,UT,34,1,34,Uttarakhand
+14-Jun-20,WB,389,12,518,West Bengal
+14-Mar-20,AN,0,0,0,Andaman and Nicobar Islands
+14-Mar-20,AP,1,0,0,Andhra Pradesh
+14-Mar-20,AR,0,0,0,Arunachal Pradesh
+14-Mar-20,AS,0,0,0,Assam
+14-Mar-20,BR,0,0,0,Bihar
+14-Mar-20,CH,0,0,0,Chandigarh
+14-Mar-20,CT,0,0,0,Chhattisgarh
+14-Mar-20,DD,0,0,0,Daman and Diu
+14-Mar-20,DL,7,1,1,Delhi
+14-Mar-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+14-Mar-20,GA,0,0,0,Goa
+14-Mar-20,GJ,0,0,0,Gujarat
+14-Mar-20,HP,0,0,0,Himachal Pradesh
+14-Mar-20,HR,14,0,0,Haryana
+14-Mar-20,JH,0,0,0,Jharkhand
+14-Mar-20,JK,2,0,0,Jammu and Kashmir
+14-Mar-20,KA,6,1,0,Karnataka
+14-Mar-20,KL,19,0,3,Kerala
+14-Mar-20,LA,0,0,0,Ladakh
+14-Mar-20,LD,0,0,0,Lakshadweep
+14-Mar-20,MH,14,0,0,Maharashtra
+14-Mar-20,ML,0,0,0,Meghalaya
+14-Mar-20,MN,0,0,0,Manipur
+14-Mar-20,MP,0,0,0,Madhya Pradesh
+14-Mar-20,MZ,0,0,0,Mizoram
+14-Mar-20,NL,0,0,0,Nagaland
+14-Mar-20,OR,0,0,0,Odisha
+14-Mar-20,PB,1,0,0,Punjab
+14-Mar-20,PY,0,0,0,Puducherry
+14-Mar-20,RJ,3,0,1,Rajasthan
+14-Mar-20,SK,0,0,0,Sikkim
+14-Mar-20,TG,1,0,0,Telangana
+14-Mar-20,TN,1,0,0,Tamil Nadu
+14-Mar-20,TR,0,0,0,Tripura
+14-Mar-20,TT,81,2,9,Total
+14-Mar-20,UN,0,0,0,State Unassigned
+14-Mar-20,UP,12,0,4,Uttar Pradesh
+14-Mar-20,UT,0,0,0,Uttarakhand
+14-Mar-20,WB,0,0,0,West Bengal
+14-May-20,AN,0,0,0,Andaman and Nicobar Islands
+14-May-20,AP,68,1,50,Andhra Pradesh
+14-May-20,AR,0,0,0,Arunachal Pradesh
+14-May-20,AS,7,0,0,Assam
+14-May-20,BR,46,0,12,Bihar
+14-May-20,CH,0,0,7,Chandigarh
+14-May-20,CT,1,0,1,Chhattisgarh
+14-May-20,DD,0,0,0,Daman and Diu
+14-May-20,DL,472,9,187,Delhi
+14-May-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+14-May-20,GA,8,0,0,Goa
+14-May-20,GJ,324,20,191,Gujarat
+14-May-20,HP,6,0,0,Himachal Pradesh
+14-May-20,HR,25,0,21,Haryana
+14-May-20,JH,26,0,0,Jharkhand
+14-May-20,JK,12,0,19,Jammu and Kashmir
+14-May-20,KA,28,2,9,Karnataka
+14-May-20,KL,26,0,3,Kerala
+14-May-20,LA,0,0,0,Ladakh
+14-May-20,LD,0,0,0,Lakshadweep
+14-May-20,MH,1602,44,542,Maharashtra
+14-May-20,ML,0,0,0,Meghalaya
+14-May-20,MN,1,0,0,Manipur
+14-May-20,MP,253,5,167,Madhya Pradesh
+14-May-20,MZ,0,0,0,Mizoram
+14-May-20,NL,0,0,0,Nagaland
+14-May-20,OR,134,0,15,Odisha
+14-May-20,PB,11,0,23,Punjab
+14-May-20,PY,3,0,0,Puducherry
+14-May-20,RJ,206,4,65,Rajasthan
+14-May-20,SK,0,0,0,Sikkim
+14-May-20,TG,47,0,13,Telangana
+14-May-20,TN,447,2,65,Tamil Nadu
+14-May-20,TR,1,0,27,Tripura
+14-May-20,TT,3991,97,1594,Total
+14-May-20,UN,0,0,0,State Unassigned
+14-May-20,UP,144,2,107,Uttar Pradesh
+14-May-20,UT,6,0,4,Uttarakhand
+14-May-20,WB,87,8,66,West Bengal
+15-Apr-20,AN,0,0,0,Andaman and Nicobar Islands
+15-Apr-20,AP,41,3,4,Andhra Pradesh
+15-Apr-20,AR,0,0,1,Arunachal Pradesh
+15-Apr-20,AS,0,0,2,Assam
+15-Apr-20,BR,6,0,0,Bihar
+15-Apr-20,CH,0,0,2,Chandigarh
+15-Apr-20,CT,0,0,4,Chhattisgarh
+15-Apr-20,DD,0,0,0,Daman and Diu
+15-Apr-20,DL,17,2,10,Delhi
+15-Apr-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+15-Apr-20,GA,0,0,1,Goa
+15-Apr-20,GJ,116,5,5,Gujarat
+15-Apr-20,HP,2,0,0,Himachal Pradesh
+15-Apr-20,HR,6,0,2,Haryana
+15-Apr-20,JH,1,0,0,Jharkhand
+15-Apr-20,JK,22,0,6,Jammu and Kashmir
+15-Apr-20,KA,19,2,9,Karnataka
+15-Apr-20,KL,1,0,7,Kerala
+15-Apr-20,LA,1,0,0,Ladakh
+15-Apr-20,LD,0,0,0,Lakshadweep
+15-Apr-20,MH,236,9,36,Maharashtra
+15-Apr-20,ML,6,1,0,Meghalaya
+15-Apr-20,MN,0,0,0,Manipur
+15-Apr-20,MP,197,0,0,Madhya Pradesh
+15-Apr-20,MZ,0,0,0,Mizoram
+15-Apr-20,NL,0,0,0,Nagaland
+15-Apr-20,OR,0,0,1,Odisha
+15-Apr-20,PB,2,0,0,Punjab
+15-Apr-20,PY,0,0,0,Puducherry
+15-Apr-20,RJ,71,0,0,Rajasthan
+15-Apr-20,SK,0,0,0,Sikkim
+15-Apr-20,TG,6,0,8,Telangana
+15-Apr-20,TN,38,2,37,Tamil Nadu
+15-Apr-20,TR,0,0,1,Tripura
+15-Apr-20,TT,886,27,144,Total
+15-Apr-20,UN,0,0,0,State Unassigned
+15-Apr-20,UP,75,3,7,Uttar Pradesh
+15-Apr-20,UT,0,0,0,Uttarakhand
+15-Apr-20,WB,23,0,1,West Bengal
+15-Jul-20,AN,5,0,1,Andaman and Nicobar Islands
+15-Jul-20,AP,2432,44,911,Andhra Pradesh
+15-Jul-20,AR,29,0,0,Arunachal Pradesh
+15-Jul-20,AS,1088,2,715,Assam
+15-Jul-20,BR,1320,14,514,Bihar
+15-Jul-20,CH,19,1,13,Chandigarh
+15-Jul-20,CT,177,0,49,Chhattisgarh
+15-Jul-20,DD,0,0,0,Daman and Diu
+15-Jul-20,DL,1647,41,2463,Delhi
+15-Jul-20,DN,17,1,28,Dadra and Nagar Haveli and Daman and Diu
+15-Jul-20,GA,198,0,67,Goa
+15-Jul-20,GJ,925,10,791,Gujarat
+15-Jul-20,HP,32,0,28,Himachal Pradesh
+15-Jul-20,HR,678,7,577,Haryana
+15-Jul-20,JH,337,2,57,Jharkhand
+15-Jul-20,JK,493,11,114,Jammu and Kashmir
+15-Jul-20,KA,3176,87,1076,Karnataka
+15-Jul-20,KL,623,1,196,Kerala
+15-Jul-20,LA,14,0,18,Ladakh
+15-Jul-20,LD,0,0,0,Lakshadweep
+15-Jul-20,MH,7975,233,3606,Maharashtra
+15-Jul-20,ML,19,0,0,Meghalaya
+15-Jul-20,MN,28,0,60,Manipur
+15-Jul-20,MP,638,9,333,Madhya Pradesh
+15-Jul-20,MZ,0,0,0,Mizoram
+15-Jul-20,NL,6,0,2,Nagaland
+15-Jul-20,OR,618,5,612,Odisha
+15-Jul-20,PB,288,8,204,Punjab
+15-Jul-20,PY,65,3,60,Puducherry
+15-Jul-20,RJ,866,6,333,Rajasthan
+15-Jul-20,SK,11,0,1,Sikkim
+15-Jul-20,TG,1597,11,1159,Telangana
+15-Jul-20,TN,4496,68,5000,Tamil Nadu
+15-Jul-20,TR,98,1,66,Tripura
+15-Jul-20,TT,32607,614,20646,Total
+15-Jul-20,UN,-655,0,0,State Unassigned
+15-Jul-20,UP,1659,29,762,Uttar Pradesh
+15-Jul-20,UT,99,0,81,Uttarakhand
+15-Jul-20,WB,1589,20,749,West Bengal
+15-Jun-20,AN,1,0,0,Andaman and Nicobar Islands
+15-Jun-20,AP,304,2,69,Andhra Pradesh
+15-Jun-20,AR,4,0,0,Arunachal Pradesh
+15-Jun-20,AS,191,0,245,Assam
+15-Jun-20,BR,187,2,251,Bihar
+15-Jun-20,CH,5,1,6,Chandigarh
+15-Jun-20,CT,44,0,124,Chhattisgarh
+15-Jun-20,DD,0,0,0,Daman and Diu
+15-Jun-20,DL,1647,73,604,Delhi
+15-Jun-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+15-Jun-20,GA,28,0,11,Goa
+15-Jun-20,GJ,514,28,339,Gujarat
+15-Jun-20,HP,38,0,16,Himachal Pradesh
+15-Jun-20,HR,514,12,562,Haryana
+15-Jun-20,JH,30,1,95,Jharkhand
+15-Jun-20,JK,179,3,215,Jammu and Kashmir
+15-Jun-20,KA,213,2,174,Karnataka
+15-Jun-20,KL,82,1,73,Kerala
+15-Jun-20,LA,6,0,2,Ladakh
+15-Jun-20,LD,0,0,0,Lakshadweep
+15-Jun-20,MH,2786,178,5071,Maharashtra
+15-Jun-20,ML,0,0,0,Meghalaya
+15-Jun-20,MN,32,0,60,Manipur
+15-Jun-20,MP,133,6,226,Madhya Pradesh
+15-Jun-20,MZ,5,0,0,Mizoram
+15-Jun-20,NL,4,0,0,Nagaland
+15-Jun-20,OR,146,0,146,Odisha
+15-Jun-20,PB,127,4,87,Punjab
+15-Jun-20,PY,8,0,4,Puducherry
+15-Jun-20,RJ,287,9,219,Rajasthan
+15-Jun-20,SK,0,0,0,Sikkim
+15-Jun-20,TG,219,2,389,Telangana
+15-Jun-20,TN,1843,44,797,Tamil Nadu
+15-Jun-20,TR,10,0,0,Tripura
+15-Jun-20,TT,10032,396,10639,Total
+15-Jun-20,UN,-464,0,0,State Unassigned
+15-Jun-20,UP,476,18,342,Uttar Pradesh
+15-Jun-20,UT,26,0,78,Uttarakhand
+15-Jun-20,WB,407,10,434,West Bengal
+15-Mar-20,AN,0,0,0,Andaman and Nicobar Islands
+15-Mar-20,AP,0,0,0,Andhra Pradesh
+15-Mar-20,AR,0,0,0,Arunachal Pradesh
+15-Mar-20,AS,0,0,0,Assam
+15-Mar-20,BR,0,0,0,Bihar
+15-Mar-20,CH,0,0,0,Chandigarh
+15-Mar-20,CT,0,0,0,Chhattisgarh
+15-Mar-20,DD,0,0,0,Daman and Diu
+15-Mar-20,DL,0,0,1,Delhi
+15-Mar-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+15-Mar-20,GA,0,0,0,Goa
+15-Mar-20,GJ,0,0,0,Gujarat
+15-Mar-20,HP,0,0,0,Himachal Pradesh
+15-Mar-20,HR,0,0,0,Haryana
+15-Mar-20,JH,0,0,0,Jharkhand
+15-Mar-20,JK,0,0,0,Jammu and Kashmir
+15-Mar-20,KA,0,0,0,Karnataka
+15-Mar-20,KL,5,0,0,Kerala
+15-Mar-20,LA,0,0,0,Ladakh
+15-Mar-20,LD,0,0,0,Lakshadweep
+15-Mar-20,MH,18,0,0,Maharashtra
+15-Mar-20,ML,0,0,0,Meghalaya
+15-Mar-20,MN,0,0,0,Manipur
+15-Mar-20,MP,0,0,0,Madhya Pradesh
+15-Mar-20,MZ,0,0,0,Mizoram
+15-Mar-20,NL,0,0,0,Nagaland
+15-Mar-20,OR,0,0,0,Odisha
+15-Mar-20,PB,0,0,0,Punjab
+15-Mar-20,PY,0,0,0,Puducherry
+15-Mar-20,RJ,1,0,2,Rajasthan
+15-Mar-20,SK,0,0,0,Sikkim
+15-Mar-20,TG,2,0,1,Telangana
+15-Mar-20,TN,0,0,0,Tamil Nadu
+15-Mar-20,TR,0,0,0,Tripura
+15-Mar-20,TT,27,0,4,Total
+15-Mar-20,UN,0,0,0,State Unassigned
+15-Mar-20,UP,1,0,0,Uttar Pradesh
+15-Mar-20,UT,0,0,0,Uttarakhand
+15-Mar-20,WB,0,0,0,West Bengal
+15-May-20,AN,0,0,0,Andaman and Nicobar Islands
+15-May-20,AP,102,0,60,Andhra Pradesh
+15-May-20,AR,0,0,0,Arunachal Pradesh
+15-May-20,AS,3,0,1,Assam
+15-May-20,BR,34,0,28,Bihar
+15-May-20,CH,0,0,3,Chandigarh
+15-May-20,CT,6,0,0,Chhattisgarh
+15-May-20,DD,0,0,0,Daman and Diu
+15-May-20,DL,425,8,473,Delhi
+15-May-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+15-May-20,GA,0,0,0,Goa
+15-May-20,GJ,340,20,282,Gujarat
+15-May-20,HP,2,0,0,Himachal Pradesh
+15-May-20,HR,36,2,25,Haryana
+15-May-20,JH,8,0,10,Jharkhand
+15-May-20,JK,30,0,28,Jammu and Kashmir
+15-May-20,KA,69,1,20,Karnataka
+15-May-20,KL,16,0,0,Kerala
+15-May-20,LA,0,0,2,Ladakh
+15-May-20,LD,0,0,0,Lakshadweep
+15-May-20,MH,1576,49,475,Maharashtra
+15-May-20,ML,0,0,0,Meghalaya
+15-May-20,MN,0,0,0,Manipur
+15-May-20,MP,169,2,112,Madhya Pradesh
+15-May-20,MZ,0,0,0,Mizoram
+15-May-20,NL,0,0,0,Nagaland
+15-May-20,OR,65,0,8,Odisha
+15-May-20,PB,-3,0,82,Punjab
+15-May-20,PY,0,0,0,Puducherry
+15-May-20,RJ,213,0,91,Rajasthan
+15-May-20,SK,0,0,0,Sikkim
+15-May-20,TG,40,0,7,Telangana
+15-May-20,TN,434,5,359,Tamil Nadu
+15-May-20,TR,0,0,13,Tripura
+15-May-20,TT,3808,104,2234,Total
+15-May-20,UN,0,0,0,State Unassigned
+15-May-20,UP,155,7,93,Uttar Pradesh
+15-May-20,UT,4,0,1,Uttarakhand
+15-May-20,WB,84,10,61,West Bengal
+16-Apr-20,AN,0,0,1,Andaman and Nicobar Islands
+16-Apr-20,AP,9,0,0,Andhra Pradesh
+16-Apr-20,AR,0,0,0,Arunachal Pradesh
+16-Apr-20,AS,2,0,3,Assam
+16-Apr-20,BR,11,0,8,Bihar
+16-Apr-20,CH,0,0,0,Chandigarh
+16-Apr-20,CT,3,0,6,Chhattisgarh
+16-Apr-20,DD,0,0,0,Daman and Diu
+16-Apr-20,DL,62,6,11,Delhi
+16-Apr-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+16-Apr-20,GA,0,0,0,Goa
+16-Apr-20,GJ,163,3,9,Gujarat
+16-Apr-20,HP,0,0,3,Himachal Pradesh
+16-Apr-20,HR,11,0,8,Haryana
+16-Apr-20,JH,1,0,0,Jharkhand
+16-Apr-20,JK,14,0,2,Jammu and Kashmir
+16-Apr-20,KA,36,1,2,Karnataka
+16-Apr-20,KL,7,0,27,Kerala
+16-Apr-20,LA,0,0,2,Ladakh
+16-Apr-20,LD,0,0,0,Lakshadweep
+16-Apr-20,MH,285,7,5,Maharashtra
+16-Apr-20,ML,2,0,0,Meghalaya
+16-Apr-20,MN,0,0,0,Manipur
+16-Apr-20,MP,226,2,6,Madhya Pradesh
+16-Apr-20,MZ,0,0,0,Mizoram
+16-Apr-20,NL,0,0,0,Nagaland
+16-Apr-20,OR,0,0,0,Odisha
+16-Apr-20,PB,11,1,2,Punjab
+16-Apr-20,PY,0,0,0,Puducherry
+16-Apr-20,RJ,55,0,17,Rajasthan
+16-Apr-20,SK,0,0,0,Sikkim
+16-Apr-20,TG,50,0,68,Telangana
+16-Apr-20,TN,25,1,62,Tamil Nadu
+16-Apr-20,TR,0,0,0,Tripura
+16-Apr-20,TT,1061,26,258,Total
+16-Apr-20,UN,0,0,0,State Unassigned
+16-Apr-20,UP,70,2,11,Uttar Pradesh
+16-Apr-20,UT,0,0,0,Uttarakhand
+16-Apr-20,WB,18,3,5,West Bengal
+16-Jul-20,AN,4,0,3,Andaman and Nicobar Islands
+16-Jul-20,AP,2593,40,1015,Andhra Pradesh
+16-Jul-20,AR,52,0,0,Arunachal Pradesh
+16-Jul-20,AS,892,2,666,Assam
+16-Jul-20,BR,1385,10,568,Bihar
+16-Jul-20,CH,16,0,17,Chandigarh
+16-Jul-20,CT,198,1,127,Chhattisgarh
+16-Jul-20,DD,0,0,0,Daman and Diu
+16-Jul-20,DL,1652,58,1994,Delhi
+16-Jul-20,DN,18,0,21,Dadra and Nagar Haveli and Daman and Diu
+16-Jul-20,GA,157,1,143,Goa
+16-Jul-20,GJ,919,10,828,Gujarat
+16-Jul-20,HP,36,0,5,Himachal Pradesh
+16-Jul-20,HR,696,3,518,Haryana
+16-Jul-20,JH,221,4,28,Jharkhand
+16-Jul-20,JK,490,16,109,Jammu and Kashmir
+16-Jul-20,KA,4169,104,1263,Karnataka
+16-Jul-20,KL,722,2,228,Kerala
+16-Jul-20,LA,5,0,6,Ladakh
+16-Jul-20,LD,0,0,0,Lakshadweep
+16-Jul-20,MH,8641,266,5527,Maharashtra
+16-Jul-20,ML,40,0,3,Meghalaya
+16-Jul-20,MN,64,0,49,Manipur
+16-Jul-20,MP,735,7,219,Madhya Pradesh
+16-Jul-20,MZ,34,0,1,Mizoram
+16-Jul-20,NL,14,0,43,Nagaland
+16-Jul-20,OR,494,2,401,Odisha
+16-Jul-20,PB,295,9,410,Punjab
+16-Jul-20,PY,147,1,58,Puducherry
+16-Jul-20,RJ,737,8,468,Rajasthan
+16-Jul-20,SK,13,0,0,Sikkim
+16-Jul-20,TG,1676,10,1296,Telangana
+16-Jul-20,TN,4549,69,5106,Tamil Nadu
+16-Jul-20,TR,98,0,33,Tripura
+16-Jul-20,TT,35468,680,22867,Total
+16-Jul-20,UN,-239,0,0,State Unassigned
+16-Jul-20,UP,2058,34,932,Uttar Pradesh
+16-Jul-20,UT,197,0,47,Uttarakhand
+16-Jul-20,WB,1690,23,735,West Bengal
+16-Jun-20,AN,3,0,0,Andaman and Nicobar Islands
+16-Jun-20,AP,264,2,128,Andhra Pradesh
+16-Jun-20,AR,4,0,0,Arunachal Pradesh
+16-Jun-20,AS,201,0,206,Assam
+16-Jun-20,BR,148,1,345,Bihar
+16-Jun-20,CH,8,0,1,Chandigarh
+16-Jun-20,CT,69,0,91,Chhattisgarh
+16-Jun-20,DD,0,0,0,Daman and Diu
+16-Jun-20,DL,1859,437,73,Delhi
+16-Jun-20,DN,15,0,7,Dadra and Nagar Haveli and Daman and Diu
+16-Jun-20,GA,37,0,0,Goa
+16-Jun-20,GJ,524,28,418,Gujarat
+16-Jun-20,HP,4,0,19,Himachal Pradesh
+16-Jun-20,HR,550,18,183,Haryana
+16-Jun-20,JH,46,0,121,Jharkhand
+16-Jun-20,JK,78,1,177,Jammu and Kashmir
+16-Jun-20,KA,317,7,322,Karnataka
+16-Jun-20,KL,79,0,60,Kerala
+16-Jun-20,LA,94,0,3,Ladakh
+16-Jun-20,LD,0,0,0,Lakshadweep
+16-Jun-20,MH,2701,1409,1802,Maharashtra
+16-Jun-20,ML,0,0,2,Meghalaya
+16-Jun-20,MN,10,0,8,Manipur
+16-Jun-20,MP,148,11,249,Madhya Pradesh
+16-Jun-20,MZ,4,0,0,Mizoram
+16-Jun-20,NL,2,0,15,Nagaland
+16-Jun-20,OR,108,0,120,Odisha
+16-Jun-20,PB,104,1,18,Punjab
+16-Jun-20,PY,14,0,4,Puducherry
+16-Jun-20,RJ,235,7,177,Rajasthan
+16-Jun-20,SK,0,0,0,Sikkim
+16-Jun-20,TG,213,4,261,Telangana
+16-Jun-20,TN,1515,49,1438,Tamil Nadu
+16-Jun-20,TR,1,0,123,Tripura
+16-Jun-20,TT,11086,2004,7226,Total
+16-Jun-20,UN,712,0,0,State Unassigned
+16-Jun-20,UP,507,18,294,Uttar Pradesh
+16-Jun-20,UT,97,1,27,Uttarakhand
+16-Jun-20,WB,415,10,534,West Bengal
+16-Mar-20,AN,0,0,0,Andaman and Nicobar Islands
+16-Mar-20,AP,0,0,0,Andhra Pradesh
+16-Mar-20,AR,0,0,0,Arunachal Pradesh
+16-Mar-20,AS,0,0,0,Assam
+16-Mar-20,BR,0,0,0,Bihar
+16-Mar-20,CH,0,0,0,Chandigarh
+16-Mar-20,CT,0,0,0,Chhattisgarh
+16-Mar-20,DD,0,0,0,Daman and Diu
+16-Mar-20,DL,0,0,0,Delhi
+16-Mar-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+16-Mar-20,GA,0,0,0,Goa
+16-Mar-20,GJ,0,0,0,Gujarat
+16-Mar-20,HP,0,0,0,Himachal Pradesh
+16-Mar-20,HR,0,0,0,Haryana
+16-Mar-20,JH,0,0,0,Jharkhand
+16-Mar-20,JK,1,0,0,Jammu and Kashmir
+16-Mar-20,KA,1,0,0,Karnataka
+16-Mar-20,KL,3,0,0,Kerala
+16-Mar-20,LA,0,0,0,Ladakh
+16-Mar-20,LD,0,0,0,Lakshadweep
+16-Mar-20,MH,6,0,0,Maharashtra
+16-Mar-20,ML,0,0,0,Meghalaya
+16-Mar-20,MN,0,0,0,Manipur
+16-Mar-20,MP,0,0,0,Madhya Pradesh
+16-Mar-20,MZ,0,0,0,Mizoram
+16-Mar-20,NL,0,0,0,Nagaland
+16-Mar-20,OR,1,0,0,Odisha
+16-Mar-20,PB,0,0,0,Punjab
+16-Mar-20,PY,1,0,0,Puducherry
+16-Mar-20,RJ,0,0,0,Rajasthan
+16-Mar-20,SK,0,0,0,Sikkim
+16-Mar-20,TG,1,0,0,Telangana
+16-Mar-20,TN,0,0,1,Tamil Nadu
+16-Mar-20,TR,0,0,0,Tripura
+16-Mar-20,TT,15,0,1,Total
+16-Mar-20,UN,0,0,0,State Unassigned
+16-Mar-20,UP,0,0,0,Uttar Pradesh
+16-Mar-20,UT,1,0,0,Uttarakhand
+16-Mar-20,WB,0,0,0,West Bengal
+16-May-20,AN,0,0,0,Andaman and Nicobar Islands
+16-May-20,AP,48,1,101,Andhra Pradesh
+16-May-20,AR,0,0,0,Arunachal Pradesh
+16-May-20,AS,3,0,0,Assam
+16-May-20,BR,145,1,33,Bihar
+16-May-20,CH,0,0,11,Chandigarh
+16-May-20,CT,1,0,2,Chhattisgarh
+16-May-20,DD,0,0,0,Daman and Diu
+16-May-20,DL,438,6,408,Delhi
+16-May-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+16-May-20,GA,5,0,0,Goa
+16-May-20,GJ,1057,19,273,Gujarat
+16-May-20,HP,2,0,4,Himachal Pradesh
+16-May-20,HR,33,0,50,Haryana
+16-May-20,JH,6,0,16,Jharkhand
+16-May-20,JK,108,1,29,Jammu and Kashmir
+16-May-20,KA,36,0,16,Karnataka
+16-May-20,KL,11,0,4,Kerala
+16-May-20,LA,0,0,0,Ladakh
+16-May-20,LD,0,0,0,Lakshadweep
+16-May-20,MH,1606,67,524,Maharashtra
+16-May-20,ML,0,0,0,Meghalaya
+16-May-20,MN,4,0,0,Manipur
+16-May-20,MP,195,4,32,Madhya Pradesh
+16-May-20,MZ,0,0,0,Mizoram
+16-May-20,NL,0,0,0,Nagaland
+16-May-20,OR,0,0,30,Odisha
+16-May-20,PB,14,0,952,Punjab
+16-May-20,PY,1,0,0,Puducherry
+16-May-20,RJ,213,1,215,Rajasthan
+16-May-20,SK,0,0,0,Sikkim
+16-May-20,TG,55,0,12,Telangana
+16-May-20,TN,477,4,939,Tamil Nadu
+16-May-20,TR,11,0,22,Tripura
+16-May-20,TT,4794,120,4012,Total
+16-May-20,UN,0,0,0,State Unassigned
+16-May-20,UP,201,9,276,Uttar Pradesh
+16-May-20,UT,9,0,0,Uttarakhand
+16-May-20,WB,115,7,63,West Bengal
+17-Apr-20,AN,1,0,0,Andaman and Nicobar Islands
+17-Apr-20,AP,38,0,15,Andhra Pradesh
+17-Apr-20,AR,0,0,0,Arunachal Pradesh
+17-Apr-20,AS,0,0,4,Assam
+17-Apr-20,BR,2,0,0,Bihar
+17-Apr-20,CH,0,0,0,Chandigarh
+17-Apr-20,CT,0,0,1,Chhattisgarh
+17-Apr-20,DD,0,0,0,Daman and Diu
+17-Apr-20,DL,67,4,20,Delhi
+17-Apr-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+17-Apr-20,GA,0,0,0,Goa
+17-Apr-20,GJ,170,5,13,Gujarat
+17-Apr-20,HP,3,0,0,Himachal Pradesh
+17-Apr-20,HR,8,0,21,Haryana
+17-Apr-20,JH,3,0,0,Jharkhand
+17-Apr-20,JK,14,1,4,Jammu and Kashmir
+17-Apr-20,KA,44,0,6,Karnataka
+17-Apr-20,KL,1,0,10,Kerala
+17-Apr-20,LA,0,0,0,Ladakh
+17-Apr-20,LD,0,0,0,Lakshadweep
+17-Apr-20,MH,120,7,31,Maharashtra
+17-Apr-20,ML,0,0,0,Meghalaya
+17-Apr-20,MN,0,0,0,Manipur
+17-Apr-20,MP,146,14,0,Madhya Pradesh
+17-Apr-20,MZ,0,0,0,Mizoram
+17-Apr-20,NL,0,0,0,Nagaland
+17-Apr-20,OR,0,0,2,Odisha
+17-Apr-20,PB,14,0,1,Punjab
+17-Apr-20,PY,0,0,0,Puducherry
+17-Apr-20,RJ,98,6,19,Rajasthan
+17-Apr-20,SK,0,0,0,Sikkim
+17-Apr-20,TG,66,0,0,Telangana
+17-Apr-20,TN,56,0,103,Tamil Nadu
+17-Apr-20,TR,0,0,0,Tripura
+17-Apr-20,TT,922,38,273,Total
+17-Apr-20,UN,0,0,0,State Unassigned
+17-Apr-20,UP,44,1,14,Uttar Pradesh
+17-Apr-20,UT,3,0,0,Uttarakhand
+17-Apr-20,WB,24,0,9,West Bengal
+17-Jul-20,AN,0,0,0,Andaman and Nicobar Islands
+17-Jul-20,AP,2602,42,905,Andhra Pradesh
+17-Jul-20,AR,66,0,22,Arunachal Pradesh
+17-Jul-20,AS,1218,1,551,Assam
+17-Jul-20,BR,1742,6,896,Bihar
+17-Jul-20,CH,25,0,4,Chandigarh
+17-Jul-20,CT,249,3,61,Chhattisgarh
+17-Jul-20,DD,0,0,0,Daman and Diu
+17-Jul-20,DL,1462,26,1608,Delhi
+17-Jul-20,DN,32,0,22,Dadra and Nagar Haveli and Daman and Diu
+17-Jul-20,GA,196,2,129,Goa
+17-Jul-20,GJ,949,17,770,Gujarat
+17-Jul-20,HP,40,0,40,Himachal Pradesh
+17-Jul-20,HR,795,5,533,Haryana
+17-Jul-20,JH,313,4,64,Jharkhand
+17-Jul-20,JK,601,9,112,Jammu and Kashmir
+17-Jul-20,KA,3693,115,1028,Karnataka
+17-Jul-20,KL,791,1,132,Kerala
+17-Jul-20,LA,4,1,3,Ladakh
+17-Jul-20,LD,0,0,0,Lakshadweep
+17-Jul-20,MH,8308,258,2217,Maharashtra
+17-Jul-20,ML,26,0,0,Meghalaya
+17-Jul-20,MN,36,0,34,Manipur
+17-Jul-20,MP,704,9,387,Madhya Pradesh
+17-Jul-20,MZ,10,0,0,Mizoram
+17-Jul-20,NL,40,0,14,Nagaland
+17-Jul-20,OR,718,6,453,Odisha
+17-Jul-20,PB,348,9,96,Punjab
+17-Jul-20,PY,89,3,67,Puducherry
+17-Jul-20,RJ,615,8,656,Rajasthan
+17-Jul-20,SK,32,0,1,Sikkim
+17-Jul-20,TG,1478,7,1410,Telangana
+17-Jul-20,TN,4538,79,3391,Tamil Nadu
+17-Jul-20,TR,118,0,47,Tripura
+17-Jul-20,TT,34820,676,17476,Total
+17-Jul-20,UN,-754,0,0,State Unassigned
+17-Jul-20,UP,1722,38,959,Uttar Pradesh
+17-Jul-20,UT,120,1,26,Uttarakhand
+17-Jul-20,WB,1894,26,838,West Bengal
+17-Jun-20,AN,0,0,0,Andaman and Nicobar Islands
+17-Jun-20,AP,351,2,128,Andhra Pradesh
+17-Jun-20,AR,4,0,3,Arunachal Pradesh
+17-Jun-20,AS,184,0,231,Assam
+17-Jun-20,BR,130,0,205,Bihar
+17-Jun-20,CH,5,0,4,Chandigarh
+17-Jun-20,CT,80,0,165,Chhattisgarh
+17-Jun-20,DD,0,0,0,Daman and Diu
+17-Jun-20,DL,2414,67,957,Delhi
+17-Jun-20,DN,5,0,3,Dadra and Nagar Haveli and Daman and Diu
+17-Jun-20,GA,27,0,11,Goa
+17-Jun-20,GJ,520,27,348,Gujarat
+17-Jun-20,HP,25,0,7,Himachal Pradesh
+17-Jun-20,HR,560,12,204,Haryana
+17-Jun-20,JH,57,1,30,Jharkhand
+17-Jun-20,JK,108,1,133,Jammu and Kashmir
+17-Jun-20,KA,204,8,348,Karnataka
+17-Jun-20,KL,75,0,90,Kerala
+17-Jun-20,LA,38,0,7,Ladakh
+17-Jun-20,LD,0,0,0,Lakshadweep
+17-Jun-20,MH,3307,114,1315,Maharashtra
+17-Jun-20,ML,-1,0,3,Meghalaya
+17-Jun-20,MN,52,0,33,Manipur
+17-Jun-20,MP,161,6,236,Madhya Pradesh
+17-Jun-20,MZ,0,0,0,Mizoram
+17-Jun-20,NL,14,0,0,Nagaland
+17-Jun-20,OR,175,0,73,Odisha
+17-Jun-20,PB,126,6,77,Punjab
+17-Jun-20,PY,29,1,10,Puducherry
+17-Jun-20,RJ,326,5,505,Rajasthan
+17-Jun-20,SK,2,0,0,Sikkim
+17-Jun-20,TG,269,1,44,Telangana
+17-Jun-20,TN,2174,48,842,Tamil Nadu
+17-Jun-20,TR,43,0,0,Tripura
+17-Jun-20,TT,13108,341,6890,Total
+17-Jun-20,UN,589,0,0,State Unassigned
+17-Jun-20,UP,583,30,335,Uttar Pradesh
+17-Jun-20,UT,81,1,38,Uttarakhand
+17-Jun-20,WB,391,11,505,West Bengal
+17-Mar-20,AN,0,0,0,Andaman and Nicobar Islands
+17-Mar-20,AP,0,0,0,Andhra Pradesh
+17-Mar-20,AR,0,0,0,Arunachal Pradesh
+17-Mar-20,AS,0,0,0,Assam
+17-Mar-20,BR,0,0,0,Bihar
+17-Mar-20,CH,0,0,0,Chandigarh
+17-Mar-20,CT,0,0,0,Chhattisgarh
+17-Mar-20,DD,0,0,0,Daman and Diu
+17-Mar-20,DL,1,0,0,Delhi
+17-Mar-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+17-Mar-20,GA,0,0,0,Goa
+17-Mar-20,GJ,0,0,0,Gujarat
+17-Mar-20,HP,0,0,0,Himachal Pradesh
+17-Mar-20,HR,1,0,0,Haryana
+17-Mar-20,JH,0,0,0,Jharkhand
+17-Mar-20,JK,0,0,0,Jammu and Kashmir
+17-Mar-20,KA,2,0,0,Karnataka
+17-Mar-20,KL,0,0,0,Kerala
+17-Mar-20,LA,0,0,0,Ladakh
+17-Mar-20,LD,0,0,0,Lakshadweep
+17-Mar-20,MH,3,1,0,Maharashtra
+17-Mar-20,ML,0,0,0,Meghalaya
+17-Mar-20,MN,0,0,0,Manipur
+17-Mar-20,MP,0,0,0,Madhya Pradesh
+17-Mar-20,MZ,0,0,0,Mizoram
+17-Mar-20,NL,0,0,0,Nagaland
+17-Mar-20,OR,0,0,0,Odisha
+17-Mar-20,PB,0,0,0,Punjab
+17-Mar-20,PY,0,0,0,Puducherry
+17-Mar-20,RJ,0,0,0,Rajasthan
+17-Mar-20,SK,0,0,0,Sikkim
+17-Mar-20,TG,1,0,0,Telangana
+17-Mar-20,TN,0,0,0,Tamil Nadu
+17-Mar-20,TR,0,0,0,Tripura
+17-Mar-20,TT,11,1,1,Total
+17-Mar-20,UN,0,0,0,State Unassigned
+17-Mar-20,UP,2,0,1,Uttar Pradesh
+17-Mar-20,UT,0,0,0,Uttarakhand
+17-Mar-20,WB,1,0,0,West Bengal
+17-May-20,AN,0,0,0,Andaman and Nicobar Islands
+17-May-20,AP,25,1,103,Andhra Pradesh
+17-May-20,AR,0,0,0,Arunachal Pradesh
+17-May-20,AS,8,0,1,Assam
+17-May-20,BR,142,0,0,Bihar
+17-May-20,CH,0,0,0,Chandigarh
+17-May-20,CT,18,0,1,Chhattisgarh
+17-May-20,DD,0,0,0,Daman and Diu
+17-May-20,DL,422,19,276,Delhi
+17-May-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+17-May-20,GA,9,0,0,Goa
+17-May-20,GJ,391,34,191,Gujarat
+17-May-20,HP,2,0,1,Himachal Pradesh
+17-May-20,HR,23,1,48,Haryana
+17-May-20,JH,6,0,0,Jharkhand
+17-May-20,JK,62,1,33,Jammu and Kashmir
+17-May-20,KA,55,1,13,Karnataka
+17-May-20,KL,14,0,0,Kerala
+17-May-20,LA,0,0,0,Ladakh
+17-May-20,LD,0,0,0,Lakshadweep
+17-May-20,MH,2347,63,600,Maharashtra
+17-May-20,ML,0,0,0,Meghalaya
+17-May-20,MN,0,0,0,Manipur
+17-May-20,MP,187,5,88,Madhya Pradesh
+17-May-20,MZ,0,0,0,Mizoram
+17-May-20,NL,0,0,0,Nagaland
+17-May-20,OR,91,1,24,Odisha
+17-May-20,PB,18,3,109,Punjab
+17-May-20,PY,0,0,0,Puducherry
+17-May-20,RJ,242,5,111,Rajasthan
+17-May-20,SK,0,0,0,Sikkim
+17-May-20,TG,42,0,21,Telangana
+17-May-20,TN,639,4,634,Tamil Nadu
+17-May-20,TR,-2,0,21,Tripura
+17-May-20,TT,5049,152,2538,Total
+17-May-20,UN,0,0,0,State Unassigned
+17-May-20,UP,206,8,195,Uttar Pradesh
+17-May-20,UT,1,0,1,Uttarakhand
+17-May-20,WB,101,6,67,West Bengal
+18-Apr-20,AN,2,0,0,Andaman and Nicobar Islands
+18-Apr-20,AP,31,2,7,Andhra Pradesh
+18-Apr-20,AR,0,0,0,Arunachal Pradesh
+18-Apr-20,AS,0,0,3,Assam
+18-Apr-20,BR,1,1,5,Bihar
+18-Apr-20,CH,2,0,0,Chandigarh
+18-Apr-20,CT,0,0,1,Chhattisgarh
+18-Apr-20,DD,0,0,0,Daman and Diu
+18-Apr-20,DL,186,1,135,Delhi
+18-Apr-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+18-Apr-20,GA,0,0,0,Goa
+18-Apr-20,GJ,277,12,7,Gujarat
+18-Apr-20,HP,1,0,0,Himachal Pradesh
+18-Apr-20,HR,9,0,14,Haryana
+18-Apr-20,JH,1,0,0,Jharkhand
+18-Apr-20,JK,13,0,9,Jammu and Kashmir
+18-Apr-20,KA,25,1,16,Karnataka
+18-Apr-20,KL,4,0,2,Kerala
+18-Apr-20,LA,0,0,0,Ladakh
+18-Apr-20,LD,0,0,0,Lakshadweep
+18-Apr-20,MH,327,10,34,Maharashtra
+18-Apr-20,ML,2,0,0,Meghalaya
+18-Apr-20,MN,0,0,0,Manipur
+18-Apr-20,MP,92,0,57,Madhya Pradesh
+18-Apr-20,MZ,0,0,0,Mizoram
+18-Apr-20,NL,0,0,0,Nagaland
+18-Apr-20,OR,1,0,3,Odisha
+18-Apr-20,PB,23,2,1,Punjab
+18-Apr-20,PY,0,0,3,Puducherry
+18-Apr-20,RJ,122,4,17,Rajasthan
+18-Apr-20,SK,0,0,0,Sikkim
+18-Apr-20,TG,43,0,0,Telangana
+18-Apr-20,TN,49,0,82,Tamil Nadu
+18-Apr-20,TR,0,0,0,Tripura
+18-Apr-20,TT,1371,35,426,Total
+18-Apr-20,UN,0,0,0,State Unassigned
+18-Apr-20,UP,126,0,26,Uttar Pradesh
+18-Apr-20,UT,2,0,0,Uttarakhand
+18-Apr-20,WB,32,2,4,West Bengal
+18-Jul-20,AN,4,0,3,Andaman and Nicobar Islands
+18-Jul-20,AP,3963,52,1465,Andhra Pradesh
+18-Jul-20,AR,41,0,99,Arunachal Pradesh
+18-Jul-20,AS,1117,2,1060,Assam
+18-Jul-20,BR,1667,4,774,Bihar
+18-Jul-20,CH,31,1,5,Chandigarh
+18-Jul-20,CT,243,0,146,Chhattisgarh
+18-Jul-20,DD,0,0,0,Daman and Diu
+18-Jul-20,DL,1475,26,1973,Delhi
+18-Jul-20,DN,45,0,22,Dadra and Nagar Haveli and Daman and Diu
+18-Jul-20,GA,180,0,92,Goa
+18-Jul-20,GJ,960,19,1062,Gujarat
+18-Jul-20,HP,40,0,19,Himachal Pradesh
+18-Jul-20,HR,750,17,600,Haryana
+18-Jul-20,JH,289,2,79,Jharkhand
+18-Jul-20,JK,441,5,607,Jammu and Kashmir
+18-Jul-20,KA,4537,93,1018,Karnataka
+18-Jul-20,KL,593,2,204,Kerala
+18-Jul-20,LA,8,0,12,Ladakh
+18-Jul-20,LD,0,0,0,Lakshadweep
+18-Jul-20,MH,8348,144,5306,Maharashtra
+18-Jul-20,ML,15,0,0,Meghalaya
+18-Jul-20,MN,91,0,19,Manipur
+18-Jul-20,MP,681,8,350,Madhya Pradesh
+18-Jul-20,MZ,2,0,7,Mizoram
+18-Jul-20,NL,22,0,27,Nagaland
+18-Jul-20,OR,591,3,607,Odisha
+18-Jul-20,PB,350,7,81,Punjab
+18-Jul-20,PY,58,3,48,Puducherry
+18-Jul-20,RJ,711,7,518,Rajasthan
+18-Jul-20,SK,19,0,2,Sikkim
+18-Jul-20,TG,1284,6,1902,Telangana
+18-Jul-20,TN,4807,88,3049,Tamil Nadu
+18-Jul-20,TR,171,2,51,Tripura
+18-Jul-20,TT,37411,543,23583,Total
+18-Jul-20,UN,-368,0,0,State Unassigned
+18-Jul-20,UP,1873,24,1030,Uttar Pradesh
+18-Jul-20,UT,174,1,60,Uttarakhand
+18-Jul-20,WB,2198,27,1286,West Bengal
+18-Jun-20,AN,1,0,2,Andaman and Nicobar Islands
+18-Jun-20,AP,425,2,131,Andhra Pradesh
+18-Jun-20,AR,0,0,1,Arunachal Pradesh
+18-Jun-20,AS,209,1,206,Assam
+18-Jun-20,BR,100,5,185,Bihar
+18-Jun-20,CH,4,0,0,Chandigarh
+18-Jun-20,CT,82,0,103,Chhattisgarh
+18-Jun-20,DD,0,0,0,Daman and Diu
+18-Jun-20,DL,2877,65,3884,Delhi
+18-Jun-20,DN,4,0,2,Dadra and Nagar Haveli and Daman and Diu
+18-Jun-20,GA,49,0,13,Goa
+18-Jun-20,GJ,510,31,389,Gujarat
+18-Jun-20,HP,10,0,5,Himachal Pradesh
+18-Jun-20,HR,386,4,604,Haryana
+18-Jun-20,JH,23,1,47,Jharkhand
+18-Jun-20,JK,149,7,230,Jammu and Kashmir
+18-Jun-20,KA,210,12,176,Karnataka
+18-Jun-20,KL,97,1,89,Kerala
+18-Jun-20,LA,0,0,3,Ladakh
+18-Jun-20,LD,0,0,0,Lakshadweep
+18-Jun-20,MH,3752,100,1672,Maharashtra
+18-Jun-20,ML,0,0,1,Meghalaya
+18-Jun-20,MN,54,0,7,Manipur
+18-Jun-20,MP,182,4,244,Madhya Pradesh
+18-Jun-20,MZ,9,0,0,Mizoram
+18-Jun-20,NL,0,0,6,Nagaland
+18-Jun-20,OR,174,0,97,Odisha
+18-Jun-20,PB,118,5,32,Punjab
+18-Jun-20,PY,26,1,7,Puducherry
+18-Jun-20,RJ,315,17,275,Rajasthan
+18-Jun-20,SK,0,0,1,Sikkim
+18-Jun-20,TG,352,3,230,Telangana
+18-Jun-20,TN,2141,49,1017,Tamil Nadu
+18-Jun-20,TR,21,0,83,Tripura
+18-Jun-20,TT,13829,343,10741,Total
+18-Jun-20,UN,430,0,0,State Unassigned
+18-Jun-20,UP,604,23,399,Uttar Pradesh
+18-Jun-20,UT,80,0,132,Uttarakhand
+18-Jun-20,WB,435,12,468,West Bengal
+18-Mar-20,AN,0,0,0,Andaman and Nicobar Islands
+18-Mar-20,AP,0,0,0,Andhra Pradesh
+18-Mar-20,AR,0,0,0,Arunachal Pradesh
+18-Mar-20,AS,0,0,0,Assam
+18-Mar-20,BR,0,0,0,Bihar
+18-Mar-20,CH,0,0,0,Chandigarh
+18-Mar-20,CT,0,0,0,Chhattisgarh
+18-Mar-20,DD,0,0,0,Daman and Diu
+18-Mar-20,DL,2,0,0,Delhi
+18-Mar-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+18-Mar-20,GA,0,0,0,Goa
+18-Mar-20,GJ,0,0,0,Gujarat
+18-Mar-20,HP,0,0,0,Himachal Pradesh
+18-Mar-20,HR,1,0,0,Haryana
+18-Mar-20,JH,0,0,0,Jharkhand
+18-Mar-20,JK,1,0,0,Jammu and Kashmir
+18-Mar-20,KA,5,0,0,Karnataka
+18-Mar-20,KL,0,0,0,Kerala
+18-Mar-20,LA,8,0,0,Ladakh
+18-Mar-20,LD,0,0,0,Lakshadweep
+18-Mar-20,MH,3,0,0,Maharashtra
+18-Mar-20,ML,0,0,0,Meghalaya
+18-Mar-20,MN,0,0,0,Manipur
+18-Mar-20,MP,0,0,0,Madhya Pradesh
+18-Mar-20,MZ,0,0,0,Mizoram
+18-Mar-20,NL,0,0,0,Nagaland
+18-Mar-20,OR,1,0,0,Odisha
+18-Mar-20,PB,1,0,0,Punjab
+18-Mar-20,PY,0,0,0,Puducherry
+18-Mar-20,RJ,3,0,0,Rajasthan
+18-Mar-20,SK,0,0,0,Sikkim
+18-Mar-20,TG,8,0,0,Telangana
+18-Mar-20,TN,1,0,0,Tamil Nadu
+18-Mar-20,TR,0,0,0,Tripura
+18-Mar-20,TT,37,0,0,Total
+18-Mar-20,UN,0,0,0,State Unassigned
+18-Mar-20,UP,2,0,0,Uttar Pradesh
+18-Mar-20,UT,1,0,0,Uttarakhand
+18-Mar-20,WB,0,0,0,West Bengal
+18-May-20,AN,0,0,0,Andaman and Nicobar Islands
+18-May-20,AP,52,0,96,Andhra Pradesh
+18-May-20,AR,0,0,0,Arunachal Pradesh
+18-May-20,AS,15,2,0,Assam
+18-May-20,BR,103,1,44,Bihar
+18-May-20,CH,5,0,3,Chandigarh
+18-May-20,CT,10,0,0,Chhattisgarh
+18-May-20,DD,0,0,0,Daman and Diu
+18-May-20,DL,299,12,283,Delhi
+18-May-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+18-May-20,GA,9,0,0,Goa
+18-May-20,GJ,366,35,305,Gujarat
+18-May-20,HP,10,0,2,Himachal Pradesh
+18-May-20,HR,18,0,36,Haryana
+18-May-20,JH,5,0,14,Jharkhand
+18-May-20,JK,106,2,34,Jammu and Kashmir
+18-May-20,KA,99,0,21,Karnataka
+18-May-20,KL,29,0,0,Kerala
+18-May-20,LA,0,0,19,Ladakh
+18-May-20,LD,0,0,0,Lakshadweep
+18-May-20,MH,2005,51,749,Maharashtra
+18-May-20,ML,0,0,1,Meghalaya
+18-May-20,MN,0,0,0,Manipur
+18-May-20,MP,259,4,32,Madhya Pradesh
+18-May-20,MZ,0,0,0,Mizoram
+18-May-20,NL,0,0,0,Nagaland
+18-May-20,OR,48,0,57,Odisha
+18-May-20,PB,16,2,181,Punjab
+18-May-20,PY,0,0,0,Puducherry
+18-May-20,RJ,305,7,163,Rajasthan
+18-May-20,SK,0,0,0,Sikkim
+18-May-20,TG,41,0,10,Telangana
+18-May-20,TN,536,3,234,Tamil Nadu
+18-May-20,TR,0,0,4,Tripura
+18-May-20,TT,4628,131,2482,Total
+18-May-20,UN,0,0,0,State Unassigned
+18-May-20,UP,141,6,147,Uttar Pradesh
+18-May-20,UT,4,0,0,Uttarakhand
+18-May-20,WB,147,6,47,West Bengal
+19-Apr-20,AN,1,0,0,Andaman and Nicobar Islands
+19-Apr-20,AP,44,1,23,Andhra Pradesh
+19-Apr-20,AR,0,0,0,Arunachal Pradesh
+19-Apr-20,AS,0,0,5,Assam
+19-Apr-20,BR,10,0,0,Bihar
+19-Apr-20,CH,3,0,4,Chandigarh
+19-Apr-20,CT,0,0,0,Chhattisgarh
+19-Apr-20,DD,0,0,0,Daman and Diu
+19-Apr-20,DL,110,2,83,Delhi
+19-Apr-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+19-Apr-20,GA,0,0,1,Goa
+19-Apr-20,GJ,367,10,12,Gujarat
+19-Apr-20,HP,0,0,0,Himachal Pradesh
+19-Apr-20,HR,18,0,4,Haryana
+19-Apr-20,JH,8,0,0,Jharkhand
+19-Apr-20,JK,13,0,5,Jammu and Kashmir
+19-Apr-20,KA,6,2,7,Karnataka
+19-Apr-20,KL,2,0,13,Kerala
+19-Apr-20,LA,0,0,0,Ladakh
+19-Apr-20,LD,0,0,0,Lakshadweep
+19-Apr-20,MH,552,12,142,Maharashtra
+19-Apr-20,ML,0,0,0,Meghalaya
+19-Apr-20,MN,0,0,0,Manipur
+19-Apr-20,MP,5,3,4,Madhya Pradesh
+19-Apr-20,MZ,0,0,0,Mizoram
+19-Apr-20,NL,0,0,0,Nagaland
+19-Apr-20,OR,0,0,0,Odisha
+19-Apr-20,PB,10,0,6,Punjab
+19-Apr-20,PY,0,0,0,Puducherry
+19-Apr-20,RJ,127,2,5,Rajasthan
+19-Apr-20,SK,0,0,0,Sikkim
+19-Apr-20,TG,49,3,0,Telangana
+19-Apr-20,TN,105,0,46,Tamil Nadu
+19-Apr-20,TR,0,0,0,Tripura
+19-Apr-20,TT,1580,38,388,Total
+19-Apr-20,UN,0,0,0,State Unassigned
+19-Apr-20,UP,125,3,19,Uttar Pradesh
+19-Apr-20,UT,2,0,2,Uttarakhand
+19-Apr-20,WB,23,0,7,West Bengal
+19-Jul-20,AN,15,0,0,Andaman and Nicobar Islands
+19-Jul-20,AP,5041,56,1127,Andhra Pradesh
+19-Jul-20,AR,90,0,8,Arunachal Pradesh
+19-Jul-20,AS,1018,4,858,Assam
+19-Jul-20,BR,1412,2,826,Bihar
+19-Jul-20,CH,26,0,3,Chandigarh
+19-Jul-20,CT,161,0,117,Chhattisgarh
+19-Jul-20,DD,0,0,0,Daman and Diu
+19-Jul-20,DL,1211,31,1860,Delhi
+19-Jul-20,DN,37,0,14,Dadra and Nagar Haveli and Daman and Diu
+19-Jul-20,GA,173,1,180,Goa
+19-Jul-20,GJ,965,20,877,Gujarat
+19-Jul-20,HP,64,0,29,Himachal Pradesh
+19-Jul-20,HR,617,5,475,Haryana
+19-Jul-20,JH,167,1,62,Jharkhand
+19-Jul-20,JK,701,8,646,Jammu and Kashmir
+19-Jul-20,KA,4120,91,1290,Karnataka
+19-Jul-20,KL,821,2,172,Kerala
+19-Jul-20,LA,19,0,18,Ladakh
+19-Jul-20,LD,0,0,0,Lakshadweep
+19-Jul-20,MH,9518,258,3906,Maharashtra
+19-Jul-20,ML,32,2,0,Meghalaya
+19-Jul-20,MN,20,0,53,Manipur
+19-Jul-20,MP,837,15,447,Madhya Pradesh
+19-Jul-20,MZ,0,0,0,Mizoram
+19-Jul-20,NL,10,0,13,Nagaland
+19-Jul-20,OR,736,7,516,Odisha
+19-Jul-20,PB,308,8,81,Punjab
+19-Jul-20,PY,109,0,92,Puducherry
+19-Jul-20,RJ,934,6,586,Rajasthan
+19-Jul-20,SK,10,0,0,Sikkim
+19-Jul-20,TG,1296,6,1831,Telangana
+19-Jul-20,TN,4979,78,4059,Tamil Nadu
+19-Jul-20,TR,223,0,24,Tripura
+19-Jul-20,TT,40235,675,22730,Total
+19-Jul-20,UN,-163,0,0,State Unassigned
+19-Jul-20,UP,2211,38,1181,Uttar Pradesh
+19-Jul-20,UT,239,0,35,Uttarakhand
+19-Jul-20,WB,2278,36,1344,West Bengal
+19-Jun-20,AN,2,0,0,Andaman and Nicobar Islands
+19-Jun-20,AP,465,4,133,Andhra Pradesh
+19-Jun-20,AR,32,0,3,Arunachal Pradesh
+19-Jun-20,AS,0,0,218,Assam
+19-Jun-20,BR,250,5,137,Bihar
+19-Jun-20,CH,7,0,9,Chandigarh
+19-Jun-20,CT,72,1,103,Chhattisgarh
+19-Jun-20,DD,0,0,0,Daman and Diu
+19-Jun-20,DL,3137,66,2228,Delhi
+19-Jun-20,DN,14,0,0,Dadra and Nagar Haveli and Daman and Diu
+19-Jun-20,GA,20,0,9,Goa
+19-Jun-20,GJ,540,27,340,Gujarat
+19-Jun-20,HP,32,0,12,Himachal Pradesh
+19-Jun-20,HR,525,10,333,Haryana
+19-Jun-20,JH,42,0,137,Jharkhand
+19-Jun-20,JK,125,4,50,Jammu and Kashmir
+19-Jun-20,KA,337,9,230,Karnataka
+19-Jun-20,KL,118,0,96,Kerala
+19-Jun-20,LA,57,0,0,Ladakh
+19-Jun-20,LD,0,0,0,Lakshadweep
+19-Jun-20,MH,3827,142,1935,Maharashtra
+19-Jun-20,ML,0,0,0,Meghalaya
+19-Jun-20,MN,75,0,19,Manipur
+19-Jun-20,MP,156,9,116,Madhya Pradesh
+19-Jun-20,MZ,0,0,8,Mizoram
+19-Jun-20,NL,5,0,16,Nagaland
+19-Jun-20,OR,165,0,153,Odisha
+19-Jun-20,PB,217,9,66,Punjab
+19-Jun-20,PY,16,1,2,Puducherry
+19-Jun-20,RJ,299,3,255,Rajasthan
+19-Jun-20,SK,0,0,16,Sikkim
+19-Jun-20,TG,499,3,51,Telangana
+19-Jun-20,TN,2115,41,1630,Tamil Nadu
+19-Jun-20,TR,27,0,18,Tripura
+19-Jun-20,TT,14638,364,9029,Total
+19-Jun-20,UN,224,0,0,State Unassigned
+19-Jun-20,UP,809,19,357,Uttar Pradesh
+19-Jun-20,UT,74,0,47,Uttarakhand
+19-Jun-20,WB,355,11,302,West Bengal
+19-Mar-20,AN,0,0,0,Andaman and Nicobar Islands
+19-Mar-20,AP,2,0,0,Andhra Pradesh
+19-Mar-20,AR,0,0,0,Arunachal Pradesh
+19-Mar-20,AS,0,0,0,Assam
+19-Mar-20,BR,0,0,0,Bihar
+19-Mar-20,CH,1,0,0,Chandigarh
+19-Mar-20,CT,1,0,0,Chhattisgarh
+19-Mar-20,DD,0,0,0,Daman and Diu
+19-Mar-20,DL,4,0,1,Delhi
+19-Mar-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+19-Mar-20,GA,0,0,0,Goa
+19-Mar-20,GJ,2,0,0,Gujarat
+19-Mar-20,HP,0,0,0,Himachal Pradesh
+19-Mar-20,HR,1,0,0,Haryana
+19-Mar-20,JH,0,0,0,Jharkhand
+19-Mar-20,JK,0,0,0,Jammu and Kashmir
+19-Mar-20,KA,1,0,0,Karnataka
+19-Mar-20,KL,1,0,0,Kerala
+19-Mar-20,LA,0,0,0,Ladakh
+19-Mar-20,LD,0,0,0,Lakshadweep
+19-Mar-20,MH,4,0,0,Maharashtra
+19-Mar-20,ML,0,0,0,Meghalaya
+19-Mar-20,MN,0,0,0,Manipur
+19-Mar-20,MP,0,0,0,Madhya Pradesh
+19-Mar-20,MZ,0,0,0,Mizoram
+19-Mar-20,NL,0,0,0,Nagaland
+19-Mar-20,OR,0,0,0,Odisha
+19-Mar-20,PB,0,1,0,Punjab
+19-Mar-20,PY,0,0,0,Puducherry
+19-Mar-20,RJ,2,0,0,Rajasthan
+19-Mar-20,SK,0,0,0,Sikkim
+19-Mar-20,TG,3,0,0,Telangana
+19-Mar-20,TN,1,0,0,Tamil Nadu
+19-Mar-20,TR,0,0,0,Tripura
+19-Mar-20,TT,27,1,5,Total
+19-Mar-20,UN,0,0,0,State Unassigned
+19-Mar-20,UP,3,0,4,Uttar Pradesh
+19-Mar-20,UT,1,0,0,Uttarakhand
+19-Mar-20,WB,0,0,0,West Bengal
+19-May-20,AN,0,0,0,Andaman and Nicobar Islands
+19-May-20,AP,57,2,69,Andhra Pradesh
+19-May-20,AR,0,0,0,Arunachal Pradesh
+19-May-20,AS,42,0,0,Assam
+19-May-20,BR,96,0,0,Bihar
+19-May-20,CH,3,0,3,Chandigarh
+19-May-20,CT,5,0,0,Chhattisgarh
+19-May-20,DD,0,0,0,Daman and Diu
+19-May-20,DL,500,6,265,Delhi
+19-May-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+19-May-20,GA,8,0,0,Goa
+19-May-20,GJ,395,25,239,Gujarat
+19-May-20,HP,2,1,5,Himachal Pradesh
+19-May-20,HR,36,0,29,Haryana
+19-May-20,JH,20,0,0,Jharkhand
+19-May-20,JK,28,2,38,Jammu and Kashmir
+19-May-20,KA,149,3,13,Karnataka
+19-May-20,KL,12,0,0,Kerala
+19-May-20,LA,0,0,0,Ladakh
+19-May-20,LD,0,0,0,Lakshadweep
+19-May-20,MH,2078,76,1202,Maharashtra
+19-May-20,ML,0,0,0,Meghalaya
+19-May-20,MN,2,0,0,Manipur
+19-May-20,MP,229,6,196,Madhya Pradesh
+19-May-20,MZ,0,0,0,Mizoram
+19-May-20,NL,0,0,0,Nagaland
+19-May-20,OR,102,1,30,Odisha
+19-May-20,PB,22,1,95,Punjab
+19-May-20,PY,5,0,1,Puducherry
+19-May-20,RJ,338,5,119,Rajasthan
+19-May-20,SK,0,0,0,Sikkim
+19-May-20,TG,42,4,9,Telangana
+19-May-20,TN,688,3,489,Tamil Nadu
+19-May-20,TR,8,0,27,Tripura
+19-May-20,TT,6154,146,3032,Total
+19-May-20,UN,814,0,0,State Unassigned
+19-May-20,UP,321,5,135,Uttar Pradesh
+19-May-20,UT,15,0,0,Uttarakhand
+19-May-20,WB,137,6,68,West Bengal
+20-Apr-20,AN,1,0,0,Andaman and Nicobar Islands
+20-Apr-20,AP,75,3,27,Andhra Pradesh
+20-Apr-20,AR,0,0,0,Arunachal Pradesh
+20-Apr-20,AS,0,0,2,Assam
+20-Apr-20,BR,17,0,0,Bihar
+20-Apr-20,CH,0,0,1,Chandigarh
+20-Apr-20,CT,0,0,0,Chhattisgarh
+20-Apr-20,DD,0,0,0,Daman and Diu
+20-Apr-20,DL,78,2,141,Delhi
+20-Apr-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+20-Apr-20,GA,0,0,0,Goa
+20-Apr-20,GJ,196,8,26,Gujarat
+20-Apr-20,HP,0,0,0,Himachal Pradesh
+20-Apr-20,HR,1,0,37,Haryana
+20-Apr-20,JH,5,0,4,Jharkhand
+20-Apr-20,JK,14,0,15,Jammu and Kashmir
+20-Apr-20,KA,18,0,1,Karnataka
+20-Apr-20,KL,6,0,21,Kerala
+20-Apr-20,LA,0,0,0,Ladakh
+20-Apr-20,LD,0,0,0,Lakshadweep
+20-Apr-20,MH,466,9,65,Maharashtra
+20-Apr-20,ML,0,0,0,Meghalaya
+20-Apr-20,MN,0,0,1,Manipur
+20-Apr-20,MP,78,4,7,Madhya Pradesh
+20-Apr-20,MZ,0,0,0,Mizoram
+20-Apr-20,NL,0,0,0,Nagaland
+20-Apr-20,OR,13,0,0,Odisha
+20-Apr-20,PB,1,0,1,Punjab
+20-Apr-20,PY,0,0,0,Puducherry
+20-Apr-20,RJ,98,2,0,Rajasthan
+20-Apr-20,SK,0,0,0,Sikkim
+20-Apr-20,TG,14,2,0,Telangana
+20-Apr-20,TN,43,2,46,Tamil Nadu
+20-Apr-20,TR,0,0,0,Tripura
+20-Apr-20,TT,1239,33,419,Total
+20-Apr-20,UN,0,0,0,State Unassigned
+20-Apr-20,UP,84,1,13,Uttar Pradesh
+20-Apr-20,UT,2,0,7,Uttarakhand
+20-Apr-20,WB,29,0,4,West Bengal
+20-Jul-20,AN,4,0,6,Andaman and Nicobar Islands
+20-Jul-20,AP,4074,54,1338,Andhra Pradesh
+20-Jul-20,AR,50,0,3,Arunachal Pradesh
+20-Jul-20,AS,1093,1,1072,Assam
+20-Jul-20,BR,1076,8,938,Bihar
+20-Jul-20,CH,20,0,30,Chandigarh
+20-Jul-20,CT,191,4,169,Chhattisgarh
+20-Jul-20,DD,0,0,0,Daman and Diu
+20-Jul-20,DL,954,35,1784,Delhi
+20-Jul-20,DN,21,0,15,Dadra and Nagar Haveli and Daman and Diu
+20-Jul-20,GA,196,1,143,Goa
+20-Jul-20,GJ,998,20,777,Gujarat
+20-Jul-20,HP,110,0,8,Himachal Pradesh
+20-Jul-20,HR,694,6,433,Haryana
+20-Jul-20,JH,225,4,117,Jharkhand
+20-Jul-20,JK,751,10,463,Jammu and Kashmir
+20-Jul-20,KA,3648,72,730,Karnataka
+20-Jul-20,KL,794,1,245,Kerala
+20-Jul-20,LA,17,0,4,Ladakh
+20-Jul-20,LD,0,0,0,Lakshadweep
+20-Jul-20,MH,8240,176,5460,Maharashtra
+20-Jul-20,ML,19,0,3,Meghalaya
+20-Jul-20,MN,14,0,85,Manipur
+20-Jul-20,MP,710,17,373,Madhya Pradesh
+20-Jul-20,MZ,13,0,1,Mizoram
+20-Jul-20,NL,33,0,39,Nagaland
+20-Jul-20,OR,673,6,457,Odisha
+20-Jul-20,PB,410,8,583,Punjab
+20-Jul-20,PY,93,1,111,Puducherry
+20-Jul-20,RJ,956,9,465,Rajasthan
+20-Jul-20,SK,22,0,2,Sikkim
+20-Jul-20,TG,1198,7,1885,Telangana
+20-Jul-20,TN,4985,70,3861,Tamil Nadu
+20-Jul-20,TR,202,2,86,Tripura
+20-Jul-20,TT,36806,596,24303,Total
+20-Jul-20,UN,0,0,0,State Unassigned
+20-Jul-20,UP,1913,46,986,Uttar Pradesh
+20-Jul-20,UT,127,3,96,Uttarakhand
+20-Jul-20,WB,2282,35,1535,West Bengal
+20-Jun-20,AN,0,0,0,Andaman and Nicobar Islands
+20-Jun-20,AP,491,5,206,Andhra Pradesh
+20-Jun-20,AR,0,0,1,Arunachal Pradesh
+20-Jun-20,AS,249,0,136,Assam
+20-Jun-20,BR,213,0,269,Bihar
+20-Jun-20,CH,23,0,1,Chandigarh
+20-Jun-20,CT,116,1,63,Chhattisgarh
+20-Jun-20,DD,0,0,0,Daman and Diu
+20-Jun-20,DL,3630,77,7725,Delhi
+20-Jun-20,DN,17,0,12,Dadra and Nagar Haveli and Daman and Diu
+20-Jun-20,GA,29,0,11,Goa
+20-Jun-20,GJ,539,20,535,Gujarat
+20-Jun-20,HP,29,0,20,Himachal Pradesh
+20-Jun-20,HR,480,5,239,Haryana
+20-Jun-20,JH,63,0,69,Jharkhand
+20-Jun-20,JK,154,6,142,Jammu and Kashmir
+20-Jun-20,KA,416,9,183,Karnataka
+20-Jun-20,KL,127,0,57,Kerala
+20-Jun-20,LA,92,0,22,Ladakh
+20-Jun-20,LD,0,0,0,Lakshadweep
+20-Jun-20,MH,3874,91,1380,Maharashtra
+20-Jun-20,ML,0,0,0,Meghalaya
+20-Jun-20,MN,96,0,14,Manipur
+20-Jun-20,MP,142,6,132,Madhya Pradesh
+20-Jun-20,MZ,10,0,0,Mizoram
+20-Jun-20,NL,3,0,13,Nagaland
+20-Jun-20,OR,179,1,237,Odisha
+20-Jun-20,PB,120,6,42,Punjab
+20-Jun-20,PY,51,0,13,Puducherry
+20-Jun-20,RJ,381,4,277,Rajasthan
+20-Jun-20,SK,0,0,0,Sikkim
+20-Jun-20,TG,546,5,154,Telangana
+20-Jun-20,TN,2396,38,1045,Tamil Nadu
+20-Jun-20,TR,8,0,23,Tripura
+20-Jun-20,TT,15918,308,13974,Total
+20-Jun-20,UN,338,0,0,State Unassigned
+20-Jun-20,UP,541,22,374,Uttar Pradesh
+20-Jun-20,UT,124,1,17,Uttarakhand
+20-Jun-20,WB,441,11,562,West Bengal
+20-Mar-20,AN,0,0,0,Andaman and Nicobar Islands
+20-Mar-20,AP,0,0,0,Andhra Pradesh
+20-Mar-20,AR,0,0,0,Arunachal Pradesh
+20-Mar-20,AS,0,0,0,Assam
+20-Mar-20,BR,0,0,0,Bihar
+20-Mar-20,CH,4,0,0,Chandigarh
+20-Mar-20,CT,0,0,0,Chhattisgarh
+20-Mar-20,DD,0,0,0,Daman and Diu
+20-Mar-20,DL,6,0,2,Delhi
+20-Mar-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+20-Mar-20,GA,0,0,0,Goa
+20-Mar-20,GJ,5,0,0,Gujarat
+20-Mar-20,HP,2,0,0,Himachal Pradesh
+20-Mar-20,HR,2,0,0,Haryana
+20-Mar-20,JH,0,0,0,Jharkhand
+20-Mar-20,JK,0,0,0,Jammu and Kashmir
+20-Mar-20,KA,0,0,1,Karnataka
+20-Mar-20,KL,12,0,0,Kerala
+20-Mar-20,LA,2,0,0,Ladakh
+20-Mar-20,LD,0,0,0,Lakshadweep
+20-Mar-20,MH,4,0,0,Maharashtra
+20-Mar-20,ML,0,0,0,Meghalaya
+20-Mar-20,MN,0,0,0,Manipur
+20-Mar-20,MP,4,0,0,Madhya Pradesh
+20-Mar-20,MZ,0,0,0,Mizoram
+20-Mar-20,NL,0,0,0,Nagaland
+20-Mar-20,OR,0,0,0,Odisha
+20-Mar-20,PB,1,0,0,Punjab
+20-Mar-20,PY,0,0,0,Puducherry
+20-Mar-20,RJ,8,0,0,Rajasthan
+20-Mar-20,SK,0,0,0,Sikkim
+20-Mar-20,TG,3,0,0,Telangana
+20-Mar-20,TN,0,0,0,Tamil Nadu
+20-Mar-20,TR,0,0,0,Tripura
+20-Mar-20,TT,58,0,3,Total
+20-Mar-20,UN,0,0,0,State Unassigned
+20-Mar-20,UP,4,0,0,Uttar Pradesh
+20-Mar-20,UT,0,0,0,Uttarakhand
+20-Mar-20,WB,1,0,0,West Bengal
+20-May-20,AN,0,0,0,Andaman and Nicobar Islands
+20-May-20,AP,71,1,43,Andhra Pradesh
+20-May-20,AR,0,0,0,Arunachal Pradesh
+20-May-20,AS,31,0,7,Assam
+20-May-20,BR,257,0,54,Bihar
+20-May-20,CH,3,0,79,Chandigarh
+20-May-20,CT,14,0,0,Chhattisgarh
+20-May-20,DD,0,0,0,Daman and Diu
+20-May-20,DL,534,10,442,Delhi
+20-May-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+20-May-20,GA,4,0,0,Goa
+20-May-20,GJ,398,30,176,Gujarat
+20-May-20,HP,18,0,3,Himachal Pradesh
+20-May-20,HR,29,0,21,Haryana
+20-May-20,JH,42,0,2,Jharkhand
+20-May-20,JK,73,1,31,Jammu and Kashmir
+20-May-20,KA,67,1,13,Karnataka
+20-May-20,KL,24,0,5,Kerala
+20-May-20,LA,1,0,0,Ladakh
+20-May-20,LD,0,0,0,Lakshadweep
+20-May-20,MH,2161,65,679,Maharashtra
+20-May-20,ML,1,0,0,Meghalaya
+20-May-20,MN,16,0,0,Manipur
+20-May-20,MP,270,9,103,Madhya Pradesh
+20-May-20,MZ,0,0,0,Mizoram
+20-May-20,NL,0,0,0,Nagaland
+20-May-20,OR,74,1,36,Odisha
+20-May-20,PB,3,0,152,Punjab
+20-May-20,PY,1,0,0,Puducherry
+20-May-20,RJ,170,4,67,Rajasthan
+20-May-20,SK,0,0,0,Sikkim
+20-May-20,TG,27,2,2,Telangana
+20-May-20,TN,743,3,987,Tamil Nadu
+20-May-20,TR,0,0,0,Tripura
+20-May-20,TT,5720,134,3113,Total
+20-May-20,UN,282,0,0,State Unassigned
+20-May-20,UP,249,4,148,Uttar Pradesh
+20-May-20,UT,15,0,1,Uttarakhand
+20-May-20,WB,142,3,62,West Bengal
+21-Apr-20,AN,1,0,0,Andaman and Nicobar Islands
+21-Apr-20,AP,35,2,4,Andhra Pradesh
+21-Apr-20,AR,0,0,0,Arunachal Pradesh
+21-Apr-20,AS,0,0,0,Assam
+21-Apr-20,BR,13,0,0,Bihar
+21-Apr-20,CH,1,0,0,Chandigarh
+21-Apr-20,CT,0,0,0,Chhattisgarh
+21-Apr-20,DD,0,0,0,Daman and Diu
+21-Apr-20,DL,75,0,180,Delhi
+21-Apr-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+21-Apr-20,GA,0,0,0,Goa
+21-Apr-20,GJ,239,19,8,Gujarat
+21-Apr-20,HP,0,0,0,Himachal Pradesh
+21-Apr-20,HR,4,0,6,Haryana
+21-Apr-20,JH,0,0,0,Jharkhand
+21-Apr-20,JK,12,0,10,Jammu and Kashmir
+21-Apr-20,KA,10,1,17,Karnataka
+21-Apr-20,KL,19,0,16,Kerala
+21-Apr-20,LA,0,0,0,Ladakh
+21-Apr-20,LD,0,0,0,Lakshadweep
+21-Apr-20,MH,552,19,150,Maharashtra
+21-Apr-20,ML,1,0,0,Meghalaya
+21-Apr-20,MN,0,0,0,Manipur
+21-Apr-20,MP,67,4,10,Madhya Pradesh
+21-Apr-20,MZ,0,0,0,Mizoram
+21-Apr-20,NL,0,0,0,Nagaland
+21-Apr-20,OR,5,0,6,Odisha
+21-Apr-20,PB,6,0,11,Punjab
+21-Apr-20,PY,0,0,0,Puducherry
+21-Apr-20,RJ,159,1,69,Rajasthan
+21-Apr-20,SK,0,0,0,Sikkim
+21-Apr-20,TG,56,0,8,Telangana
+21-Apr-20,TN,76,1,178,Tamil Nadu
+21-Apr-20,TR,0,0,0,Tripura
+21-Apr-20,TT,1537,53,703,Total
+21-Apr-20,UN,0,0,0,State Unassigned
+21-Apr-20,UP,153,3,22,Uttar Pradesh
+21-Apr-20,UT,0,0,1,Uttarakhand
+21-Apr-20,WB,53,3,7,West Bengal
+21-Jul-20,AN,5,0,8,Andaman and Nicobar Islands
+21-Jul-20,AP,4944,62,1346,Andhra Pradesh
+21-Jul-20,AR,68,0,18,Arunachal Pradesh
+21-Jul-20,AS,1680,6,938,Assam
+21-Jul-20,BR,1109,11,1206,Bihar
+21-Jul-20,CH,14,0,0,Chandigarh
+21-Jul-20,CT,133,1,170,Chhattisgarh
+21-Jul-20,DD,0,0,0,Daman and Diu
+21-Jul-20,DL,1349,27,1200,Delhi
+21-Jul-20,DN,28,0,10,Dadra and Nagar Haveli and Daman and Diu
+21-Jul-20,GA,174,3,88,Goa
+21-Jul-20,GJ,1026,34,744,Gujarat
+21-Jul-20,HP,33,1,10,Himachal Pradesh
+21-Jul-20,HR,604,9,726,Haryana
+21-Jul-20,JH,418,8,107,Jharkhand
+21-Jul-20,JK,608,9,181,Jammu and Kashmir
+21-Jul-20,KA,3649,61,1664,Karnataka
+21-Jul-20,KL,720,1,274,Kerala
+21-Jul-20,LA,3,0,3,Ladakh
+21-Jul-20,LD,0,0,0,Lakshadweep
+21-Jul-20,MH,8336,246,7188,Maharashtra
+21-Jul-20,ML,21,0,18,Meghalaya
+21-Jul-20,MN,90,0,64,Manipur
+21-Jul-20,MP,785,18,573,Madhya Pradesh
+21-Jul-20,MZ,0,0,0,Mizoram
+21-Jul-20,NL,9,0,1,Nagaland
+21-Jul-20,OR,647,8,400,Odisha
+21-Jul-20,PB,379,1,271,Punjab
+21-Jul-20,PY,87,1,53,Puducherry
+21-Jul-20,RJ,983,9,549,Rajasthan
+21-Jul-20,SK,25,0,16,Sikkim
+21-Jul-20,TG,1430,7,2062,Telangana
+21-Jul-20,TN,4965,75,4894,Tamil Nadu
+21-Jul-20,TR,252,1,81,Tripura
+21-Jul-20,TT,39170,671,27589,Total
+21-Jul-20,UN,0,0,0,State Unassigned
+21-Jul-20,UP,2128,37,1024,Uttar Pradesh
+21-Jul-20,UT,207,0,85,Uttarakhand
+21-Jul-20,WB,2261,35,1617,West Bengal
+21-Jun-20,AN,1,0,2,Andaman and Nicobar Islands
+21-Jun-20,AP,477,5,196,Andhra Pradesh
+21-Jun-20,AR,4,0,6,Arunachal Pradesh
+21-Jun-20,AS,332,0,202,Assam
+21-Jun-20,BR,162,2,264,Bihar
+21-Jun-20,CH,2,0,0,Chandigarh
+21-Jun-20,CT,121,0,53,Chhattisgarh
+21-Jun-20,DD,0,0,0,Daman and Diu
+21-Jun-20,DL,3000,63,1719,Delhi
+21-Jun-20,DN,5,0,1,Dadra and Nagar Haveli and Daman and Diu
+21-Jun-20,GA,64,0,6,Goa
+21-Jun-20,GJ,580,25,655,Gujarat
+21-Jun-20,HP,17,0,12,Himachal Pradesh
+21-Jun-20,HR,412,11,429,Haryana
+21-Jun-20,JH,74,0,2,Jharkhand
+21-Jun-20,JK,122,1,46,Jammu and Kashmir
+21-Jun-20,KA,453,5,226,Karnataka
+21-Jun-20,KL,133,0,93,Kerala
+21-Jun-20,LA,1,0,17,Ladakh
+21-Jun-20,LD,0,0,0,Lakshadweep
+21-Jun-20,MH,3870,186,1591,Maharashtra
+21-Jun-20,ML,0,0,5,Meghalaya
+21-Jun-20,MN,64,0,18,Manipur
+21-Jun-20,MP,179,14,135,Madhya Pradesh
+21-Jun-20,MZ,1,0,0,Mizoram
+21-Jun-20,NL,10,0,3,Nagaland
+21-Jun-20,OR,304,4,186,Odisha
+21-Jun-20,PB,122,1,22,Punjab
+21-Jun-20,PY,28,1,9,Puducherry
+21-Jun-20,RJ,393,12,323,Rajasthan
+21-Jun-20,SK,8,0,4,Sikkim
+21-Jun-20,TG,730,7,225,Telangana
+21-Jun-20,TN,2532,53,1438,Tamil Nadu
+21-Jun-20,TR,35,0,79,Tripura
+21-Jun-20,TT,15151,426,9075,Total
+21-Jun-20,UN,-138,0,0,State Unassigned
+21-Jun-20,UP,596,21,626,Uttar Pradesh
+21-Jun-20,UT,43,0,50,Uttarakhand
+21-Jun-20,WB,414,15,432,West Bengal
+21-Mar-20,AN,0,0,0,Andaman and Nicobar Islands
+21-Mar-20,AP,2,0,0,Andhra Pradesh
+21-Mar-20,AR,0,0,0,Arunachal Pradesh
+21-Mar-20,AS,0,0,0,Assam
+21-Mar-20,BR,0,0,0,Bihar
+21-Mar-20,CH,0,0,0,Chandigarh
+21-Mar-20,CT,0,0,0,Chhattisgarh
+21-Mar-20,DD,0,0,0,Daman and Diu
+21-Mar-20,DL,7,0,0,Delhi
+21-Mar-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+21-Mar-20,GA,0,0,0,Goa
+21-Mar-20,GJ,7,0,0,Gujarat
+21-Mar-20,HP,0,0,0,Himachal Pradesh
+21-Mar-20,HR,2,0,0,Haryana
+21-Mar-20,JH,0,0,0,Jharkhand
+21-Mar-20,JK,0,0,0,Jammu and Kashmir
+21-Mar-20,KA,5,0,0,Karnataka
+21-Mar-20,KL,12,0,0,Kerala
+21-Mar-20,LA,3,0,0,Ladakh
+21-Mar-20,LD,0,0,0,Lakshadweep
+21-Mar-20,MH,12,0,0,Maharashtra
+21-Mar-20,ML,0,0,0,Meghalaya
+21-Mar-20,MN,0,0,0,Manipur
+21-Mar-20,MP,0,0,0,Madhya Pradesh
+21-Mar-20,MZ,0,0,0,Mizoram
+21-Mar-20,NL,0,0,0,Nagaland
+21-Mar-20,OR,0,0,0,Odisha
+21-Mar-20,PB,10,0,0,Punjab
+21-Mar-20,PY,0,0,0,Puducherry
+21-Mar-20,RJ,7,0,0,Rajasthan
+21-Mar-20,SK,0,0,0,Sikkim
+21-Mar-20,TG,2,0,0,Telangana
+21-Mar-20,TN,3,0,0,Tamil Nadu
+21-Mar-20,TR,0,0,0,Tripura
+21-Mar-20,TT,78,0,0,Total
+21-Mar-20,UN,0,0,0,State Unassigned
+21-Mar-20,UP,4,0,0,Uttar Pradesh
+21-Mar-20,UT,0,0,0,Uttarakhand
+21-Mar-20,WB,2,0,0,West Bengal
+21-May-20,AN,0,0,0,Andaman and Nicobar Islands
+21-May-20,AP,45,1,41,Andhra Pradesh
+21-May-20,AR,0,0,0,Arunachal Pradesh
+21-May-20,AS,22,0,6,Assam
+21-May-20,BR,211,0,0,Bihar
+21-May-20,CH,16,0,42,Chandigarh
+21-May-20,CT,14,0,0,Chhattisgarh
+21-May-20,DD,0,0,0,Daman and Diu
+21-May-20,DL,571,18,375,Delhi
+21-May-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+21-May-20,GA,2,0,0,Goa
+21-May-20,GJ,371,24,269,Gujarat
+21-May-20,HP,42,0,5,Himachal Pradesh
+21-May-20,HR,37,0,33,Haryana
+21-May-20,JH,13,0,7,Jharkhand
+21-May-20,JK,59,2,6,Jammu and Kashmir
+21-May-20,KA,143,0,15,Karnataka
+21-May-20,KL,24,0,8,Kerala
+21-May-20,LA,0,0,0,Ladakh
+21-May-20,LD,0,0,0,Lakshadweep
+21-May-20,MH,2345,64,1408,Maharashtra
+21-May-20,ML,0,0,0,Meghalaya
+21-May-20,MN,0,0,0,Manipur
+21-May-20,MP,246,4,110,Madhya Pradesh
+21-May-20,MZ,0,0,0,Mizoram
+21-May-20,NL,0,0,0,Nagaland
+21-May-20,OR,51,1,50,Odisha
+21-May-20,PB,23,1,25,Punjab
+21-May-20,PY,0,0,0,Puducherry
+21-May-20,RJ,212,4,81,Rajasthan
+21-May-20,SK,0,0,0,Sikkim
+21-May-20,TG,38,5,23,Telangana
+21-May-20,TN,776,7,400,Tamil Nadu
+21-May-20,TR,2,0,32,Tripura
+21-May-20,TT,6023,148,3131,Total
+21-May-20,UN,307,0,0,State Unassigned
+21-May-20,UP,340,11,138,Uttar Pradesh
+21-May-20,UT,19,0,0,Uttarakhand
+21-May-20,WB,94,6,57,West Bengal
+22-Apr-20,AN,1,0,0,Andaman and Nicobar Islands
+22-Apr-20,AP,56,2,24,Andhra Pradesh
+22-Apr-20,AR,0,0,0,Arunachal Pradesh
+22-Apr-20,AS,0,0,0,Assam
+22-Apr-20,BR,17,0,0,Bihar
+22-Apr-20,CH,0,0,0,Chandigarh
+22-Apr-20,CT,0,0,3,Chhattisgarh
+22-Apr-20,DD,0,0,0,Daman and Diu
+22-Apr-20,DL,92,1,113,Delhi
+22-Apr-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+22-Apr-20,GA,0,0,0,Goa
+22-Apr-20,GJ,229,13,40,Gujarat
+22-Apr-20,HP,0,0,0,Himachal Pradesh
+22-Apr-20,HR,9,0,11,Haryana
+22-Apr-20,JH,0,0,0,Jharkhand
+22-Apr-20,JK,27,0,11,Jammu and Kashmir
+22-Apr-20,KA,9,0,2,Karnataka
+22-Apr-20,KL,11,0,1,Kerala
+22-Apr-20,LA,0,0,0,Ladakh
+22-Apr-20,LD,0,0,0,Lakshadweep
+22-Apr-20,MH,431,18,67,Maharashtra
+22-Apr-20,ML,0,0,0,Meghalaya
+22-Apr-20,MN,0,0,0,Manipur
+22-Apr-20,MP,35,0,4,Madhya Pradesh
+22-Apr-20,MZ,0,0,0,Mizoram
+22-Apr-20,NL,0,0,0,Nagaland
+22-Apr-20,OR,4,0,2,Odisha
+22-Apr-20,PB,27,0,4,Punjab
+22-Apr-20,PY,0,0,0,Puducherry
+22-Apr-20,RJ,153,1,70,Rajasthan
+22-Apr-20,SK,0,0,0,Sikkim
+22-Apr-20,TG,15,1,0,Telangana
+22-Apr-20,TN,33,0,27,Tamil Nadu
+22-Apr-20,TR,0,0,0,Tripura
+22-Apr-20,TT,1292,36,394,Total
+22-Apr-20,UN,0,0,0,State Unassigned
+22-Apr-20,UP,112,0,11,Uttar Pradesh
+22-Apr-20,UT,0,0,4,Uttarakhand
+22-Apr-20,WB,31,0,0,West Bengal
+22-Jul-20,AN,9,0,4,Andaman and Nicobar Islands
+22-Jul-20,AP,6045,65,6553,Andhra Pradesh
+22-Jul-20,AR,91,0,11,Arunachal Pradesh
+22-Jul-20,AS,972,2,1317,Assam
+22-Jul-20,BR,1502,10,1135,Bihar
+22-Jul-20,CH,29,1,8,Chandigarh
+22-Jul-20,CT,268,0,116,Chhattisgarh
+22-Jul-20,DD,0,0,0,Daman and Diu
+22-Jul-20,DL,1227,29,1532,Delhi
+22-Jul-20,DN,36,0,15,Dadra and Nagar Haveli and Daman and Diu
+22-Jul-20,GA,149,2,92,Goa
+22-Jul-20,GJ,1020,28,837,Gujarat
+22-Jul-20,HP,61,0,28,Himachal Pradesh
+22-Jul-20,HR,724,8,745,Haryana
+22-Jul-20,JH,487,3,106,Jharkhand
+22-Jul-20,JK,453,10,152,Jammu and Kashmir
+22-Jul-20,KA,4764,55,1780,Karnataka
+22-Jul-20,KL,1038,1,272,Kerala
+22-Jul-20,LA,8,0,8,Ladakh
+22-Jul-20,LD,0,0,0,Lakshadweep
+22-Jul-20,MH,10576,280,5552,Maharashtra
+22-Jul-20,ML,24,0,7,Meghalaya
+22-Jul-20,MN,45,0,34,Manipur
+22-Jul-20,MP,747,14,579,Madhya Pradesh
+22-Jul-20,MZ,20,0,11,Mizoram
+22-Jul-20,NL,54,0,1,Nagaland
+22-Jul-20,OR,1078,6,440,Odisha
+22-Jul-20,PB,412,6,252,Punjab
+22-Jul-20,PY,121,1,51,Puducherry
+22-Jul-20,RJ,961,6,620,Rajasthan
+22-Jul-20,SK,108,0,4,Sikkim
+22-Jul-20,TG,1555,9,1281,Telangana
+22-Jul-20,TN,5849,518,4913,Tamil Nadu
+22-Jul-20,TR,126,1,107,Tripura
+22-Jul-20,TT,45601,1130,31875,Total
+22-Jul-20,UN,0,0,0,State Unassigned
+22-Jul-20,UP,2300,34,1645,Uttar Pradesh
+22-Jul-20,UT,451,2,52,Uttarakhand
+22-Jul-20,WB,2291,39,1615,West Bengal
+22-Jun-20,AN,0,0,0,Andaman and Nicobar Islands
+22-Jun-20,AP,443,5,128,Andhra Pradesh
+22-Jun-20,AR,9,0,1,Arunachal Pradesh
+22-Jun-20,AS,267,0,161,Assam
+22-Jun-20,BR,228,1,136,Bihar
+22-Jun-20,CH,5,0,6,Chandigarh
+22-Jun-20,CT,47,1,66,Chhattisgarh
+22-Jun-20,DD,0,0,0,Daman and Diu
+22-Jun-20,DL,2909,58,3589,Delhi
+22-Jun-20,DN,15,0,0,Dadra and Nagar Haveli and Daman and Diu
+22-Jun-20,GA,46,1,17,Goa
+22-Jun-20,GJ,563,21,560,Gujarat
+22-Jun-20,HP,54,0,12,Himachal Pradesh
+22-Jun-20,HR,390,9,359,Haryana
+22-Jun-20,JH,42,0,63,Jharkhand
+22-Jun-20,JK,132,3,149,Jammu and Kashmir
+22-Jun-20,KA,249,5,111,Karnataka
+22-Jun-20,KL,138,0,88,Kerala
+22-Jun-20,LA,10,0,2,Ladakh
+22-Jun-20,LD,0,0,0,Lakshadweep
+22-Jun-20,MH,3721,113,1962,Maharashtra
+22-Jun-20,ML,2,0,0,Meghalaya
+22-Jun-20,MN,57,0,0,Manipur
+22-Jun-20,MP,175,6,200,Madhya Pradesh
+22-Jun-20,MZ,1,0,3,Mizoram
+22-Jun-20,NL,69,0,0,Nagaland
+22-Jun-20,OR,143,2,143,Odisha
+22-Jun-20,PB,161,2,125,Punjab
+22-Jun-20,PY,17,0,9,Puducherry
+22-Jun-20,RJ,302,7,313,Rajasthan
+22-Jun-20,SK,0,0,4,Sikkim
+22-Jun-20,TG,872,7,274,Telangana
+22-Jun-20,TN,2710,37,1358,Tamil Nadu
+22-Jun-20,TR,16,0,23,Tripura
+22-Jun-20,TT,13560,312,10879,Total
+22-Jun-20,UN,-1295,0,0,State Unassigned
+22-Jun-20,UP,591,19,606,Uttar Pradesh
+22-Jun-20,UT,58,1,21,Uttarakhand
+22-Jun-20,WB,413,14,390,West Bengal
+22-Mar-20,AN,0,0,0,Andaman and Nicobar Islands
+22-Mar-20,AP,1,0,0,Andhra Pradesh
+22-Mar-20,AR,0,0,0,Arunachal Pradesh
+22-Mar-20,AS,0,0,0,Assam
+22-Mar-20,BR,2,1,0,Bihar
+22-Mar-20,CH,1,0,0,Chandigarh
+22-Mar-20,CT,0,0,0,Chhattisgarh
+22-Mar-20,DD,0,0,0,Daman and Diu
+22-Mar-20,DL,0,0,0,Delhi
+22-Mar-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+22-Mar-20,GA,0,0,0,Goa
+22-Mar-20,GJ,4,1,0,Gujarat
+22-Mar-20,HP,0,0,0,Himachal Pradesh
+22-Mar-20,HR,0,0,0,Haryana
+22-Mar-20,JH,0,0,0,Jharkhand
+22-Mar-20,JK,0,0,0,Jammu and Kashmir
+22-Mar-20,KA,6,0,0,Karnataka
+22-Mar-20,KL,15,0,0,Kerala
+22-Mar-20,LA,0,0,0,Ladakh
+22-Mar-20,LD,0,0,0,Lakshadweep
+22-Mar-20,MH,10,1,0,Maharashtra
+22-Mar-20,ML,0,0,0,Meghalaya
+22-Mar-20,MN,0,0,0,Manipur
+22-Mar-20,MP,2,0,0,Madhya Pradesh
+22-Mar-20,MZ,0,0,0,Mizoram
+22-Mar-20,NL,0,0,0,Nagaland
+22-Mar-20,OR,0,0,0,Odisha
+22-Mar-20,PB,8,0,0,Punjab
+22-Mar-20,PY,0,0,0,Puducherry
+22-Mar-20,RJ,4,0,0,Rajasthan
+22-Mar-20,SK,0,0,0,Sikkim
+22-Mar-20,TG,6,0,0,Telangana
+22-Mar-20,TN,3,0,0,Tamil Nadu
+22-Mar-20,TR,0,0,0,Tripura
+22-Mar-20,TT,67,3,0,Total
+22-Mar-20,UN,0,0,0,State Unassigned
+22-Mar-20,UP,2,0,0,Uttar Pradesh
+22-Mar-20,UT,0,0,0,Uttarakhand
+22-Mar-20,WB,3,0,0,West Bengal
+22-May-20,AN,0,0,0,Andaman and Nicobar Islands
+22-May-20,AP,62,1,26,Andhra Pradesh
+22-May-20,AR,0,0,0,Arunachal Pradesh
+22-May-20,AS,15,0,0,Assam
+22-May-20,BR,179,2,58,Bihar
+22-May-20,CH,1,0,0,Chandigarh
+22-May-20,CT,44,0,3,Chhattisgarh
+22-May-20,DD,0,0,0,Daman and Diu
+22-May-20,DL,660,14,330,Delhi
+22-May-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+22-May-20,GA,2,0,9,Goa
+22-May-20,GJ,363,29,392,Gujarat
+22-May-20,HP,16,0,0,Himachal Pradesh
+22-May-20,HR,37,2,25,Haryana
+22-May-20,JH,20,0,0,Jharkhand
+22-May-20,JK,40,0,36,Jammu and Kashmir
+22-May-20,KA,138,0,26,Karnataka
+22-May-20,KL,42,1,2,Kerala
+22-May-20,LA,2,0,0,Ladakh
+22-May-20,LD,0,0,0,Lakshadweep
+22-May-20,MH,2940,63,857,Maharashtra
+22-May-20,ML,0,0,0,Meghalaya
+22-May-20,MN,1,0,0,Manipur
+22-May-20,MP,189,1,245,Madhya Pradesh
+22-May-20,MZ,0,0,0,Mizoram
+22-May-20,NL,0,0,0,Nagaland
+22-May-20,OR,86,0,43,Odisha
+22-May-20,PB,1,0,28,Punjab
+22-May-20,PY,3,0,0,Puducherry
+22-May-20,RJ,267,2,195,Rajasthan
+22-May-20,SK,0,0,0,Sikkim
+22-May-20,TG,62,3,7,Telangana
+22-May-20,TN,786,4,846,Tamil Nadu
+22-May-20,TR,0,0,4,Tripura
+22-May-20,TT,6536,142,3280,Total
+22-May-20,UN,217,0,0,State Unassigned
+22-May-20,UP,220,14,120,Uttar Pradesh
+22-May-20,UT,8,0,0,Uttarakhand
+22-May-20,WB,135,6,28,West Bengal
+23-Apr-20,AN,4,0,0,Andaman and Nicobar Islands
+23-Apr-20,AP,80,3,21,Andhra Pradesh
+23-Apr-20,AR,0,0,0,Arunachal Pradesh
+23-Apr-20,AS,1,0,0,Assam
+23-Apr-20,BR,27,0,2,Bihar
+23-Apr-20,CH,0,0,0,Chandigarh
+23-Apr-20,CT,0,0,2,Chhattisgarh
+23-Apr-20,DD,0,0,0,Daman and Diu
+23-Apr-20,DL,128,2,84,Delhi
+23-Apr-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+23-Apr-20,GA,0,0,0,Goa
+23-Apr-20,GJ,217,9,79,Gujarat
+23-Apr-20,HP,1,0,2,Himachal Pradesh
+23-Apr-20,HR,6,0,12,Haryana
+23-Apr-20,JH,7,1,4,Jharkhand
+23-Apr-20,JK,27,0,0,Jammu and Kashmir
+23-Apr-20,KA,18,0,14,Karnataka
+23-Apr-20,KL,10,0,8,Kerala
+23-Apr-20,LA,0,0,2,Ladakh
+23-Apr-20,LD,0,0,0,Lakshadweep
+23-Apr-20,MH,778,14,51,Maharashtra
+23-Apr-20,ML,0,0,0,Meghalaya
+23-Apr-20,MN,0,0,0,Manipur
+23-Apr-20,MP,100,3,51,Madhya Pradesh
+23-Apr-20,MZ,0,0,0,Mizoram
+23-Apr-20,NL,0,0,0,Nagaland
+23-Apr-20,OR,6,0,1,Odisha
+23-Apr-20,PB,5,1,13,Punjab
+23-Apr-20,PY,0,0,0,Puducherry
+23-Apr-20,RJ,76,1,107,Rajasthan
+23-Apr-20,SK,0,0,0,Sikkim
+23-Apr-20,TG,27,1,58,Telangana
+23-Apr-20,TN,54,2,90,Tamil Nadu
+23-Apr-20,TR,0,0,1,Tripura
+23-Apr-20,TT,1667,40,642,Total
+23-Apr-20,UN,0,0,0,State Unassigned
+23-Apr-20,UP,61,3,33,Uttar Pradesh
+23-Apr-20,UT,1,0,1,Uttarakhand
+23-Apr-20,WB,33,0,6,West Bengal
+23-Jul-20,AN,19,0,7,Andaman and Nicobar Islands
+23-Jul-20,AP,7998,61,5428,Andhra Pradesh
+23-Jul-20,AR,42,0,20,Arunachal Pradesh
+23-Jul-20,AS,1047,4,1349,Assam
+23-Jul-20,BR,1625,4,1083,Bihar
+23-Jul-20,CH,20,0,5,Chandigarh
+23-Jul-20,CT,371,5,157,Chhattisgarh
+23-Jul-20,DD,0,0,0,Daman and Diu
+23-Jul-20,DL,1041,26,1415,Delhi
+23-Jul-20,DN,45,0,23,Dadra and Nagar Haveli and Daman and Diu
+23-Jul-20,GA,174,1,114,Goa
+23-Jul-20,GJ,1078,28,718,Gujarat
+23-Jul-20,HP,109,0,31,Himachal Pradesh
+23-Jul-20,HR,789,6,552,Haryana
+23-Jul-20,JH,482,3,206,Jharkhand
+23-Jul-20,JK,718,9,102,Jammu and Kashmir
+23-Jul-20,KA,5030,97,2071,Karnataka
+23-Jul-20,KL,1078,5,432,Kerala
+23-Jul-20,LA,4,0,7,Ladakh
+23-Jul-20,LD,0,0,0,Lakshadweep
+23-Jul-20,MH,9895,298,6484,Maharashtra
+23-Jul-20,ML,20,0,5,Meghalaya
+23-Jul-20,MN,55,0,42,Manipur
+23-Jul-20,MP,632,10,523,Madhya Pradesh
+23-Jul-20,MZ,9,0,4,Mizoram
+23-Jul-20,NL,90,0,44,Nagaland
+23-Jul-20,OR,1264,6,643,Odisha
+23-Jul-20,PB,438,8,100,Punjab
+23-Jul-20,PY,120,3,31,Puducherry
+23-Jul-20,RJ,886,11,451,Rajasthan
+23-Jul-20,SK,22,0,10,Sikkim
+23-Jul-20,TG,1567,9,1661,Telangana
+23-Jul-20,TN,6472,88,5210,Tamil Nadu
+23-Jul-20,TR,206,1,39,Tripura
+23-Jul-20,TT,48443,755,33326,Total
+23-Jul-20,UN,0,0,0,State Unassigned
+23-Jul-20,UP,2516,35,2303,Uttar Pradesh
+23-Jul-20,UT,145,3,50,Uttarakhand
+23-Jul-20,WB,2436,34,2006,West Bengal
+23-Jun-20,AN,2,0,3,Andaman and Nicobar Islands
+23-Jun-20,AP,462,8,157,Andhra Pradesh
+23-Jun-20,AR,10,0,16,Arunachal Pradesh
+23-Jun-20,AS,203,0,197,Assam
+23-Jun-20,BR,157,2,260,Bihar
+23-Jun-20,CH,7,0,0,Chandigarh
+23-Jun-20,CT,83,0,40,Chhattisgarh
+23-Jun-20,DD,0,0,0,Daman and Diu
+23-Jun-20,DL,3947,68,2711,Delhi
+23-Jun-20,DN,9,0,0,Dadra and Nagar Haveli and Daman and Diu
+23-Jun-20,GA,45,1,53,Goa
+23-Jun-20,GJ,549,26,604,Gujarat
+23-Jun-20,HP,48,0,3,Himachal Pradesh
+23-Jun-20,HR,495,9,582,Haryana
+23-Jun-20,JH,53,0,51,Jharkhand
+23-Jun-20,JK,148,2,111,Jammu and Kashmir
+23-Jun-20,KA,322,8,274,Karnataka
+23-Jun-20,KL,141,1,60,Kerala
+23-Jun-20,LA,85,0,12,Ladakh
+23-Jun-20,LD,0,0,0,Lakshadweep
+23-Jun-20,MH,3214,248,1925,Maharashtra
+23-Jun-20,ML,1,0,4,Meghalaya
+23-Jun-20,MN,23,0,8,Manipur
+23-Jun-20,MP,183,4,120,Madhya Pradesh
+23-Jun-20,MZ,0,0,7,Mizoram
+23-Jun-20,NL,50,0,0,Nagaland
+23-Jun-20,OR,167,3,125,Odisha
+23-Jun-20,PB,162,4,222,Punjab
+23-Jun-20,PY,19,1,16,Puducherry
+23-Jun-20,RJ,395,9,303,Rajasthan
+23-Jun-20,SK,1,0,0,Sikkim
+23-Jun-20,TG,879,3,219,Telangana
+23-Jun-20,TN,2516,39,1227,Tamil Nadu
+23-Jun-20,TR,23,0,25,Tripura
+23-Jun-20,TT,15656,468,10462,Total
+23-Jun-20,UN,183,0,0,State Unassigned
+23-Jun-20,UP,571,19,515,Uttar Pradesh
+23-Jun-20,UT,133,2,81,Uttarakhand
+23-Jun-20,WB,370,11,531,West Bengal
+23-Mar-20,AN,0,0,0,Andaman and Nicobar Islands
+23-Mar-20,AP,1,0,0,Andhra Pradesh
+23-Mar-20,AR,0,0,0,Arunachal Pradesh
+23-Mar-20,AS,0,0,0,Assam
+23-Mar-20,BR,1,0,0,Bihar
+23-Mar-20,CH,1,0,0,Chandigarh
+23-Mar-20,CT,0,0,0,Chhattisgarh
+23-Mar-20,DD,0,0,0,Daman and Diu
+23-Mar-20,DL,3,0,0,Delhi
+23-Mar-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+23-Mar-20,GA,0,0,0,Goa
+23-Mar-20,GJ,12,0,0,Gujarat
+23-Mar-20,HP,1,1,0,Himachal Pradesh
+23-Mar-20,HR,7,0,11,Haryana
+23-Mar-20,JH,0,0,0,Jharkhand
+23-Mar-20,JK,0,0,0,Jammu and Kashmir
+23-Mar-20,KA,7,0,1,Karnataka
+23-Mar-20,KL,28,0,0,Kerala
+23-Mar-20,LA,0,0,0,Ladakh
+23-Mar-20,LD,0,0,0,Lakshadweep
+23-Mar-20,MH,23,0,0,Maharashtra
+23-Mar-20,ML,0,0,0,Meghalaya
+23-Mar-20,MN,0,0,0,Manipur
+23-Mar-20,MP,0,0,0,Madhya Pradesh
+23-Mar-20,MZ,0,0,0,Mizoram
+23-Mar-20,NL,0,0,0,Nagaland
+23-Mar-20,OR,0,0,0,Odisha
+23-Mar-20,PB,2,0,0,Punjab
+23-Mar-20,PY,0,0,0,Puducherry
+23-Mar-20,RJ,4,0,0,Rajasthan
+23-Mar-20,SK,0,0,0,Sikkim
+23-Mar-20,TG,6,0,0,Telangana
+23-Mar-20,TN,3,0,0,Tamil Nadu
+23-Mar-20,TR,0,0,0,Tripura
+23-Mar-20,TT,102,2,12,Total
+23-Mar-20,UN,0,0,0,State Unassigned
+23-Mar-20,UP,2,0,0,Uttar Pradesh
+23-Mar-20,UT,1,0,0,Uttarakhand
+23-Mar-20,WB,0,1,0,West Bengal
+23-May-20,AN,0,0,0,Andaman and Nicobar Islands
+23-May-20,AP,47,1,48,Andhra Pradesh
+23-May-20,AR,0,0,0,Arunachal Pradesh
+23-May-20,AS,121,0,2,Assam
+23-May-20,BR,228,0,24,Bihar
+23-May-20,CH,6,0,1,Chandigarh
+23-May-20,CT,42,0,2,Chhattisgarh
+23-May-20,DD,0,0,0,Daman and Diu
+23-May-20,DL,591,23,370,Delhi
+23-May-20,DN,1,0,0,Dadra and Nagar Haveli and Daman and Diu
+23-May-20,GA,1,0,0,Goa
+23-May-20,GJ,396,27,289,Gujarat
+23-May-20,HP,17,0,2,Himachal Pradesh
+23-May-20,HR,64,0,44,Haryana
+23-May-20,JH,27,0,5,Jharkhand
+23-May-20,JK,80,1,54,Jammu and Kashmir
+23-May-20,KA,216,1,11,Karnataka
+23-May-20,KL,62,0,3,Kerala
+23-May-20,LA,3,0,0,Ladakh
+23-May-20,LD,0,0,0,Lakshadweep
+23-May-20,MH,2608,60,821,Maharashtra
+23-May-20,ML,0,0,0,Meghalaya
+23-May-20,MN,3,0,0,Manipur
+23-May-20,MP,201,9,178,Madhya Pradesh
+23-May-20,MZ,0,0,0,Mizoram
+23-May-20,NL,0,0,0,Nagaland
+23-May-20,OR,80,0,61,Odisha
+23-May-20,PB,16,0,23,Punjab
+23-May-20,PY,0,0,0,Puducherry
+23-May-20,RJ,248,7,106,Rajasthan
+23-May-20,SK,1,0,0,Sikkim
+23-May-20,TG,52,1,25,Telangana
+23-May-20,TN,759,5,363,Tamil Nadu
+23-May-20,TR,16,0,0,Tripura
+23-May-20,TT,6663,142,2576,Total
+23-May-20,UN,279,0,0,State Unassigned
+23-May-20,UP,282,3,82,Uttar Pradesh
+23-May-20,UT,91,0,2,Uttarakhand
+23-May-20,WB,127,4,60,West Bengal
+24-Apr-20,AN,7,0,0,Andaman and Nicobar Islands
+24-Apr-20,AP,62,2,4,Andhra Pradesh
+24-Apr-20,AR,0,0,0,Arunachal Pradesh
+24-Apr-20,AS,0,0,0,Assam
+24-Apr-20,BR,53,0,0,Bihar
+24-Apr-20,CH,0,0,1,Chandigarh
+24-Apr-20,CT,0,0,0,Chhattisgarh
+24-Apr-20,DD,0,0,0,Daman and Diu
+24-Apr-20,DL,138,3,49,Delhi
+24-Apr-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+24-Apr-20,GA,0,0,0,Goa
+24-Apr-20,GJ,191,15,7,Gujarat
+24-Apr-20,HP,0,0,0,Himachal Pradesh
+24-Apr-20,HR,5,0,16,Haryana
+24-Apr-20,JH,6,0,0,Jharkhand
+24-Apr-20,JK,20,0,17,Jammu and Kashmir
+24-Apr-20,KA,29,1,7,Karnataka
+24-Apr-20,KL,3,1,15,Kerala
+24-Apr-20,LA,0,0,0,Ladakh
+24-Apr-20,LD,0,0,0,Lakshadweep
+24-Apr-20,MH,390,18,117,Maharashtra
+24-Apr-20,ML,0,0,0,Meghalaya
+24-Apr-20,MN,0,0,0,Manipur
+24-Apr-20,MP,159,9,7,Madhya Pradesh
+24-Apr-20,MZ,0,0,0,Mizoram
+24-Apr-20,NL,0,0,0,Nagaland
+24-Apr-20,OR,5,0,0,Odisha
+24-Apr-20,PB,15,0,4,Punjab
+24-Apr-20,PY,0,0,0,Puducherry
+24-Apr-20,RJ,70,4,42,Rajasthan
+24-Apr-20,SK,0,0,0,Sikkim
+24-Apr-20,TG,13,0,39,Telangana
+24-Apr-20,TN,72,2,114,Tamil Nadu
+24-Apr-20,TR,0,0,0,Tripura
+24-Apr-20,TT,1408,59,484,Total
+24-Apr-20,UN,0,0,0,State Unassigned
+24-Apr-20,UP,111,1,20,Uttar Pradesh
+24-Apr-20,UT,1,0,1,Uttarakhand
+24-Apr-20,WB,58,3,24,West Bengal
+24-Jul-20,AN,19,0,4,Andaman and Nicobar Islands
+24-Jul-20,AP,8147,49,2380,Andhra Pradesh
+24-Jul-20,AR,65,0,58,Arunachal Pradesh
+24-Jul-20,AS,1130,6,1062,Assam
+24-Jul-20,BR,1820,9,1873,Bihar
+24-Jul-20,CH,23,0,4,Chandigarh
+24-Jul-20,CT,449,2,180,Chhattisgarh
+24-Jul-20,DD,0,0,0,Daman and Diu
+24-Jul-20,DL,1025,32,1866,Delhi
+24-Jul-20,DN,44,0,18,Dadra and Nagar Haveli and Daman and Diu
+24-Jul-20,GA,190,0,210,Goa
+24-Jul-20,GJ,1068,26,872,Gujarat
+24-Jul-20,HP,120,1,9,Himachal Pradesh
+24-Jul-20,HR,780,4,704,Haryana
+24-Jul-20,JH,400,9,100,Jharkhand
+24-Jul-20,JK,353,14,508,Jammu and Kashmir
+24-Jul-20,KA,5007,110,2037,Karnataka
+24-Jul-20,KL,885,4,968,Kerala
+24-Jul-20,LA,36,0,10,Ladakh
+24-Jul-20,LD,0,0,0,Lakshadweep
+24-Jul-20,MH,9615,278,5714,Maharashtra
+24-Jul-20,ML,53,1,5,Meghalaya
+24-Jul-20,MN,31,0,31,Manipur
+24-Jul-20,MP,736,11,507,Madhya Pradesh
+24-Jul-20,MZ,6,0,0,Mizoram
+24-Jul-20,NL,65,1,7,Nagaland
+24-Jul-20,OR,1594,8,808,Odisha
+24-Jul-20,PB,477,5,355,Punjab
+24-Jul-20,PY,95,1,83,Puducherry
+24-Jul-20,RJ,958,8,732,Rajasthan
+24-Jul-20,SK,17,0,15,Sikkim
+24-Jul-20,TG,1640,8,1007,Telangana
+24-Jul-20,TN,6785,88,6504,Tamil Nadu
+24-Jul-20,TR,100,1,59,Tripura
+24-Jul-20,TT,48888,763,32514,Total
+24-Jul-20,UN,0,0,0,State Unassigned
+24-Jul-20,UP,2667,50,1909,Uttar Pradesh
+24-Jul-20,UT,272,2,42,Uttarakhand
+24-Jul-20,WB,2216,35,1873,West Bengal
+24-Jun-20,AN,6,0,1,Andaman and Nicobar Islands
+24-Jun-20,AP,497,10,187,Andhra Pradesh
+24-Jun-20,AR,2,1,0,Arunachal Pradesh
+24-Jun-20,AS,226,0,196,Assam
+24-Jun-20,BR,223,1,79,Bihar
+24-Jun-20,CH,2,0,0,Chandigarh
+24-Jun-20,CT,34,0,74,Chhattisgarh
+24-Jun-20,DD,0,0,0,Daman and Diu
+24-Jun-20,DL,3788,64,2124,Delhi
+24-Jun-20,DN,13,0,3,Dadra and Nagar Haveli and Daman and Diu
+24-Jun-20,GA,42,0,84,Goa
+24-Jun-20,GJ,572,25,575,Gujarat
+24-Jun-20,HP,31,0,34,Himachal Pradesh
+24-Jun-20,HR,490,10,427,Haryana
+24-Jun-20,JH,26,1,55,Jharkhand
+24-Jun-20,JK,186,1,176,Jammu and Kashmir
+24-Jun-20,KA,397,14,149,Karnataka
+24-Jun-20,KL,152,0,81,Kerala
+24-Jun-20,LA,0,0,126,Ladakh
+24-Jun-20,LD,0,0,0,Lakshadweep
+24-Jun-20,MH,3889,208,4161,Maharashtra
+24-Jun-20,ML,0,0,0,Meghalaya
+24-Jun-20,MN,49,0,70,Manipur
+24-Jun-20,MP,187,9,138,Madhya Pradesh
+24-Jun-20,MZ,3,0,5,Mizoram
+24-Jun-20,NL,17,0,7,Nagaland
+24-Jun-20,OR,282,0,135,Odisha
+24-Jun-20,PB,230,8,52,Punjab
+24-Jun-20,PY,59,0,11,Puducherry
+24-Jun-20,RJ,382,10,398,Rajasthan
+24-Jun-20,SK,4,0,10,Sikkim
+24-Jun-20,TG,891,5,137,Telangana
+24-Jun-20,TN,2865,33,2424,Tamil Nadu
+24-Jun-20,TR,0,0,97,Tripura
+24-Jun-20,TT,16868,424,13089,Total
+24-Jun-20,UN,126,0,0,State Unassigned
+24-Jun-20,UP,664,8,470,Uttar Pradesh
+24-Jun-20,UT,88,5,119,Uttarakhand
+24-Jun-20,WB,445,11,484,West Bengal
+24-Mar-20,AN,0,0,0,Andaman and Nicobar Islands
+24-Mar-20,AP,1,0,0,Andhra Pradesh
+24-Mar-20,AR,0,0,0,Arunachal Pradesh
+24-Mar-20,AS,0,0,0,Assam
+24-Mar-20,BR,0,0,0,Bihar
+24-Mar-20,CH,0,0,0,Chandigarh
+24-Mar-20,CT,0,0,0,Chhattisgarh
+24-Mar-20,DD,0,0,0,Daman and Diu
+24-Mar-20,DL,0,0,1,Delhi
+24-Mar-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+24-Mar-20,GA,0,0,0,Goa
+24-Mar-20,GJ,4,0,0,Gujarat
+24-Mar-20,HP,0,0,0,Himachal Pradesh
+24-Mar-20,HR,2,0,0,Haryana
+24-Mar-20,JH,0,0,0,Jharkhand
+24-Mar-20,JK,2,0,0,Jammu and Kashmir
+24-Mar-20,KA,8,0,1,Karnataka
+24-Mar-20,KL,14,0,1,Kerala
+24-Mar-20,LA,0,0,0,Ladakh
+24-Mar-20,LD,0,0,0,Lakshadweep
+24-Mar-20,MH,10,0,0,Maharashtra
+24-Mar-20,ML,0,0,0,Meghalaya
+24-Mar-20,MN,1,0,0,Manipur
+24-Mar-20,MP,1,0,0,Madhya Pradesh
+24-Mar-20,MZ,0,0,0,Mizoram
+24-Mar-20,NL,0,0,0,Nagaland
+24-Mar-20,OR,0,0,0,Odisha
+24-Mar-20,PB,6,0,0,Punjab
+24-Mar-20,PY,0,0,0,Puducherry
+24-Mar-20,RJ,0,0,0,Rajasthan
+24-Mar-20,SK,0,0,0,Sikkim
+24-Mar-20,TG,4,0,0,Telangana
+24-Mar-20,TN,6,1,0,Tamil Nadu
+24-Mar-20,TR,0,0,0,Tripura
+24-Mar-20,TT,64,1,5,Total
+24-Mar-20,UN,0,0,0,State Unassigned
+24-Mar-20,UP,3,0,2,Uttar Pradesh
+24-Mar-20,UT,0,0,0,Uttarakhand
+24-Mar-20,WB,2,0,0,West Bengal
+24-May-20,AN,0,0,0,Andaman and Nicobar Islands
+24-May-20,AP,66,0,62,Andhra Pradesh
+24-May-20,AR,1,0,0,Arunachal Pradesh
+24-May-20,AS,46,0,1,Assam
+24-May-20,BR,180,0,49,Bihar
+24-May-20,CH,37,1,0,Chandigarh
+24-May-20,CT,38,0,0,Chhattisgarh
+24-May-20,DD,0,0,0,Daman and Diu
+24-May-20,DL,508,30,273,Delhi
+24-May-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+24-May-20,GA,11,0,0,Goa
+24-May-20,GJ,394,29,243,Gujarat
+24-May-20,HP,18,0,2,Himachal Pradesh
+24-May-20,HR,53,0,15,Haryana
+24-May-20,JH,20,1,7,Jharkhand
+24-May-20,JK,52,0,35,Jammu and Kashmir
+24-May-20,KA,130,0,46,Karnataka
+24-May-20,KL,53,1,5,Kerala
+24-May-20,LA,3,0,0,Ladakh
+24-May-20,LD,0,0,0,Lakshadweep
+24-May-20,MH,3041,58,1196,Maharashtra
+24-May-20,ML,0,0,0,Meghalaya
+24-May-20,MN,3,0,2,Manipur
+24-May-20,MP,294,9,141,Madhya Pradesh
+24-May-20,MZ,0,0,0,Mizoram
+24-May-20,NL,0,0,0,Nagaland
+24-May-20,OR,67,0,53,Odisha
+24-May-20,PB,15,1,28,Punjab
+24-May-20,PY,15,0,2,Puducherry
+24-May-20,RJ,286,3,62,Rajasthan
+24-May-20,SK,0,0,0,Sikkim
+24-May-20,TG,41,4,24,Telangana
+24-May-20,TN,765,8,833,Tamil Nadu
+24-May-20,TR,3,0,13,Tripura
+24-May-20,TT,7111,156,3285,Total
+24-May-20,UN,439,0,0,State Unassigned
+24-May-20,UP,251,6,132,Uttar Pradesh
+24-May-20,UT,73,2,3,Uttarakhand
+24-May-20,WB,208,3,58,West Bengal
+25-Apr-20,AN,4,0,0,Andaman and Nicobar Islands
+25-Apr-20,AP,61,2,26,Andhra Pradesh
+25-Apr-20,AR,0,0,0,Arunachal Pradesh
+25-Apr-20,AS,0,0,0,Assam
+25-Apr-20,BR,28,0,1,Bihar
+25-Apr-20,CH,1,0,0,Chandigarh
+25-Apr-20,CT,1,0,2,Chhattisgarh
+25-Apr-20,DD,0,0,0,Daman and Diu
+25-Apr-20,DL,111,1,12,Delhi
+25-Apr-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+25-Apr-20,GA,0,0,0,Goa
+25-Apr-20,GJ,256,6,17,Gujarat
+25-Apr-20,HP,0,0,4,Himachal Pradesh
+25-Apr-20,HR,12,0,5,Haryana
+25-Apr-20,JH,8,0,0,Jharkhand
+25-Apr-20,JK,40,1,3,Jammu and Kashmir
+25-Apr-20,KA,26,0,6,Karnataka
+25-Apr-20,KL,7,0,7,Kerala
+25-Apr-20,LA,2,0,0,Ladakh
+25-Apr-20,LD,0,0,0,Lakshadweep
+25-Apr-20,MH,811,22,119,Maharashtra
+25-Apr-20,ML,0,0,0,Meghalaya
+25-Apr-20,MN,0,0,0,Manipur
+25-Apr-20,MP,99,7,71,Madhya Pradesh
+25-Apr-20,MZ,0,0,0,Mizoram
+25-Apr-20,NL,0,0,0,Nagaland
+25-Apr-20,OR,6,0,1,Odisha
+25-Apr-20,PB,10,0,2,Punjab
+25-Apr-20,PY,1,0,0,Puducherry
+25-Apr-20,RJ,49,2,20,Rajasthan
+25-Apr-20,SK,0,0,0,Sikkim
+25-Apr-20,TG,7,0,16,Telangana
+25-Apr-20,TN,66,1,94,Tamil Nadu
+25-Apr-20,TR,0,0,0,Tripura
+25-Apr-20,TT,1835,44,442,Total
+25-Apr-20,UN,0,0,0,State Unassigned
+25-Apr-20,UP,172,2,35,Uttar Pradesh
+25-Apr-20,UT,0,0,1,Uttarakhand
+25-Apr-20,WB,57,0,0,West Bengal
+25-Jul-20,AN,31,0,2,Andaman and Nicobar Islands
+25-Jul-20,AP,7813,52,3320,Andhra Pradesh
+25-Jul-20,AR,70,0,36,Arunachal Pradesh
+25-Jul-20,AS,1165,1,1294,Assam
+25-Jul-20,BR,2803,11,1688,Bihar
+25-Jul-20,CH,29,0,20,Chandigarh
+25-Jul-20,CT,363,3,116,Chhattisgarh
+25-Jul-20,DD,0,0,0,Daman and Diu
+25-Jul-20,DL,1142,29,2137,Delhi
+25-Jul-20,DN,37,0,13,Dadra and Nagar Haveli and Daman and Diu
+25-Jul-20,GA,146,4,182,Goa
+25-Jul-20,GJ,1081,22,782,Gujarat
+25-Jul-20,HP,95,0,28,Himachal Pradesh
+25-Jul-20,HR,783,7,701,Haryana
+25-Jul-20,JH,277,7,167,Jharkhand
+25-Jul-20,JK,523,9,300,Jammu and Kashmir
+25-Jul-20,KA,5072,72,2403,Karnataka
+25-Jul-20,KL,1103,5,1049,Kerala
+25-Jul-20,LA,30,1,22,Ladakh
+25-Jul-20,LD,0,0,0,Lakshadweep
+25-Jul-20,MH,9251,257,7227,Maharashtra
+25-Jul-20,ML,59,0,7,Meghalaya
+25-Jul-20,MN,30,0,29,Manipur
+25-Jul-20,MP,716,8,622,Madhya Pradesh
+25-Jul-20,MZ,29,0,0,Mizoram
+25-Jul-20,NL,50,3,4,Nagaland
+25-Jul-20,OR,1320,10,728,Odisha
+25-Jul-20,PB,468,9,201,Punjab
+25-Jul-20,PY,139,3,78,Puducherry
+25-Jul-20,RJ,1120,11,759,Rajasthan
+25-Jul-20,SK,22,0,5,Sikkim
+25-Jul-20,TG,1593,8,998,Telangana
+25-Jul-20,TN,6988,89,7758,Tamil Nadu
+25-Jul-20,TR,105,0,79,Tripura
+25-Jul-20,TT,50072,703,37125,Total
+25-Jul-20,UN,0,0,0,State Unassigned
+25-Jul-20,UP,2971,39,2191,Uttar Pradesh
+25-Jul-20,UT,244,1,54,Uttarakhand
+25-Jul-20,WB,2404,42,2125,West Bengal
+25-Jun-20,AN,2,0,0,Andaman and Nicobar Islands
+25-Jun-20,AP,553,7,209,Andhra Pradesh
+25-Jun-20,AR,12,0,4,Arunachal Pradesh
+25-Jun-20,AS,364,0,75,Assam
+25-Jun-20,BR,215,1,374,Bihar
+25-Jun-20,CH,3,0,7,Chandigarh
+25-Jun-20,CT,37,0,128,Chhattisgarh
+25-Jun-20,DD,0,0,0,Daman and Diu
+25-Jun-20,DL,3390,64,3328,Delhi
+25-Jun-20,DN,20,0,8,Dadra and Nagar Haveli and Daman and Diu
+25-Jun-20,GA,44,0,46,Goa
+25-Jun-20,GJ,577,18,410,Gujarat
+25-Jun-20,HP,33,1,8,Himachal Pradesh
+25-Jun-20,HR,453,10,455,Haryana
+25-Jun-20,JH,44,0,30,Jharkhand
+25-Jun-20,JK,127,2,149,Jammu and Kashmir
+25-Jun-20,KA,442,6,519,Karnataka
+25-Jun-20,KL,123,0,53,Kerala
+25-Jun-20,LA,9,0,84,Ladakh
+25-Jun-20,LD,0,0,0,Lakshadweep
+25-Jun-20,MH,4842,192,3661,Maharashtra
+25-Jun-20,ML,0,0,1,Meghalaya
+25-Jun-20,MN,86,0,26,Manipur
+25-Jun-20,MP,147,8,146,Madhya Pradesh
+25-Jun-20,MZ,0,0,6,Mizoram
+25-Jun-20,NL,8,0,12,Nagaland
+25-Jun-20,OR,210,0,168,Odisha
+25-Jun-20,PB,142,7,93,Punjab
+25-Jun-20,PY,41,0,11,Puducherry
+25-Jun-20,RJ,287,4,229,Rajasthan
+25-Jun-20,SK,2,0,0,Sikkim
+25-Jun-20,TG,920,5,327,Telangana
+25-Jun-20,TN,3509,45,2236,Tamil Nadu
+25-Jun-20,TR,32,0,122,Tripura
+25-Jun-20,TT,18205,401,13983,Total
+25-Jun-20,UN,352,0,0,State Unassigned
+25-Jun-20,UP,636,15,533,Uttar Pradesh
+25-Jun-20,UT,68,1,37,Uttarakhand
+25-Jun-20,WB,475,15,488,West Bengal
+25-Mar-20,AN,0,0,0,Andaman and Nicobar Islands
+25-Mar-20,AP,2,0,1,Andhra Pradesh
+25-Mar-20,AR,0,0,0,Arunachal Pradesh
+25-Mar-20,AS,0,0,0,Assam
+25-Mar-20,BR,1,0,0,Bihar
+25-Mar-20,CH,0,0,0,Chandigarh
+25-Mar-20,CT,2,0,0,Chhattisgarh
+25-Mar-20,DD,0,0,0,Daman and Diu
+25-Mar-20,DL,5,0,0,Delhi
+25-Mar-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+25-Mar-20,GA,3,0,0,Goa
+25-Mar-20,GJ,4,0,0,Gujarat
+25-Mar-20,HP,0,0,0,Himachal Pradesh
+25-Mar-20,HR,1,0,0,Haryana
+25-Mar-20,JH,0,0,0,Jharkhand
+25-Mar-20,JK,5,0,1,Jammu and Kashmir
+25-Mar-20,KA,10,0,0,Karnataka
+25-Mar-20,KL,9,0,0,Kerala
+25-Mar-20,LA,0,0,0,Ladakh
+25-Mar-20,LD,0,0,0,Lakshadweep
+25-Mar-20,MH,15,0,1,Maharashtra
+25-Mar-20,ML,0,0,0,Meghalaya
+25-Mar-20,MN,0,0,0,Manipur
+25-Mar-20,MP,8,1,0,Madhya Pradesh
+25-Mar-20,MZ,1,0,0,Mizoram
+25-Mar-20,NL,0,0,0,Nagaland
+25-Mar-20,OR,0,0,0,Odisha
+25-Mar-20,PB,2,0,0,Punjab
+25-Mar-20,PY,0,0,0,Puducherry
+25-Mar-20,RJ,6,0,0,Rajasthan
+25-Mar-20,SK,0,0,0,Sikkim
+25-Mar-20,TG,4,0,0,Telangana
+25-Mar-20,TN,8,0,0,Tamil Nadu
+25-Mar-20,TR,0,0,0,Tripura
+25-Mar-20,TT,90,1,3,Total
+25-Mar-20,UN,0,0,0,State Unassigned
+25-Mar-20,UP,3,0,0,Uttar Pradesh
+25-Mar-20,UT,1,0,0,Uttarakhand
+25-Mar-20,WB,0,0,0,West Bengal
+25-May-20,AN,0,0,0,Andaman and Nicobar Islands
+25-May-20,AP,106,0,51,Andhra Pradesh
+25-May-20,AR,0,0,0,Arunachal Pradesh
+25-May-20,AS,156,0,5,Assam
+25-May-20,BR,163,2,31,Bihar
+25-May-20,CH,4,0,8,Chandigarh
+25-May-20,CT,40,0,3,Chhattisgarh
+25-May-20,DD,0,0,0,Daman and Diu
+25-May-20,DL,635,15,231,Delhi
+25-May-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+25-May-20,GA,1,0,3,Goa
+25-May-20,GJ,405,30,224,Gujarat
+25-May-20,HP,20,0,4,Himachal Pradesh
+25-May-20,HR,29,0,37,Haryana
+25-May-20,JH,35,0,0,Jharkhand
+25-May-20,JK,47,2,0,Jammu and Kashmir
+25-May-20,KA,93,2,51,Karnataka
+25-May-20,KL,49,0,12,Kerala
+25-May-20,LA,1,0,0,Ladakh
+25-May-20,LD,0,0,0,Lakshadweep
+25-May-20,MH,2436,60,1186,Maharashtra
+25-May-20,ML,1,0,0,Meghalaya
+25-May-20,MN,4,0,0,Manipur
+25-May-20,MP,194,10,163,Madhya Pradesh
+25-May-20,MZ,0,0,0,Mizoram
+25-May-20,NL,3,0,0,Nagaland
+25-May-20,OR,102,0,99,Odisha
+25-May-20,PB,21,0,15,Punjab
+25-May-20,PY,8,0,5,Puducherry
+25-May-20,RJ,272,4,208,Rajasthan
+25-May-20,SK,0,0,0,Sikkim
+25-May-20,TG,66,3,72,Telangana
+25-May-20,TN,805,7,407,Tamil Nadu
+25-May-20,TR,4,0,0,Tripura
+25-May-20,TT,6414,150,3012,Total
+25-May-20,UN,304,0,0,State Unassigned
+25-May-20,UP,229,8,122,Uttar Pradesh
+25-May-20,UT,32,1,0,Uttarakhand
+25-May-20,WB,149,6,75,West Bengal
+26-Apr-20,AN,0,0,0,Andaman and Nicobar Islands
+26-Apr-20,AP,81,0,60,Andhra Pradesh
+26-Apr-20,AR,0,0,0,Arunachal Pradesh
+26-Apr-20,AS,0,0,8,Assam
+26-Apr-20,BR,26,0,11,Bihar
+26-Apr-20,CH,8,0,2,Chandigarh
+26-Apr-20,CT,0,0,0,Chhattisgarh
+26-Apr-20,DD,0,0,0,Daman and Diu
+26-Apr-20,DL,293,0,8,Delhi
+26-Apr-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+26-Apr-20,GA,0,0,0,Goa
+26-Apr-20,GJ,230,18,31,Gujarat
+26-Apr-20,HP,0,0,0,Himachal Pradesh
+26-Apr-20,HR,9,0,8,Haryana
+26-Apr-20,JH,15,0,5,Jharkhand
+26-Apr-20,JK,29,0,25,Jammu and Kashmir
+26-Apr-20,KA,3,1,24,Karnataka
+26-Apr-20,KL,11,0,4,Kerala
+26-Apr-20,LA,0,0,0,Ladakh
+26-Apr-20,LD,0,0,0,Lakshadweep
+26-Apr-20,MH,440,19,112,Maharashtra
+26-Apr-20,ML,0,0,0,Meghalaya
+26-Apr-20,MN,0,0,0,Manipur
+26-Apr-20,MP,145,4,21,Madhya Pradesh
+26-Apr-20,MZ,0,0,0,Mizoram
+26-Apr-20,NL,0,0,0,Nagaland
+26-Apr-20,OR,3,0,1,Odisha
+26-Apr-20,PB,14,1,12,Punjab
+26-Apr-20,PY,0,0,0,Puducherry
+26-Apr-20,RJ,102,7,116,Rajasthan
+26-Apr-20,SK,0,0,0,Sikkim
+26-Apr-20,TG,11,0,9,Telangana
+26-Apr-20,TN,64,1,60,Tamil Nadu
+26-Apr-20,TR,0,0,0,Tripura
+26-Apr-20,TT,1607,56,585,Total
+26-Apr-20,UN,0,0,0,State Unassigned
+26-Apr-20,UP,80,3,66,Uttar Pradesh
+26-Apr-20,UT,3,0,0,Uttarakhand
+26-Apr-20,WB,40,2,2,West Bengal
+26-Jul-20,AN,28,0,4,Andaman and Nicobar Islands
+26-Jul-20,AP,7627,56,3046,Andhra Pradesh
+26-Jul-20,AR,32,0,77,Arunachal Pradesh
+26-Jul-20,AS,1142,2,985,Assam
+26-Jul-20,BR,2605,17,1788,Bihar
+26-Jul-20,CH,35,0,17,Chandigarh
+26-Jul-20,CT,431,4,261,Chhattisgarh
+26-Jul-20,DD,0,0,0,Daman and Diu
+26-Jul-20,DL,1075,21,1807,Delhi
+26-Jul-20,DN,49,0,21,Dadra and Nagar Haveli and Daman and Diu
+26-Jul-20,GA,175,2,230,Goa
+26-Jul-20,GJ,1110,21,753,Gujarat
+26-Jul-20,HP,127,1,25,Himachal Pradesh
+26-Jul-20,HR,794,3,730,Haryana
+26-Jul-20,JH,508,0,183,Jharkhand
+26-Jul-20,JK,615,7,411,Jammu and Kashmir
+26-Jul-20,KA,5199,82,2088,Karnataka
+26-Jul-20,KL,927,2,689,Kerala
+26-Jul-20,LA,9,1,6,Ladakh
+26-Jul-20,LD,0,0,0,Lakshadweep
+26-Jul-20,MH,9431,267,6044,Maharashtra
+26-Jul-20,ML,56,0,41,Meghalaya
+26-Jul-20,MN,59,0,1,Manipur
+26-Jul-20,MP,874,12,644,Madhya Pradesh
+26-Jul-20,MZ,0,0,10,Mizoram
+26-Jul-20,NL,50,0,8,Nagaland
+26-Jul-20,OR,1376,11,864,Odisha
+26-Jul-20,PB,534,15,513,Punjab
+26-Jul-20,PY,133,2,84,Puducherry
+26-Jul-20,RJ,1132,11,648,Rajasthan
+26-Jul-20,SK,46,1,5,Sikkim
+26-Jul-20,TG,0,0,0,Telangana
+26-Jul-20,TN,6986,85,5471,Tamil Nadu
+26-Jul-20,TR,37,2,152,Tripura
+26-Jul-20,TT,48932,704,31512,Total
+26-Jul-20,UN,0,0,0,State Unassigned
+26-Jul-20,UP,3246,39,1738,Uttar Pradesh
+26-Jul-20,UT,143,0,71,Uttarakhand
+26-Jul-20,WB,2341,40,2097,West Bengal
+26-Jun-20,AN,14,0,2,Andaman and Nicobar Islands
+26-Jun-20,AP,605,10,208,Andhra Pradesh
+26-Jun-20,AR,2,0,7,Arunachal Pradesh
+26-Jun-20,AS,273,0,214,Assam
+26-Jun-20,BR,190,0,189,Bihar
+26-Jun-20,CH,2,0,6,Chandigarh
+26-Jun-20,CT,89,1,156,Chhattisgarh
+26-Jun-20,DD,0,0,0,Daman and Diu
+26-Jun-20,DL,3460,63,2326,Delhi
+26-Jun-20,DN,15,0,12,Dadra and Nagar Haveli and Daman and Diu
+26-Jun-20,GA,44,0,35,Goa
+26-Jun-20,GJ,580,18,532,Gujarat
+26-Jun-20,HP,25,0,20,Himachal Pradesh
+26-Jun-20,HR,421,13,636,Haryana
+26-Jun-20,JH,31,0,42,Jharkhand
+26-Jun-20,JK,213,1,113,Jammu and Kashmir
+26-Jun-20,KA,445,10,246,Karnataka
+26-Jun-20,KL,150,0,65,Kerala
+26-Jun-20,LA,5,0,109,Ladakh
+26-Jun-20,LD,0,0,0,Lakshadweep
+26-Jun-20,MH,5024,175,2362,Maharashtra
+26-Jun-20,ML,2,0,0,Meghalaya
+26-Jun-20,MN,19,0,39,Manipur
+26-Jun-20,MP,203,4,185,Madhya Pradesh
+26-Jun-20,MZ,2,0,17,Mizoram
+26-Jun-20,NL,16,0,2,Nagaland
+26-Jun-20,OR,218,0,131,Odisha
+26-Jun-20,PB,188,2,9,Punjab
+26-Jun-20,PY,32,0,16,Puducherry
+26-Jun-20,RJ,364,1,222,Rajasthan
+26-Jun-20,SK,2,0,0,Sikkim
+26-Jun-20,TG,985,7,78,Telangana
+26-Jun-20,TN,3645,46,1358,Tamil Nadu
+26-Jun-20,TR,35,0,36,Tripura
+26-Jun-20,TT,18255,381,10246,Total
+26-Jun-20,UN,-370,0,0,State Unassigned
+26-Jun-20,UP,750,19,464,Uttar Pradesh
+26-Jun-20,UT,34,1,64,Uttarakhand
+26-Jun-20,WB,542,10,345,West Bengal
+26-Mar-20,AN,1,0,0,Andaman and Nicobar Islands
+26-Mar-20,AP,1,0,0,Andhra Pradesh
+26-Mar-20,AR,0,0,0,Arunachal Pradesh
+26-Mar-20,AS,0,0,0,Assam
+26-Mar-20,BR,3,0,0,Bihar
+26-Mar-20,CH,0,0,0,Chandigarh
+26-Mar-20,CT,3,0,0,Chhattisgarh
+26-Mar-20,DD,0,0,0,Daman and Diu
+26-Mar-20,DL,1,0,0,Delhi
+26-Mar-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+26-Mar-20,GA,0,0,0,Goa
+26-Mar-20,GJ,5,2,0,Gujarat
+26-Mar-20,HP,0,0,0,Himachal Pradesh
+26-Mar-20,HR,1,0,0,Haryana
+26-Mar-20,JH,0,0,0,Jharkhand
+26-Mar-20,JK,3,1,0,Jammu and Kashmir
+26-Mar-20,KA,4,1,0,Karnataka
+26-Mar-20,KL,19,0,7,Kerala
+26-Mar-20,LA,0,0,0,Ladakh
+26-Mar-20,LD,0,0,0,Lakshadweep
+26-Mar-20,MH,3,1,0,Maharashtra
+26-Mar-20,ML,0,0,0,Meghalaya
+26-Mar-20,MN,0,0,0,Manipur
+26-Mar-20,MP,5,0,0,Madhya Pradesh
+26-Mar-20,MZ,0,0,0,Mizoram
+26-Mar-20,NL,0,0,0,Nagaland
+26-Mar-20,OR,1,0,0,Odisha
+26-Mar-20,PB,2,0,0,Punjab
+26-Mar-20,PY,0,0,0,Puducherry
+26-Mar-20,RJ,2,0,0,Rajasthan
+26-Mar-20,SK,0,0,0,Sikkim
+26-Mar-20,TG,3,0,0,Telangana
+26-Mar-20,TN,3,0,0,Tamil Nadu
+26-Mar-20,TR,0,0,0,Tripura
+26-Mar-20,TT,65,5,7,Total
+26-Mar-20,UN,0,0,0,State Unassigned
+26-Mar-20,UP,4,0,0,Uttar Pradesh
+26-Mar-20,UT,0,0,0,Uttarakhand
+26-Mar-20,WB,1,0,0,West Bengal
+26-May-20,AN,0,0,0,Andaman and Nicobar Islands
+26-May-20,AP,97,1,125,Andhra Pradesh
+26-May-20,AR,0,0,0,Arunachal Pradesh
+26-May-20,AS,134,0,0,Assam
+26-May-20,BR,231,1,67,Bihar
+26-May-20,CH,12,0,0,Chandigarh
+26-May-20,CT,68,0,12,Chhattisgarh
+26-May-20,DD,0,0,0,Daman and Diu
+26-May-20,DL,412,12,183,Delhi
+26-May-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+26-May-20,GA,0,0,9,Goa
+26-May-20,GJ,361,27,501,Gujarat
+26-May-20,HP,24,0,0,Himachal Pradesh
+26-May-20,HR,92,0,22,Haryana
+26-May-20,JH,21,0,5,Jharkhand
+26-May-20,JK,91,1,24,Jammu and Kashmir
+26-May-20,KA,101,0,59,Karnataka
+26-May-20,KL,67,1,10,Kerala
+26-May-20,LA,0,0,0,Ladakh
+26-May-20,LD,0,0,0,Lakshadweep
+26-May-20,MH,2091,97,1168,Maharashtra
+26-May-20,ML,5,0,0,Meghalaya
+26-May-20,MN,3,0,0,Manipur
+26-May-20,MP,165,5,118,Madhya Pradesh
+26-May-20,MZ,0,0,0,Mizoram
+26-May-20,NL,1,0,0,Nagaland
+26-May-20,OR,79,0,84,Odisha
+26-May-20,PB,25,0,5,Punjab
+26-May-20,PY,0,0,0,Puducherry
+26-May-20,RJ,236,3,220,Rajasthan
+26-May-20,SK,0,0,0,Sikkim
+26-May-20,TG,112,1,120,Telangana
+26-May-20,TN,646,11,611,Tamil Nadu
+26-May-20,TR,34,0,0,Tripura
+26-May-20,TT,5907,173,3585,Total
+26-May-20,UN,328,0,0,State Unassigned
+26-May-20,UP,227,8,164,Uttar Pradesh
+26-May-20,UT,51,0,6,Uttarakhand
+26-May-20,WB,193,5,72,West Bengal
+27-Apr-20,AN,0,0,0,Andaman and Nicobar Islands
+27-Apr-20,AP,80,0,4,Andhra Pradesh
+27-Apr-20,AR,0,0,0,Arunachal Pradesh
+27-Apr-20,AS,0,0,0,Assam
+27-Apr-20,BR,69,0,0,Bihar
+27-Apr-20,CH,9,0,0,Chandigarh
+27-Apr-20,CT,0,0,0,Chhattisgarh
+27-Apr-20,DD,0,0,0,Daman and Diu
+27-Apr-20,DL,190,0,0,Delhi
+27-Apr-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+27-Apr-20,GA,0,0,0,Goa
+27-Apr-20,GJ,247,11,81,Gujarat
+27-Apr-20,HP,0,0,3,Himachal Pradesh
+27-Apr-20,HR,5,0,14,Haryana
+27-Apr-20,JH,21,0,4,Jharkhand
+27-Apr-20,JK,23,1,27,Jammu and Kashmir
+27-Apr-20,KA,9,1,11,Karnataka
+27-Apr-20,KL,13,0,13,Kerala
+27-Apr-20,LA,0,0,0,Ladakh
+27-Apr-20,LD,0,0,0,Lakshadweep
+27-Apr-20,MH,522,27,94,Maharashtra
+27-Apr-20,ML,0,0,0,Meghalaya
+27-Apr-20,MN,0,0,0,Manipur
+27-Apr-20,MP,75,7,55,Madhya Pradesh
+27-Apr-20,MZ,0,0,0,Mizoram
+27-Apr-20,NL,0,0,0,Nagaland
+27-Apr-20,OR,15,0,2,Odisha
+27-Apr-20,PB,8,1,14,Punjab
+27-Apr-20,PY,0,0,1,Puducherry
+27-Apr-20,RJ,77,9,115,Rajasthan
+27-Apr-20,SK,0,0,0,Sikkim
+27-Apr-20,TG,2,0,16,Telangana
+27-Apr-20,TN,52,0,54,Tamil Nadu
+27-Apr-20,TR,0,0,0,Tripura
+27-Apr-20,TT,1568,58,580,Total
+27-Apr-20,UN,0,0,0,State Unassigned
+27-Apr-20,UP,113,1,72,Uttar Pradesh
+27-Apr-20,UT,0,0,0,Uttarakhand
+27-Apr-20,WB,38,0,0,West Bengal
+27-Jul-20,AN,20,1,12,Andaman and Nicobar Islands
+27-Jul-20,AP,6051,49,3257,Andhra Pradesh
+27-Jul-20,AR,81,0,69,Arunachal Pradesh
+27-Jul-20,AS,1348,7,1362,Assam
+27-Jul-20,BR,2192,6,1536,Bihar
+27-Jul-20,CH,23,1,3,Chandigarh
+27-Jul-20,CT,367,2,228,Chhattisgarh
+27-Jul-20,DD,0,0,0,Daman and Diu
+27-Jul-20,DL,613,26,1497,Delhi
+27-Jul-20,DN,36,0,32,Dadra and Nagar Haveli and Daman and Diu
+27-Jul-20,GA,258,1,133,Goa
+27-Jul-20,GJ,1052,22,1015,Gujarat
+27-Jul-20,HP,94,0,18,Himachal Pradesh
+27-Jul-20,HR,795,5,662,Haryana
+27-Jul-20,JH,454,7,101,Jharkhand
+27-Jul-20,JK,470,9,474,Jammu and Kashmir
+27-Jul-20,KA,5324,75,1847,Karnataka
+27-Jul-20,KL,702,2,745,Kerala
+27-Jul-20,LA,21,0,3,Ladakh
+27-Jul-20,LD,0,0,0,Lakshadweep
+27-Jul-20,MH,7924,227,8706,Maharashtra
+27-Jul-20,ML,36,0,51,Meghalaya
+27-Jul-20,MN,51,0,38,Manipur
+27-Jul-20,MP,789,9,659,Madhya Pradesh
+27-Jul-20,MZ,0,0,0,Mizoram
+27-Jul-20,NL,46,1,20,Nagaland
+27-Jul-20,OR,1503,7,581,Odisha
+27-Jul-20,PB,551,12,254,Punjab
+27-Jul-20,PY,85,3,75,Puducherry
+27-Jul-20,RJ,1134,9,880,Rajasthan
+27-Jul-20,SK,10,0,27,Sikkim
+27-Jul-20,TG,1473,8,774,Telangana
+27-Jul-20,TN,6993,77,5723,Tamil Nadu
+27-Jul-20,TR,147,4,105,Tripura
+27-Jul-20,TT,46484,642,34354,Total
+27-Jul-20,UN,0,0,0,State Unassigned
+27-Jul-20,UP,3505,30,1192,Uttar Pradesh
+27-Jul-20,UT,224,3,109,Uttarakhand
+27-Jul-20,WB,2112,39,2166,West Bengal
+27-Jun-20,AN,0,0,0,Andaman and Nicobar Islands
+27-Jun-20,AP,796,11,284,Andhra Pradesh
+27-Jun-20,AR,3,0,5,Arunachal Pradesh
+27-Jun-20,AS,246,1,567,Assam
+27-Jun-20,BR,302,2,261,Bihar
+27-Jun-20,CH,3,0,0,Chandigarh
+27-Jun-20,CT,65,0,52,Chhattisgarh
+27-Jun-20,DD,0,0,0,Daman and Diu
+27-Jun-20,DL,2948,66,2210,Delhi
+27-Jun-20,DN,15,0,6,Dadra and Nagar Haveli and Daman and Diu
+27-Jun-20,GA,89,0,50,Goa
+27-Jun-20,GJ,615,18,379,Gujarat
+27-Jun-20,HP,30,0,7,Himachal Pradesh
+27-Jun-20,HR,543,7,456,Haryana
+27-Jun-20,JH,45,0,77,Jharkhand
+27-Jun-20,JK,204,2,145,Jammu and Kashmir
+27-Jun-20,KA,918,11,371,Karnataka
+27-Jun-20,KL,195,0,102,Kerala
+27-Jun-20,LA,14,0,87,Ladakh
+27-Jun-20,LD,0,0,0,Lakshadweep
+27-Jun-20,MH,6368,167,4430,Maharashtra
+27-Jun-20,ML,0,0,0,Meghalaya
+27-Jun-20,MN,17,0,39,Manipur
+27-Jun-20,MP,167,4,167,Madhya Pradesh
+27-Jun-20,MZ,3,0,8,Mizoram
+27-Jun-20,NL,16,0,2,Nagaland
+27-Jun-20,OR,170,1,184,Odisha
+27-Jun-20,PB,99,6,119,Punjab
+27-Jun-20,PY,85,1,18,Puducherry
+27-Jun-20,RJ,284,11,305,Rajasthan
+27-Jun-20,SK,0,0,10,Sikkim
+27-Jun-20,TG,1087,6,162,Telangana
+27-Jun-20,TN,3713,68,2737,Tamil Nadu
+27-Jun-20,TR,9,0,16,Tripura
+27-Jun-20,TT,20142,414,14229,Total
+27-Jun-20,UN,-100,0,0,State Unassigned
+27-Jun-20,UP,606,19,632,Uttar Pradesh
+27-Jun-20,UT,66,0,87,Uttarakhand
+27-Jun-20,WB,521,13,254,West Bengal
+27-Mar-20,AN,5,0,0,Andaman and Nicobar Islands
+27-Mar-20,AP,2,0,0,Andhra Pradesh
+27-Mar-20,AR,0,0,0,Arunachal Pradesh
+27-Mar-20,AS,0,0,0,Assam
+27-Mar-20,BR,2,0,0,Bihar
+27-Mar-20,CH,1,0,0,Chandigarh
+27-Mar-20,CT,0,0,0,Chhattisgarh
+27-Mar-20,DD,0,0,0,Daman and Diu
+27-Mar-20,DL,4,0,0,Delhi
+27-Mar-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+27-Mar-20,GA,0,0,0,Goa
+27-Mar-20,GJ,4,0,0,Gujarat
+27-Mar-20,HP,0,0,1,Himachal Pradesh
+27-Mar-20,HR,1,0,0,Haryana
+27-Mar-20,JH,0,0,0,Jharkhand
+27-Mar-20,JK,6,0,0,Jammu and Kashmir
+27-Mar-20,KA,9,1,2,Karnataka
+27-Mar-20,KL,39,0,0,Kerala
+27-Mar-20,LA,0,0,3,Ladakh
+27-Mar-20,LD,0,0,0,Lakshadweep
+27-Mar-20,MH,31,1,18,Maharashtra
+27-Mar-20,ML,0,0,0,Meghalaya
+27-Mar-20,MN,0,0,0,Manipur
+27-Mar-20,MP,9,1,0,Madhya Pradesh
+27-Mar-20,MZ,0,0,0,Mizoram
+27-Mar-20,NL,0,0,0,Nagaland
+27-Mar-20,OR,0,0,0,Odisha
+27-Mar-20,PB,5,0,1,Punjab
+27-Mar-20,PY,0,0,0,Puducherry
+27-Mar-20,RJ,10,0,0,Rajasthan
+27-Mar-20,SK,0,0,0,Sikkim
+27-Mar-20,TG,15,0,0,Telangana
+27-Mar-20,TN,9,0,1,Tamil Nadu
+27-Mar-20,TR,0,0,0,Tripura
+27-Mar-20,TT,164,3,26,Total
+27-Mar-20,UN,0,0,0,State Unassigned
+27-Mar-20,UP,7,0,0,Uttar Pradesh
+27-Mar-20,UT,0,0,0,Uttarakhand
+27-Mar-20,WB,5,0,0,West Bengal
+27-May-20,AN,0,0,0,Andaman and Nicobar Islands
+27-May-20,AP,134,1,48,Andhra Pradesh
+27-May-20,AR,0,0,0,Arunachal Pradesh
+27-May-20,AS,101,0,25,Assam
+27-May-20,BR,68,1,118,Bihar
+27-May-20,CH,1,0,0,Chandigarh
+27-May-20,CT,4,0,4,Chhattisgarh
+27-May-20,DD,0,0,0,Daman and Diu
+27-May-20,DL,792,15,310,Delhi
+27-May-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+27-May-20,GA,1,0,9,Goa
+27-May-20,GJ,376,23,410,Gujarat
+27-May-20,HP,26,2,3,Himachal Pradesh
+27-May-20,HR,76,2,14,Haryana
+27-May-20,JH,7,0,0,Jharkhand
+27-May-20,JK,162,2,21,Jammu and Kashmir
+27-May-20,KA,135,3,17,Karnataka
+27-May-20,KL,40,0,10,Kerala
+27-May-20,LA,1,0,0,Ladakh
+27-May-20,LD,0,0,0,Lakshadweep
+27-May-20,MH,2190,105,964,Maharashtra
+27-May-20,ML,0,0,0,Meghalaya
+27-May-20,MN,5,0,0,Manipur
+27-May-20,MP,237,8,238,Madhya Pradesh
+27-May-20,MZ,0,0,0,Mizoram
+27-May-20,NL,5,0,0,Nagaland
+27-May-20,OR,76,0,79,Odisha
+27-May-20,PB,33,0,0,Punjab
+27-May-20,PY,0,0,0,Puducherry
+27-May-20,RJ,280,3,286,Rajasthan
+27-May-20,SK,0,0,0,Sikkim
+27-May-20,TG,107,6,37,Telangana
+27-May-20,TN,817,6,567,Tamil Nadu
+27-May-20,TR,10,0,0,Tripura
+27-May-20,TT,7246,188,3434,Total
+27-May-20,UN,1043,0,0,State Unassigned
+27-May-20,UP,267,5,167,Uttar Pradesh
+27-May-20,UT,69,0,15,Uttarakhand
+27-May-20,WB,183,6,92,West Bengal
+28-Apr-20,AN,0,0,4,Andaman and Nicobar Islands
+28-Apr-20,AP,82,0,23,Andhra Pradesh
+28-Apr-20,AR,0,0,0,Arunachal Pradesh
+28-Apr-20,AS,2,0,0,Assam
+28-Apr-20,BR,20,0,8,Bihar
+28-Apr-20,CH,11,0,0,Chandigarh
+28-Apr-20,CT,1,0,2,Chhattisgarh
+28-Apr-20,DD,0,0,0,Daman and Diu
+28-Apr-20,DL,206,0,201,Delhi
+28-Apr-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+28-Apr-20,GA,0,0,0,Goa
+28-Apr-20,GJ,226,19,40,Gujarat
+28-Apr-20,HP,0,0,0,Himachal Pradesh
+28-Apr-20,HR,7,0,11,Haryana
+28-Apr-20,JH,2,0,2,Jharkhand
+28-Apr-20,JK,19,1,12,Jammu and Kashmir
+28-Apr-20,KA,11,0,14,Karnataka
+28-Apr-20,KL,4,0,4,Kerala
+28-Apr-20,LA,2,0,0,Ladakh
+28-Apr-20,LD,0,0,0,Lakshadweep
+28-Apr-20,MH,728,31,106,Maharashtra
+28-Apr-20,ML,0,0,0,Meghalaya
+28-Apr-20,MN,0,0,0,Manipur
+28-Apr-20,MP,222,10,16,Madhya Pradesh
+28-Apr-20,MZ,0,0,0,Mizoram
+28-Apr-20,NL,0,0,0,Nagaland
+28-Apr-20,OR,0,0,1,Odisha
+28-Apr-20,PB,12,0,3,Punjab
+28-Apr-20,PY,0,0,0,Puducherry
+28-Apr-20,RJ,102,2,26,Rajasthan
+28-Apr-20,SK,0,0,0,Sikkim
+28-Apr-20,TG,6,0,42,Telangana
+28-Apr-20,TN,121,1,54,Tamil Nadu
+28-Apr-20,TR,0,0,0,Tripura
+28-Apr-20,TT,1902,69,636,Total
+28-Apr-20,UN,0,0,0,State Unassigned
+28-Apr-20,UP,67,3,63,Uttar Pradesh
+28-Apr-20,UT,3,0,0,Uttarakhand
+28-Apr-20,WB,48,2,4,West Bengal
+28-Jul-20,AN,25,0,4,Andaman and Nicobar Islands
+28-Jul-20,AP,7948,58,3064,Andhra Pradesh
+28-Jul-20,AR,91,0,43,Arunachal Pradesh
+28-Jul-20,AS,1371,2,1216,Assam
+28-Jul-20,BR,2480,14,1376,Bihar
+28-Jul-20,CH,24,0,24,Chandigarh
+28-Jul-20,CT,306,1,267,Chhattisgarh
+28-Jul-20,DD,0,0,0,Daman and Diu
+28-Jul-20,DL,1056,28,1135,Delhi
+28-Jul-20,DN,44,0,51,Dadra and Nagar Haveli and Daman and Diu
+28-Jul-20,GA,168,0,185,Goa
+28-Jul-20,GJ,1108,24,1032,Gujarat
+28-Jul-20,HP,60,0,18,Himachal Pradesh
+28-Jul-20,HR,749,9,712,Haryana
+28-Jul-20,JH,760,4,179,Jharkhand
+28-Jul-20,JK,489,12,483,Jammu and Kashmir
+28-Jul-20,KA,5536,102,2819,Karnataka
+28-Jul-20,KL,1167,4,679,Kerala
+28-Jul-20,LA,21,0,1,Ladakh
+28-Jul-20,LD,0,0,0,Lakshadweep
+28-Jul-20,MH,7717,282,10333,Maharashtra
+28-Jul-20,ML,41,0,8,Meghalaya
+28-Jul-20,MN,31,0,56,Manipur
+28-Jul-20,MP,628,10,552,Madhya Pradesh
+28-Jul-20,MZ,23,0,5,Mizoram
+28-Jul-20,NL,75,-1,8,Nagaland
+28-Jul-20,OR,1215,8,687,Odisha
+28-Jul-20,PB,609,18,688,Punjab
+28-Jul-20,PY,139,4,62,Puducherry
+28-Jul-20,RJ,1072,11,483,Rajasthan
+28-Jul-20,SK,24,0,12,Sikkim
+28-Jul-20,TG,1610,9,803,Telangana
+28-Jul-20,TN,6972,88,4707,Tamil Nadu
+28-Jul-20,TR,221,4,154,Tripura
+28-Jul-20,TT,49631,774,35683,Total
+28-Jul-20,UN,0,0,0,State Unassigned
+28-Jul-20,UP,3458,41,1687,Uttar Pradesh
+28-Jul-20,UT,259,4,45,Uttarakhand
+28-Jul-20,WB,2134,38,2105,West Bengal
+28-Jun-20,AN,11,0,2,Andaman and Nicobar Islands
+28-Jun-20,AP,813,12,428,Andhra Pradesh
+28-Jun-20,AR,5,0,6,Arunachal Pradesh
+28-Jun-20,AS,327,1,274,Assam
+28-Jun-20,BR,244,4,226,Bihar
+28-Jun-20,CH,3,0,1,Chandigarh
+28-Jun-20,CT,84,0,125,Chhattisgarh
+28-Jun-20,DD,0,0,0,Daman and Diu
+28-Jun-20,DL,2889,65,3306,Delhi
+28-Jun-20,DN,4,0,13,Dadra and Nagar Haveli and Daman and Diu
+28-Jun-20,GA,70,1,58,Goa
+28-Jun-20,GJ,624,19,391,Gujarat
+28-Jun-20,HP,22,0,17,Himachal Pradesh
+28-Jun-20,HR,402,5,445,Haryana
+28-Jun-20,JH,25,0,69,Jharkhand
+28-Jun-20,JK,127,1,91,Jammu and Kashmir
+28-Jun-20,KA,1267,16,220,Karnataka
+28-Jun-20,KL,118,0,42,Kerala
+28-Jun-20,LA,3,0,32,Ladakh
+28-Jun-20,LD,0,0,0,Lakshadweep
+28-Jun-20,MH,5493,156,2330,Maharashtra
+28-Jun-20,ML,2,0,0,Meghalaya
+28-Jun-20,MN,93,0,23,Manipur
+28-Jun-20,MP,221,7,113,Madhya Pradesh
+28-Jun-20,MZ,1,0,0,Mizoram
+28-Jun-20,NL,28,0,0,Nagaland
+28-Jun-20,OR,264,3,137,Odisha
+28-Jun-20,PB,160,5,206,Punjab
+28-Jun-20,PY,29,1,31,Puducherry
+28-Jun-20,RJ,327,8,244,Rajasthan
+28-Jun-20,SK,1,0,0,Sikkim
+28-Jun-20,TG,983,4,244,Telangana
+28-Jun-20,TN,3940,54,1443,Tamil Nadu
+28-Jun-20,TR,12,0,8,Tripura
+28-Jun-20,TT,19610,384,11631,Total
+28-Jun-20,UN,-184,0,0,State Unassigned
+28-Jun-20,UP,598,11,593,Uttar Pradesh
+28-Jun-20,UT,32,1,109,Uttarakhand
+28-Jun-20,WB,572,10,404,West Bengal
+28-Mar-20,AN,3,0,0,Andaman and Nicobar Islands
+28-Mar-20,AP,6,0,0,Andhra Pradesh
+28-Mar-20,AR,0,0,0,Arunachal Pradesh
+28-Mar-20,AS,0,0,0,Assam
+28-Mar-20,BR,2,0,0,Bihar
+28-Mar-20,CH,0,0,0,Chandigarh
+28-Mar-20,CT,1,0,0,Chhattisgarh
+28-Mar-20,DD,0,0,0,Daman and Diu
+28-Mar-20,DL,9,0,0,Delhi
+28-Mar-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+28-Mar-20,GA,0,0,0,Goa
+28-Mar-20,GJ,8,1,0,Gujarat
+28-Mar-20,HP,0,0,1,Himachal Pradesh
+28-Mar-20,HR,2,0,0,Haryana
+28-Mar-20,JH,0,0,0,Jharkhand
+28-Mar-20,JK,13,0,0,Jammu and Kashmir
+28-Mar-20,KA,17,0,0,Karnataka
+28-Mar-20,KL,6,1,1,Kerala
+28-Mar-20,LA,0,0,0,Ladakh
+28-Mar-20,LD,0,0,0,Lakshadweep
+28-Mar-20,MH,30,2,6,Maharashtra
+28-Mar-20,ML,0,0,0,Meghalaya
+28-Mar-20,MN,0,0,0,Manipur
+28-Mar-20,MP,10,0,0,Madhya Pradesh
+28-Mar-20,MZ,0,0,0,Mizoram
+28-Mar-20,NL,0,0,0,Nagaland
+28-Mar-20,OR,0,0,0,Odisha
+28-Mar-20,PB,0,0,0,Punjab
+28-Mar-20,PY,0,0,0,Puducherry
+28-Mar-20,RJ,4,0,0,Rajasthan
+28-Mar-20,SK,0,0,0,Sikkim
+28-Mar-20,TG,8,1,0,Telangana
+28-Mar-20,TN,4,0,0,Tamil Nadu
+28-Mar-20,TR,0,0,0,Tripura
+28-Mar-20,TT,143,5,9,Total
+28-Mar-20,UN,0,0,0,State Unassigned
+28-Mar-20,UP,16,0,0,Uttar Pradesh
+28-Mar-20,UT,1,0,1,Uttarakhand
+28-Mar-20,WB,3,0,0,West Bengal
+28-May-20,AN,0,0,0,Andaman and Nicobar Islands
+28-May-20,AP,128,1,68,Andhra Pradesh
+28-May-20,AR,1,0,0,Arunachal Pradesh
+28-May-20,AS,97,0,16,Assam
+28-May-20,BR,149,0,132,Bihar
+28-May-20,CH,10,0,2,Chandigarh
+28-May-20,CT,34,0,0,Chhattisgarh
+28-May-20,DD,0,0,0,Daman and Diu
+28-May-20,DL,1024,13,231,Delhi
+28-May-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+28-May-20,GA,1,0,1,Goa
+28-May-20,GJ,367,22,454,Gujarat
+28-May-20,HP,8,0,7,Himachal Pradesh
+28-May-20,HR,123,1,43,Haryana
+28-May-20,JH,6,0,0,Jharkhand
+28-May-20,JK,115,1,5,Jammu and Kashmir
+28-May-20,KA,115,0,53,Karnataka
+28-May-20,KL,85,1,3,Kerala
+28-May-20,LA,20,0,0,Ladakh
+28-May-20,LD,0,0,0,Lakshadweep
+28-May-20,MH,2598,85,698,Maharashtra
+28-May-20,ML,1,0,0,Meghalaya
+28-May-20,MN,11,0,0,Manipur
+28-May-20,MP,192,8,123,Madhya Pradesh
+28-May-20,MZ,0,0,0,Mizoram
+28-May-20,NL,9,0,0,Nagaland
+28-May-20,OR,67,0,75,Odisha
+28-May-20,PB,19,0,28,Punjab
+28-May-20,PY,4,0,0,Puducherry
+28-May-20,RJ,251,7,253,Rajasthan
+28-May-20,SK,0,0,0,Sikkim
+28-May-20,TG,117,4,24,Telangana
+28-May-20,TN,827,12,639,Tamil Nadu
+28-May-20,TR,2,0,2,Tripura
+28-May-20,TT,7254,176,3171,Total
+28-May-20,UN,319,0,0,State Unassigned
+28-May-20,UP,179,15,224,Uttar Pradesh
+28-May-20,UT,31,0,0,Uttarakhand
+28-May-20,WB,344,6,90,West Bengal
+29-Apr-20,AN,0,0,0,Andaman and Nicobar Islands
+29-Apr-20,AP,73,0,29,Andhra Pradesh
+29-Apr-20,AR,0,0,0,Arunachal Pradesh
+29-Apr-20,AS,0,0,2,Assam
+29-Apr-20,BR,37,0,0,Bihar
+29-Apr-20,CH,12,0,0,Chandigarh
+29-Apr-20,CT,0,0,0,Chhattisgarh
+29-Apr-20,DD,0,0,0,Daman and Diu
+29-Apr-20,DL,125,2,14,Delhi
+29-Apr-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+29-Apr-20,GA,0,0,0,Goa
+29-Apr-20,GJ,308,16,93,Gujarat
+29-Apr-20,HP,0,0,0,Himachal Pradesh
+29-Apr-20,HR,3,0,1,Haryana
+29-Apr-20,JH,2,0,0,Jharkhand
+29-Apr-20,JK,16,0,16,Jammu and Kashmir
+29-Apr-20,KA,12,1,9,Karnataka
+29-Apr-20,KL,10,0,10,Kerala
+29-Apr-20,LA,0,0,1,Ladakh
+29-Apr-20,LD,0,0,0,Lakshadweep
+29-Apr-20,MH,597,32,205,Maharashtra
+29-Apr-20,ML,0,0,0,Meghalaya
+29-Apr-20,MN,0,0,0,Manipur
+29-Apr-20,MP,173,10,88,Madhya Pradesh
+29-Apr-20,MZ,0,0,0,Mizoram
+29-Apr-20,NL,0,0,0,Nagaland
+29-Apr-20,OR,7,0,1,Odisha
+29-Apr-20,PB,33,0,0,Punjab
+29-Apr-20,PY,0,0,0,Puducherry
+29-Apr-20,RJ,76,3,44,Rajasthan
+29-Apr-20,SK,0,0,0,Sikkim
+29-Apr-20,TG,7,0,35,Telangana
+29-Apr-20,TN,104,2,82,Tamil Nadu
+29-Apr-20,TR,0,0,0,Tripura
+29-Apr-20,TT,1705,71,690,Total
+29-Apr-20,UN,0,0,0,State Unassigned
+29-Apr-20,UP,81,5,48,Uttar Pradesh
+29-Apr-20,UT,1,0,2,Uttarakhand
+29-Apr-20,WB,28,0,10,West Bengal
+29-Jul-20,AN,65,1,5,Andaman and Nicobar Islands
+29-Jul-20,AP,10093,65,2784,Andhra Pradesh
+29-Jul-20,AR,80,0,60,Arunachal Pradesh
+29-Jul-20,AS,1348,4,1214,Assam
+29-Jul-20,BR,2328,4,1284,Bihar
+29-Jul-20,CH,44,0,12,Chandigarh
+29-Jul-20,CT,314,4,197,Chhattisgarh
+29-Jul-20,DD,0,0,0,Daman and Diu
+29-Jul-20,DL,1035,26,1126,Delhi
+29-Jul-20,DN,38,0,19,Dadra and Nagar Haveli and Daman and Diu
+29-Jul-20,GA,202,3,189,Goa
+29-Jul-20,GJ,1144,24,783,Gujarat
+29-Jul-20,HP,73,0,98,Himachal Pradesh
+29-Jul-20,HR,755,7,662,Haryana
+29-Jul-20,JH,331,5,77,Jharkhand
+29-Jul-20,JK,540,15,437,Jammu and Kashmir
+29-Jul-20,KA,5503,90,2397,Karnataka
+29-Jul-20,KL,903,1,641,Kerala
+29-Jul-20,LA,20,2,13,Ladakh
+29-Jul-20,LD,0,0,0,Lakshadweep
+29-Jul-20,MH,9211,298,7478,Maharashtra
+29-Jul-20,ML,5,0,13,Meghalaya
+29-Jul-20,MN,141,1,38,Manipur
+29-Jul-20,MP,917,14,591,Madhya Pradesh
+29-Jul-20,MZ,11,0,17,Mizoram
+29-Jul-20,NL,53,0,18,Nagaland
+29-Jul-20,OR,1068,6,878,Odisha
+29-Jul-20,PB,568,25,461,Punjab
+29-Jul-20,PY,166,0,92,Puducherry
+29-Jul-20,RJ,1144,10,992,Rajasthan
+29-Jul-20,SK,17,0,12,Sikkim
+29-Jul-20,TG,1764,12,842,Telangana
+29-Jul-20,TN,6426,82,5927,Tamil Nadu
+29-Jul-20,TR,216,0,57,Tripura
+29-Jul-20,TT,52479,775,32886,Total
+29-Jul-20,UN,0,0,0,State Unassigned
+29-Jul-20,UP,3383,33,1287,Uttar Pradesh
+29-Jul-20,UT,279,2,91,Uttarakhand
+29-Jul-20,WB,2294,41,2094,West Bengal
+29-Jun-20,AN,7,0,0,Andaman and Nicobar Islands
+29-Jun-20,AP,793,11,324,Andhra Pradesh
+29-Jun-20,AR,5,0,1,Arunachal Pradesh
+29-Jun-20,AS,302,0,245,Assam
+29-Jun-20,BR,394,1,218,Bihar
+29-Jun-20,CH,3,0,13,Chandigarh
+29-Jun-20,CT,101,0,88,Chhattisgarh
+29-Jun-20,DD,0,0,0,Daman and Diu
+29-Jun-20,DL,2084,57,3628,Delhi
+29-Jun-20,DN,15,0,6,Dadra and Nagar Haveli and Daman and Diu
+29-Jun-20,GA,53,0,46,Goa
+29-Jun-20,GJ,626,19,440,Gujarat
+29-Jun-20,HP,26,0,38,Himachal Pradesh
+29-Jun-20,HR,381,9,585,Haryana
+29-Jun-20,JH,62,3,56,Jharkhand
+29-Jun-20,JK,144,1,269,Jammu and Kashmir
+29-Jun-20,KA,1105,19,176,Karnataka
+29-Jun-20,KL,122,1,79,Kerala
+29-Jun-20,LA,1,0,30,Ladakh
+29-Jun-20,LD,0,0,0,Lakshadweep
+29-Jun-20,MH,5257,181,2385,Maharashtra
+29-Jun-20,ML,1,0,0,Meghalaya
+29-Jun-20,MN,42,0,39,Manipur
+29-Jun-20,MP,184,7,115,Madhya Pradesh
+29-Jun-20,MZ,0,0,6,Mizoram
+29-Jun-20,NL,36,0,4,Nagaland
+29-Jun-20,OR,245,2,203,Odisha
+29-Jun-20,PB,202,5,238,Punjab
+29-Jun-20,PY,42,0,10,Puducherry
+29-Jun-20,RJ,389,6,310,Rajasthan
+29-Jun-20,SK,0,0,0,Sikkim
+29-Jun-20,TG,975,6,410,Telangana
+29-Jun-20,TN,3949,62,2212,Tamil Nadu
+29-Jun-20,TR,34,0,6,Tripura
+29-Jun-20,TT,18339,417,13497,Total
+29-Jun-20,UN,-554,0,0,State Unassigned
+29-Jun-20,UP,681,12,698,Uttar Pradesh
+29-Jun-20,UT,8,1,93,Uttarakhand
+29-Jun-20,WB,624,14,526,West Bengal
+29-Mar-20,AN,0,0,0,Andaman and Nicobar Islands
+29-Mar-20,AP,2,0,0,Andhra Pradesh
+29-Mar-20,AR,0,0,0,Arunachal Pradesh
+29-Mar-20,AS,0,0,0,Assam
+29-Mar-20,BR,4,0,0,Bihar
+29-Mar-20,CH,0,0,0,Chandigarh
+29-Mar-20,CT,0,0,0,Chhattisgarh
+29-Mar-20,DD,0,0,0,Daman and Diu
+29-Mar-20,DL,23,1,0,Delhi
+29-Mar-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+29-Mar-20,GA,2,0,0,Goa
+29-Mar-20,GJ,8,1,1,Gujarat
+29-Mar-20,HP,0,0,0,Himachal Pradesh
+29-Mar-20,HR,0,0,0,Haryana
+29-Mar-20,JH,0,0,0,Jharkhand
+29-Mar-20,JK,5,0,0,Jammu and Kashmir
+29-Mar-20,KA,2,0,0,Karnataka
+29-Mar-20,KL,20,0,4,Kerala
+29-Mar-20,LA,0,0,0,Ladakh
+29-Mar-20,LD,0,0,0,Lakshadweep
+29-Mar-20,MH,17,1,0,Maharashtra
+29-Mar-20,ML,0,0,0,Meghalaya
+29-Mar-20,MN,0,0,0,Manipur
+29-Mar-20,MP,0,0,0,Madhya Pradesh
+29-Mar-20,MZ,0,0,0,Mizoram
+29-Mar-20,NL,0,0,0,Nagaland
+29-Mar-20,OR,0,0,0,Odisha
+29-Mar-20,PB,0,0,0,Punjab
+29-Mar-20,PY,0,0,0,Puducherry
+29-Mar-20,RJ,5,0,0,Rajasthan
+29-Mar-20,SK,0,0,0,Sikkim
+29-Mar-20,TG,3,0,0,Telangana
+29-Mar-20,TN,8,0,0,Tamil Nadu
+29-Mar-20,TR,0,0,0,Tripura
+29-Mar-20,TT,110,3,5,Total
+29-Mar-20,UN,0,0,0,State Unassigned
+29-Mar-20,UP,7,0,0,Uttar Pradesh
+29-Mar-20,UT,1,0,0,Uttarakhand
+29-Mar-20,WB,3,0,0,West Bengal
+29-May-20,AN,0,0,0,Andaman and Nicobar Islands
+29-May-20,AP,85,1,101,Andhra Pradesh
+29-May-20,AR,0,0,0,Arunachal Pradesh
+29-May-20,AS,177,0,22,Assam
+29-May-20,BR,174,0,159,Bihar
+29-May-20,CH,0,0,0,Chandigarh
+29-May-20,CT,17,1,17,Chhattisgarh
+29-May-20,DD,0,0,0,Daman and Diu
+29-May-20,DL,1105,82,351,Delhi
+29-May-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+29-May-20,GA,0,0,3,Goa
+29-May-20,GJ,372,20,608,Gujarat
+29-May-20,HP,14,0,10,Himachal Pradesh
+29-May-20,HR,217,0,59,Haryana
+29-May-20,JH,82,1,63,Jharkhand
+29-May-20,JK,128,1,16,Jammu and Kashmir
+29-May-20,KA,248,1,60,Karnataka
+29-May-20,KL,62,1,10,Kerala
+29-May-20,LA,0,0,0,Ladakh
+29-May-20,LD,0,0,0,Lakshadweep
+29-May-20,MH,2682,116,8381,Maharashtra
+29-May-20,ML,6,0,0,Meghalaya
+29-May-20,MN,4,0,2,Manipur
+29-May-20,MP,192,13,219,Madhya Pradesh
+29-May-20,MZ,0,0,0,Mizoram
+29-May-20,NL,7,0,0,Nagaland
+29-May-20,OR,63,2,90,Odisha
+29-May-20,PB,39,2,3,Punjab
+29-May-20,PY,4,0,6,Puducherry
+29-May-20,RJ,298,4,429,Rajasthan
+29-May-20,SK,0,0,0,Sikkim
+29-May-20,TG,169,4,36,Telangana
+29-May-20,TN,874,9,765,Tamil Nadu
+29-May-20,TR,10,0,0,Tripura
+29-May-20,TT,8138,269,11735,Total
+29-May-20,UN,341,0,0,State Unassigned
+29-May-20,UP,275,4,195,Uttar Pradesh
+29-May-20,UT,216,0,23,Uttarakhand
+29-May-20,WB,277,7,107,West Bengal
+30-Apr-20,AN,0,0,1,Andaman and Nicobar Islands
+30-Apr-20,AP,71,0,34,Andhra Pradesh
+30-Apr-20,AR,0,0,0,Arunachal Pradesh
+30-Apr-20,AS,5,0,0,Assam
+30-Apr-20,BR,22,0,20,Bihar
+30-Apr-20,CH,6,0,1,Chandigarh
+30-Apr-20,CT,2,0,2,Chhattisgarh
+30-Apr-20,DD,0,0,0,Daman and Diu
+30-Apr-20,DL,76,3,2,Delhi
+30-Apr-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+30-Apr-20,GA,0,0,0,Goa
+30-Apr-20,GJ,313,17,86,Gujarat
+30-Apr-20,HP,0,0,3,Himachal Pradesh
+30-Apr-20,HR,28,1,10,Haryana
+30-Apr-20,JH,3,0,0,Jharkhand
+30-Apr-20,JK,33,0,24,Jammu and Kashmir
+30-Apr-20,KA,30,1,13,Karnataka
+30-Apr-20,KL,2,0,14,Kerala
+30-Apr-20,LA,0,0,0,Ladakh
+30-Apr-20,LD,0,0,0,Lakshadweep
+30-Apr-20,MH,583,27,180,Maharashtra
+30-Apr-20,ML,0,0,0,Meghalaya
+30-Apr-20,MN,0,0,0,Manipur
+30-Apr-20,MP,65,7,21,Madhya Pradesh
+30-Apr-20,MZ,0,0,0,Mizoram
+30-Apr-20,NL,0,0,0,Nagaland
+30-Apr-20,OR,18,0,2,Odisha
+30-Apr-20,PB,105,1,3,Punjab
+30-Apr-20,PY,0,0,0,Puducherry
+30-Apr-20,RJ,144,3,79,Rajasthan
+30-Apr-20,SK,0,0,0,Sikkim
+30-Apr-20,TG,22,3,33,Telangana
+30-Apr-20,TN,161,0,48,Tamil Nadu
+30-Apr-20,TR,1,0,0,Tripura
+30-Apr-20,TT,1802,75,630,Total
+30-Apr-20,UN,0,0,0,State Unassigned
+30-Apr-20,UP,77,1,41,Uttar Pradesh
+30-Apr-20,UT,2,0,8,Uttarakhand
+30-Apr-20,WB,33,11,5,West Bengal
+30-Jul-20,AN,42,1,0,Andaman and Nicobar Islands
+30-Jul-20,AP,10167,68,4618,Andhra Pradesh
+30-Jul-20,AR,74,0,150,Arunachal Pradesh
+30-Jul-20,AS,2112,2,1248,Assam
+30-Jul-20,BR,2082,12,1169,Bihar
+30-Jul-20,CH,38,0,36,Chandigarh
+30-Jul-20,CT,256,1,285,Chhattisgarh
+30-Jul-20,DD,0,0,0,Daman and Diu
+30-Jul-20,DL,1093,29,1091,Delhi
+30-Jul-20,DN,35,0,17,Dadra and Nagar Haveli and Daman and Diu
+30-Jul-20,GA,215,3,221,Goa
+30-Jul-20,GJ,1159,22,879,Gujarat
+30-Jul-20,HP,103,0,55,Himachal Pradesh
+30-Jul-20,HR,623,4,920,Haryana
+30-Jul-20,JH,505,4,115,Jharkhand
+30-Jul-20,JK,450,17,520,Jammu and Kashmir
+30-Jul-20,KA,6128,83,3793,Karnataka
+30-Jul-20,KL,506,2,794,Kerala
+30-Jul-20,LA,31,1,14,Ladakh
+30-Jul-20,LD,0,0,0,Lakshadweep
+30-Jul-20,MH,11147,266,8860,Maharashtra
+30-Jul-20,ML,19,0,3,Meghalaya
+30-Jul-20,MN,47,3,19,Manipur
+30-Jul-20,MP,834,13,723,Madhya Pradesh
+30-Jul-20,MZ,13,0,19,Mizoram
+30-Jul-20,NL,53,0,30,Nagaland
+30-Jul-20,OR,1203,10,807,Odisha
+30-Jul-20,PB,510,9,296,Punjab
+30-Jul-20,PY,121,1,84,Puducherry
+30-Jul-20,RJ,1156,13,922,Rajasthan
+30-Jul-20,SK,14,0,16,Sikkim
+30-Jul-20,TG,1811,13,821,Telangana
+30-Jul-20,TN,5864,100,5295,Tamil Nadu
+30-Jul-20,TR,219,0,284,Tripura
+30-Jul-20,TT,54968,784,37425,Total
+30-Jul-20,UN,0,0,0,State Unassigned
+30-Jul-20,UP,3705,57,996,Uttar Pradesh
+30-Jul-20,UT,199,4,185,Uttarakhand
+30-Jul-20,WB,2434,46,2140,West Bengal
+30-Jun-20,AN,7,0,0,Andaman and Nicobar Islands
+30-Jun-20,AP,704,7,279,Andhra Pradesh
+30-Jun-20,AR,4,0,1,Arunachal Pradesh
+30-Jun-20,AS,613,1,314,Assam
+30-Jun-20,BR,370,5,170,Bihar
+30-Jun-20,CH,6,0,15,Chandigarh
+30-Jun-20,CT,63,0,100,Chhattisgarh
+30-Jun-20,DD,0,0,0,Daman and Diu
+30-Jun-20,DL,2199,62,2113,Delhi
+30-Jun-20,DN,10,0,7,Dadra and Nagar Haveli and Daman and Diu
+30-Jun-20,GA,64,0,72,Goa
+30-Jun-20,GJ,620,20,422,Gujarat
+30-Jun-20,HP,11,1,19,Himachal Pradesh
+30-Jun-20,HR,338,4,470,Haryana
+30-Jun-20,JH,64,0,35,Jharkhand
+30-Jun-20,JK,260,6,137,Jammu and Kashmir
+30-Jun-20,KA,947,20,235,Karnataka
+30-Jun-20,KL,131,1,75,Kerala
+30-Jun-20,LA,9,0,32,Ladakh
+30-Jun-20,LD,0,0,0,Lakshadweep
+30-Jun-20,MH,4878,245,1951,Maharashtra
+30-Jun-20,ML,2,0,0,Meghalaya
+30-Jun-20,MN,7,0,59,Manipur
+30-Jun-20,MP,223,8,196,Madhya Pradesh
+30-Jun-20,MZ,9,0,61,Mizoram
+30-Jun-20,NL,8,0,0,Nagaland
+30-Jun-20,OR,206,2,243,Odisha
+30-Jun-20,PB,150,6,103,Punjab
+30-Jun-20,PY,24,1,10,Puducherry
+30-Jun-20,RJ,348,8,299,Rajasthan
+30-Jun-20,SK,0,0,1,Sikkim
+30-Jun-20,TG,945,7,1712,Telangana
+30-Jun-20,TN,3943,60,2325,Tamil Nadu
+30-Jun-20,TR,8,0,0,Tripura
+30-Jun-20,TT,18256,506,12565,Total
+30-Jun-20,UN,-281,0,0,State Unassigned
+30-Jun-20,UP,664,25,578,Uttar Pradesh
+30-Jun-20,UT,50,2,120,Uttarakhand
+30-Jun-20,WB,652,15,411,West Bengal
+30-Mar-20,AN,1,0,0,Andaman and Nicobar Islands
+30-Mar-20,AP,2,0,0,Andhra Pradesh
+30-Mar-20,AR,0,0,0,Arunachal Pradesh
+30-Mar-20,AS,0,0,0,Assam
+30-Mar-20,BR,0,0,0,Bihar
+30-Mar-20,CH,5,0,0,Chandigarh
+30-Mar-20,CT,1,0,0,Chhattisgarh
+30-Mar-20,DD,0,0,0,Daman and Diu
+30-Mar-20,DL,25,0,0,Delhi
+30-Mar-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+30-Mar-20,GA,0,0,0,Goa
+30-Mar-20,GJ,7,1,2,Gujarat
+30-Mar-20,HP,0,0,0,Himachal Pradesh
+30-Mar-20,HR,1,0,6,Haryana
+30-Mar-20,JH,0,0,0,Jharkhand
+30-Mar-20,JK,11,0,0,Jammu and Kashmir
+30-Mar-20,KA,5,0,1,Karnataka
+30-Mar-20,KL,32,0,4,Kerala
+30-Mar-20,LA,0,0,0,Ladakh
+30-Mar-20,LD,0,0,0,Lakshadweep
+30-Mar-20,MH,17,2,14,Maharashtra
+30-Mar-20,ML,0,0,0,Meghalaya
+30-Mar-20,MN,0,0,0,Manipur
+30-Mar-20,MP,8,2,0,Madhya Pradesh
+30-Mar-20,MZ,0,0,0,Mizoram
+30-Mar-20,NL,0,0,0,Nagaland
+30-Mar-20,OR,0,0,0,Odisha
+30-Mar-20,PB,3,2,0,Punjab
+30-Mar-20,PY,0,0,0,Puducherry
+30-Mar-20,RJ,20,0,0,Rajasthan
+30-Mar-20,SK,0,0,0,Sikkim
+30-Mar-20,TG,7,5,13,Telangana
+30-Mar-20,TN,17,0,2,Tamil Nadu
+30-Mar-20,TR,0,0,0,Tripura
+30-Mar-20,TT,187,13,49,Total
+30-Mar-20,UN,0,0,0,State Unassigned
+30-Mar-20,UP,24,0,6,Uttar Pradesh
+30-Mar-20,UT,0,0,1,Uttarakhand
+30-Mar-20,WB,1,1,0,West Bengal
+30-May-20,AN,0,0,0,Andaman and Nicobar Islands
+30-May-20,AP,131,0,55,Andhra Pradesh
+30-May-20,AR,1,0,0,Arunachal Pradesh
+30-May-20,AS,159,0,38,Assam
+30-May-20,BR,206,6,102,Bihar
+30-May-20,CH,0,0,10,Chandigarh
+30-May-20,CT,32,0,2,Chhattisgarh
+30-May-20,DD,0,0,0,Daman and Diu
+30-May-20,DL,1163,18,229,Delhi
+30-May-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+30-May-20,GA,1,0,1,Goa
+30-May-20,GJ,412,27,621,Gujarat
+30-May-20,HP,18,0,24,Himachal Pradesh
+30-May-20,HR,202,1,31,Haryana
+30-May-20,JH,73,0,40,Jharkhand
+30-May-20,JK,177,0,33,Jammu and Kashmir
+30-May-20,KA,141,1,103,Karnataka
+30-May-20,KL,58,1,10,Kerala
+30-May-20,LA,3,0,0,Ladakh
+30-May-20,LD,0,0,0,Lakshadweep
+30-May-20,MH,2940,99,1084,Maharashtra
+30-May-20,ML,0,0,0,Meghalaya
+30-May-20,MN,1,0,0,Manipur
+30-May-20,MP,246,9,175,Madhya Pradesh
+30-May-20,MZ,0,0,0,Mizoram
+30-May-20,NL,11,0,0,Nagaland
+30-May-20,OR,96,0,73,Odisha
+30-May-20,PB,36,2,18,Punjab
+30-May-20,PY,0,0,0,Puducherry
+30-May-20,RJ,252,9,495,Rajasthan
+30-May-20,SK,0,0,0,Sikkim
+30-May-20,TG,74,6,31,Telangana
+30-May-20,TN,938,6,687,Tamil Nadu
+30-May-20,TR,17,0,5,Tripura
+30-May-20,TT,8364,205,4303,Total
+30-May-20,UN,370,0,0,State Unassigned
+30-May-20,UP,256,12,241,Uttar Pradesh
+30-May-20,UT,33,1,0,Uttarakhand
+30-May-20,WB,317,7,195,West Bengal
+31-Jul-20,AN,78,2,13,Andaman and Nicobar Islands
+31-Jul-20,AP,10376,68,3840,Andhra Pradesh
+31-Jul-20,AR,107,0,91,Arunachal Pradesh
+31-Jul-20,AS,1862,4,1277,Assam
+31-Jul-20,BR,2986,13,1977,Bihar
+31-Jul-20,CH,35,1,20,Chandigarh
+31-Jul-20,CT,336,3,309,Chhattisgarh
+31-Jul-20,DD,0,0,0,Daman and Diu
+31-Jul-20,DL,1195,27,1206,Delhi
+31-Jul-20,DN,46,0,41,Dadra and Nagar Haveli and Daman and Diu
+31-Jul-20,GA,209,3,206,Goa
+31-Jul-20,GJ,1153,22,833,Gujarat
+31-Jul-20,HP,58,0,72,Himachal Pradesh
+31-Jul-20,HR,711,4,887,Haryana
+31-Jul-20,JH,915,3,167,Jharkhand
+31-Jul-20,JK,490,12,375,Jammu and Kashmir
+31-Jul-20,KA,5483,84,3094,Karnataka
+31-Jul-20,KL,1310,3,864,Kerala
+31-Jul-20,LA,26,0,1,Ladakh
+31-Jul-20,LD,0,0,0,Lakshadweep
+31-Jul-20,MH,10320,265,7543,Maharashtra
+31-Jul-20,ML,20,0,5,Meghalaya
+31-Jul-20,MN,116,1,17,Manipur
+31-Jul-20,MP,838,10,614,Madhya Pradesh
+31-Jul-20,MZ,0,0,13,Mizoram
+31-Jul-20,NL,127,0,10,Nagaland
+31-Jul-20,OR,1499,9,772,Odisha
+31-Jul-20,PB,663,16,225,Punjab
+31-Jul-20,PY,174,1,142,Puducherry
+31-Jul-20,RJ,1147,13,614,Rajasthan
+31-Jul-20,SK,29,0,17,Sikkim
+31-Jul-20,TG,1986,14,816,Telangana
+31-Jul-20,TN,5881,94,5778,Tamil Nadu
+31-Jul-20,TR,274,0,365,Tripura
+31-Jul-20,TT,57486,764,36554,Total
+31-Jul-20,UN,0,0,0,State Unassigned
+31-Jul-20,UP,4422,43,2060,Uttar Pradesh
+31-Jul-20,UT,118,4,172,Uttarakhand
+31-Jul-20,WB,2496,45,2118,West Bengal
+31-Mar-20,AN,0,0,0,Andaman and Nicobar Islands
+31-Mar-20,AP,21,0,0,Andhra Pradesh
+31-Mar-20,AR,0,0,0,Arunachal Pradesh
+31-Mar-20,AS,1,0,0,Assam
+31-Mar-20,BR,6,0,0,Bihar
+31-Mar-20,CH,2,0,0,Chandigarh
+31-Mar-20,CT,1,0,2,Chhattisgarh
+31-Mar-20,DD,0,0,0,Daman and Diu
+31-Mar-20,DL,23,0,0,Delhi
+31-Mar-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+31-Mar-20,GA,0,0,0,Goa
+31-Mar-20,GJ,4,0,2,Gujarat
+31-Mar-20,HP,0,0,0,Himachal Pradesh
+31-Mar-20,HR,7,0,0,Haryana
+31-Mar-20,JH,1,0,0,Jharkhand
+31-Mar-20,JK,6,1,0,Jammu and Kashmir
+31-Mar-20,KA,13,0,2,Karnataka
+31-Mar-20,KL,7,1,4,Kerala
+31-Mar-20,LA,0,0,0,Ladakh
+31-Mar-20,LD,0,0,0,Lakshadweep
+31-Mar-20,MH,82,1,0,Maharashtra
+31-Mar-20,ML,0,0,0,Meghalaya
+31-Mar-20,MN,0,0,0,Manipur
+31-Mar-20,MP,19,1,0,Madhya Pradesh
+31-Mar-20,MZ,0,0,0,Mizoram
+31-Mar-20,NL,0,0,0,Nagaland
+31-Mar-20,OR,1,0,0,Odisha
+31-Mar-20,PB,1,1,0,Punjab
+31-Mar-20,PY,0,0,0,Puducherry
+31-Mar-20,RJ,14,0,0,Rajasthan
+31-Mar-20,SK,0,0,0,Sikkim
+31-Mar-20,TG,20,0,0,Telangana
+31-Mar-20,TN,57,0,2,Tamil Nadu
+31-Mar-20,TR,0,0,0,Tripura
+31-Mar-20,TT,309,6,15,Total
+31-Mar-20,UN,0,0,0,State Unassigned
+31-Mar-20,UP,8,0,0,Uttar Pradesh
+31-Mar-20,UT,0,0,0,Uttarakhand
+31-Mar-20,WB,15,1,3,West Bengal
+31-May-20,AN,0,0,0,Andaman and Nicobar Islands
+31-May-20,AP,110,2,51,Andhra Pradesh
+31-May-20,AR,0,0,0,Arunachal Pradesh
+31-May-20,AS,123,0,22,Assam
+31-May-20,BR,242,2,209,Bihar
+31-May-20,CH,4,0,0,Chandigarh
+31-May-20,CT,51,0,12,Chhattisgarh
+31-May-20,DD,0,0,0,Daman and Diu
+31-May-20,DL,1295,57,403,Delhi
+31-May-20,DN,0,0,0,Dadra and Nagar Haveli and Daman and Diu
+31-May-20,GA,1,0,2,Goa
+31-May-20,GJ,438,31,689,Gujarat
+31-May-20,HP,18,0,9,Himachal Pradesh
+31-May-20,HR,168,0,77,Haryana
+31-May-20,JH,41,0,0,Jharkhand
+31-May-20,JK,105,0,19,Jammu and Kashmir
+31-May-20,KA,299,2,221,Karnataka
+31-May-20,KL,61,0,15,Kerala
+31-May-20,LA,0,0,4,Ladakh
+31-May-20,LD,0,0,0,Lakshadweep
+31-May-20,MH,2487,89,1248,Maharashtra
+31-May-20,ML,0,0,0,Meghalaya
+31-May-20,MN,11,0,5,Manipur
+31-May-20,MP,198,7,398,Madhya Pradesh
+31-May-20,MZ,0,0,0,Mizoram
+31-May-20,NL,7,0,0,Nagaland
+31-May-20,OR,129,0,76,Odisha
+31-May-20,PB,30,1,20,Punjab
+31-May-20,PY,13,0,2,Puducherry
+31-May-20,RJ,214,1,293,Rajasthan
+31-May-20,SK,0,0,0,Sikkim
+31-May-20,TG,199,5,16,Telangana
+31-May-20,TN,1149,13,757,Tamil Nadu
+31-May-20,TR,45,0,1,Tripura
+31-May-20,TT,8789,222,4928,Total
+31-May-20,UN,448,0,0,State Unassigned
+31-May-20,UP,374,4,192,Uttar Pradesh
+31-May-20,UT,158,0,0,Uttarakhand
+31-May-20,WB,371,8,187,West Bengal
